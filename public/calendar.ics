@@ -3211,26 +3211,6 @@ CLASS:PUBLIC
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
-UID:black-friday-20261127@todaycelebrates.com
-DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-SUMMARY:Black Friday
-DESCRIPTION:Black Friday is the Friday after Thanksgiving and the conventio
- nal opening of the American Christmas shopping season. The tidy explanatio
- n of its name — that it marks the day retailers' books finally turn from
-  red ink to black — is not where the term came from\, and Britannica cal
- ls that version untrue. The phrase began as a complaint about crowds\, in 
- Philadelphia\, and was rebranded into a compliment by retailers roughly a 
- quarter of a century later.\n\nhttps://todaycelebrates.com/holiday/black-f
- riday/
-URL;VALUE=URI:https://todaycelebrates.com/holiday/black-friday/
-CATEGORIES:Celebration
-TRANSP:TRANSPARENT
-CLASS:PUBLIC
-SEQUENCE:0
-END:VEVENT
-BEGIN:VEVENT
 UID:black-friday-20271126@todaycelebrates.com
 DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20271126
@@ -4422,24 +4402,6 @@ DESCRIPTION:Buy British Day is observed across the United States on October
   way.\n\nhttps://todaycelebrates.com/holiday/buy-british-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/buy-british-day/
 CATEGORIES:Celebration
-TRANSP:TRANSPARENT
-CLASS:PUBLIC
-SEQUENCE:0
-END:VEVENT
-BEGIN:VEVENT
-UID:buy-nothing-day-20261127@todaycelebrates.com
-DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-SUMMARY:Buy Nothing Day
-DESCRIPTION:Buy Nothing Day falls on the Friday after Thanksgiving in the U
- nited States and Canada\, which is to say it is deliberately pinned to one
-  of the busiest shopping days of the year. The ask is a single thing: twen
- ty-four hours of buying nothing at all. It is one of the few days on the c
- alendar built as an argument against the day it shares.\n\nhttps://todayce
- lebrates.com/holiday/buy-nothing-day/
-URL;VALUE=URI:https://todaycelebrates.com/holiday/buy-nothing-day/
-CATEGORIES:Community
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 SEQUENCE:0
@@ -17908,9 +17870,12 @@ DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:It's Letter Writing Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:It's Letter Writing Day is a reading- and writing-focused obser
- vance on November 28\, celebrated by book lovers across the United States.
- \n\nhttps://todaycelebrates.com/holiday/its-letter-writing-day/
+DESCRIPTION:It's Letter Writing Day is marked on November 28\, and nothing 
+ can be found behind either the day or the date — no agency\, no organiza
+ tion\, no named founder. The United States Postal Service does run a lette
+ r-writing observance\, but it is a month and it falls in April. The activi
+ ty itself is far better documented than the holiday attached to it.\n\nhtt
+ ps://todaycelebrates.com/holiday/its-letter-writing-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/its-letter-writing-day/
 CATEGORIES:Books
 TRANSP:TRANSPARENT
@@ -28038,8 +28003,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-electric-guitar-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
+DTSTART;VALUE=DATE:20271127
+DTEND;VALUE=DATE:20271128
 SUMMARY:National Electric Guitar Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:National Electric Guitar Day falls on November 27\, the day Jim
@@ -28700,8 +28665,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-flossing-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
+DTSTART;VALUE=DATE:20271127
+DTEND;VALUE=DATE:20271128
 SUMMARY:National Flossing Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:National Flossing Day falls on November 27\, and nobody appears
@@ -28987,10 +28952,12 @@ DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:National French Toast Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:National French Toast Day is a food-focused observance celebrat
- ed across the United States on November 28\, giving fans of the dish or in
- gredient an excuse to seek it out and share it with others.\n\nhttps://tod
- aycelebrates.com/holiday/national-french-toast-day/
+DESCRIPTION:National French Toast Day falls on November 28\, and no source 
+ explains either the day or the date. What is documented is the dish: a rec
+ ipe for soaking bread in milk and egg and frying it appears in a Roman coo
+ kbook\, and the English phrase "French toast" is older than the United Sta
+ tes. The observance is recent and unattributed\; the food is neither.\n\nh
+ ttps://todaycelebrates.com/holiday/national-french-toast-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-french-toast-day
  /
 CATEGORIES:Food
@@ -32353,22 +32320,6 @@ DESCRIPTION:National Leave the Office Early Day\, observed on June 2\, is a
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-leave-the-office
  -early-day/
 CATEGORIES:Celebration
-TRANSP:TRANSPARENT
-CLASS:PUBLIC
-SEQUENCE:0
-END:VEVENT
-BEGIN:VEVENT
-UID:national-leftovers-day-20261127@todaycelebrates.com
-DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-SUMMARY:National Leftovers Day
-DESCRIPTION:National Leftovers Day is a food-focused observance celebrated 
- across the United States on November 27\, giving fans of the dish or ingre
- dient an excuse to seek it out and share it with others.\n\nhttps://todayc
- elebrates.com/holiday/national-leftovers-day/
-URL;VALUE=URI:https://todaycelebrates.com/holiday/national-leftovers-day/
-CATEGORIES:Food
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 SEQUENCE:0
@@ -43915,8 +43866,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:pie-in-the-face-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
+DTSTART;VALUE=DATE:20271127
+DTEND;VALUE=DATE:20271128
 SUMMARY:Pie in the Face Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:Pie in the Face Day\, observed on November 27\, is a lightheart
@@ -45379,9 +45330,12 @@ DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:Red Planet Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:Red Planet Day\, observed on November 28\, celebrates a piece o
- f technology or digital culture that's become part of everyday life across
-  the United States.\n\nhttps://todaycelebrates.com/holiday/red-planet-day/
+DESCRIPTION:Red Planet Day falls on November 28\, the date in 1964 that NAS
+ A launched Mariner 4 — the spacecraft that returned the first close-up i
+ mages of another planet and found Mars to be a cratered\, nearly airless d
+ esert. No founder or first year can be traced for the observance itself. T
+ he anniversary it sits on is documented down to the second.\n\nhttps://tod
+ aycelebrates.com/holiday/red-planet-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/red-planet-day/
 CATEGORIES:Tech
 TRANSP:TRANSPARENT
@@ -50730,8 +50684,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:turtle-adoption-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
+DTSTART;VALUE=DATE:20271127
+DTEND;VALUE=DATE:20271128
 SUMMARY:Turtle Adoption Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:Turtle Adoption Day is a nature-focused observance on November 
