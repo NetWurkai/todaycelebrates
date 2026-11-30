@@ -79,26 +79,6 @@ CLASS:PUBLIC
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
-UID:advent-sunday-20261129@todaycelebrates.com
-DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
-SUMMARY:Advent Sunday
-DESCRIPTION:Advent Sunday is the first day of the Christian liturgical year
-  in the Western churches\, and in 2026 it falls on November 29. The date m
- oves because the rule behind it is anchored to a fixed point rather than a
-  fixed day: the season begins with Evening Prayer I of the Sunday that fal
- ls on or closest to November 30. What it opens is four weeks of deliberate
-  waiting\, pointed at two arrivals at once — the birth remembered at Chr
- istmas\, and a second coming still ahead.\n\nhttps://todaycelebrates.com/h
- oliday/advent-sunday/
-URL;VALUE=URI:https://todaycelebrates.com/holiday/advent-sunday/
-CATEGORIES:Celebration
-TRANSP:TRANSPARENT
-CLASS:PUBLIC
-SEQUENCE:0
-END:VEVENT
-BEGIN:VEVENT
 UID:advent-sunday-20271128@todaycelebrates.com
 DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20271128
@@ -2581,8 +2561,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:customer-is-wrong-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
+DTSTART;VALUE=DATE:20271129
+DTEND;VALUE=DATE:20271130
 SUMMARY:Customer is Wrong Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:Customer is Wrong Day\, observed on November 29\, is a lighthea
@@ -10106,9 +10086,13 @@ DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 SUMMARY:National Mason Jar Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:National Mason Jar Day\, observed on November 30\, is a lighthe
- arted holiday celebrated across the United States.\n\nhttps://todaycelebra
- tes.com/holiday/national-mason-jar-day/
+DESCRIPTION:National Mason Jar Day falls on November 30\, the date embossed
+  on the base of millions of old glass jars. It marks U.S. patent No. 22\,1
+ 86\, "Improvements in the Necks of Bottles\, Jars\, &c.\," dated November 
+ 30\, 1858 and credited to John Landis Mason\, a New York tinsmith who solv
+ ed home canning's sealing problem\, signed the rights away\, and died brok
+ e. The patent is well documented. The observance built on top of it is not
+ .\n\nhttps://todaycelebrates.com/holiday/national-mason-jar-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-mason-jar-day/
 CATEGORIES:Celebration
 TRANSP:TRANSPARENT
@@ -11357,8 +11341,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-square-dance-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
+DTSTART;VALUE=DATE:20271129
+DTEND;VALUE=DATE:20271130
 SUMMARY:National Square Dance Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:National Square Dance Day is marked on November 29\, and nothin

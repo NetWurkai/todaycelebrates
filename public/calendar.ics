@@ -501,26 +501,6 @@ CLASS:PUBLIC
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
-UID:advent-sunday-20261129@todaycelebrates.com
-DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
-SUMMARY:Advent Sunday
-DESCRIPTION:Advent Sunday is the first day of the Christian liturgical year
-  in the Western churches\, and in 2026 it falls on November 29. The date m
- oves because the rule behind it is anchored to a fixed point rather than a
-  fixed day: the season begins with Evening Prayer I of the Sunday that fal
- ls on or closest to November 30. What it opens is four weeks of deliberate
-  waiting\, pointed at two arrivals at once — the birth remembered at Chr
- istmas\, and a second coming still ahead.\n\nhttps://todaycelebrates.com/h
- oliday/advent-sunday/
-URL;VALUE=URI:https://todaycelebrates.com/holiday/advent-sunday/
-CATEGORIES:Celebration
-TRANSP:TRANSPARENT
-CLASS:PUBLIC
-SEQUENCE:0
-END:VEVENT
-BEGIN:VEVENT
 UID:advent-sunday-20271128@todaycelebrates.com
 DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20271128
@@ -6287,10 +6267,13 @@ DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 SUMMARY:Computer Security Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:Computer Security Day\, observed on November 30\, celebrates a 
- piece of technology or digital culture that's become part of everyday life
-  across the United States.\n\nhttps://todaycelebrates.com/holiday/computer
- -security-day/
+DESCRIPTION:Computer Security Day falls on November 30 and has no documente
+ d founder. The story repeated everywhere — that a chapter of the Associa
+ tion for Computing Machinery started it in 1988 — appears only on daily-
+ holiday aggregators and in no ACM publication that can be found. The year 
+ at least makes sense: November 1988 is when computer security in the Unite
+ d States stopped being a specialist concern.\n\nhttps://todaycelebrates.co
+ m/holiday/computer-security-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/computer-security-day/
 CATEGORIES:Tech
 TRANSP:TRANSPARENT
@@ -6626,8 +6609,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:customer-is-wrong-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
+DTSTART;VALUE=DATE:20271129
+DTEND;VALUE=DATE:20271130
 SUMMARY:Customer is Wrong Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:Customer is Wrong Day\, observed on November 29\, is a lighthea
@@ -25436,8 +25419,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-chocolates-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
+DTSTART;VALUE=DATE:20271129
+DTEND;VALUE=DATE:20271130
 SUMMARY:National Chocolates Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:National Chocolates Day is marked on November 29\, in the plura
@@ -33213,9 +33196,13 @@ DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 SUMMARY:National Mason Jar Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:National Mason Jar Day\, observed on November 30\, is a lighthe
- arted holiday celebrated across the United States.\n\nhttps://todaycelebra
- tes.com/holiday/national-mason-jar-day/
+DESCRIPTION:National Mason Jar Day falls on November 30\, the date embossed
+  on the base of millions of old glass jars. It marks U.S. patent No. 22\,1
+ 86\, "Improvements in the Necks of Bottles\, Jars\, &c.\," dated November 
+ 30\, 1858 and credited to John Landis Mason\, a New York tinsmith who solv
+ ed home canning's sealing problem\, signed the rights away\, and died brok
+ e. The patent is well documented. The observance built on top of it is not
+ .\n\nhttps://todaycelebrates.com/holiday/national-mason-jar-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-mason-jar-day/
 CATEGORIES:Celebration
 TRANSP:TRANSPARENT
@@ -33895,10 +33882,13 @@ DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 SUMMARY:National Mousse Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:National Mousse Day is a food-focused observance celebrated acr
- oss the United States on November 30\, giving fans of the dish or ingredie
- nt an excuse to seek it out and share it with others.\n\nhttps://todaycele
- brates.com/holiday/national-mousse-day/
+DESCRIPTION:National Mousse Day falls on November 30 and marks a dessert de
+ fined by what has been beaten into it rather than by any ingredient. "Mous
+ se" is French for froth\, and the food sense of the word is first recorded
+  in English in 1885. Who created the observance\, and why they put it on N
+ ovember 30\, is not documented — so this page is shorter than most\, and
+  sticks to what can be sourced.\n\nhttps://todaycelebrates.com/holiday/nat
+ ional-mousse-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-mousse-day/
 CATEGORIES:Food
 TRANSP:TRANSPARENT
@@ -37146,8 +37136,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-rice-cake-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
+DTSTART;VALUE=DATE:20271129
+DTEND;VALUE=DATE:20271130
 SUMMARY:National Rice Cake Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:National Rice Cake Day is a food-focused observance celebrated 
@@ -38501,8 +38491,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-square-dance-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
+DTSTART;VALUE=DATE:20271129
+DTEND;VALUE=DATE:20271130
 SUMMARY:National Square Dance Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:National Square Dance Day is marked on November 29\, and nothin
@@ -46141,21 +46131,6 @@ CLASS:PUBLIC
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
-UID:secondhand-sunday-20261129@todaycelebrates.com
-DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
-SUMMARY:Secondhand Sunday
-DESCRIPTION:Secondhand Sunday\, observed on November 29\, encourages people
-  across the United States to pause and recognize the people and causes beh
- ind the day.\n\nhttps://todaycelebrates.com/holiday/secondhand-sunday/
-URL;VALUE=URI:https://todaycelebrates.com/holiday/secondhand-sunday/
-CATEGORIES:Community
-TRANSP:TRANSPARENT
-CLASS:PUBLIC
-SEQUENCE:0
-END:VEVENT
-BEGIN:VEVENT
 UID:secondhand-sunday-20271128@todaycelebrates.com
 DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20271128
@@ -46736,21 +46711,6 @@ DESCRIPTION:Slow Art Day\, observed on April 10\, is a lighthearted holiday
  ay/slow-art-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/slow-art-day/
 CATEGORIES:Celebration
-TRANSP:TRANSPARENT
-CLASS:PUBLIC
-SEQUENCE:0
-END:VEVENT
-BEGIN:VEVENT
-UID:small-brewery-sunday-20261129@todaycelebrates.com
-DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
-SUMMARY:Small Brewery Sunday
-DESCRIPTION:Small Brewery Sunday is a drinks-focused observance on November
-  29\, celebrated by beer and craft-brewery fans across the United States.\
- n\nhttps://todaycelebrates.com/holiday/small-brewery-sunday/
-URL;VALUE=URI:https://todaycelebrates.com/holiday/small-brewery-sunday/
-CATEGORIES:Beer
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 SEQUENCE:0

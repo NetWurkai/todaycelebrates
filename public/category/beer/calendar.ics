@@ -1384,21 +1384,6 @@ CLASS:PUBLIC
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
-UID:small-brewery-sunday-20261129@todaycelebrates.com
-DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
-SUMMARY:Small Brewery Sunday
-DESCRIPTION:Small Brewery Sunday is a drinks-focused observance on November
-  29\, celebrated by beer and craft-brewery fans across the United States.\
- n\nhttps://todaycelebrates.com/holiday/small-brewery-sunday/
-URL;VALUE=URI:https://todaycelebrates.com/holiday/small-brewery-sunday/
-CATEGORIES:Beer
-TRANSP:TRANSPARENT
-CLASS:PUBLIC
-SEQUENCE:0
-END:VEVENT
-BEGIN:VEVENT
 UID:small-brewery-sunday-20271128@todaycelebrates.com
 DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20271128

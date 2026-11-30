@@ -14,26 +14,6 @@ SOURCE;VALUE=URI:https://todaycelebrates.com/holiday/advent-sunday/event.ic
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:advent-sunday-20261129@todaycelebrates.com
-DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
-SUMMARY:Advent Sunday
-DESCRIPTION:Advent Sunday is the first day of the Christian liturgical year
-  in the Western churches\, and in 2026 it falls on November 29. The date m
- oves because the rule behind it is anchored to a fixed point rather than a
-  fixed day: the season begins with Evening Prayer I of the Sunday that fal
- ls on or closest to November 30. What it opens is four weeks of deliberate
-  waiting\, pointed at two arrivals at once — the birth remembered at Chr
- istmas\, and a second coming still ahead.\n\nhttps://todaycelebrates.com/h
- oliday/advent-sunday/
-URL;VALUE=URI:https://todaycelebrates.com/holiday/advent-sunday/
-CATEGORIES:Celebration
-TRANSP:TRANSPARENT
-CLASS:PUBLIC
-SEQUENCE:0
-END:VEVENT
-BEGIN:VEVENT
 UID:advent-sunday-20271128@todaycelebrates.com
 DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20271128
