@@ -4,9 +4,9 @@ PRODID:-//Today Celebrates//Site Generator//EN
 CALSCALE:GREGORIAN
 NAME:Today Celebrates: Community
 X-WR-CALNAME:Today Celebrates: Community
-DESCRIPTION:272 community observances from https://todaycelebrates.com/cate
+DESCRIPTION:275 community observances from https://todaycelebrates.com/cate
  gory/community/. Rebuilt daily.
-X-WR-CALDESC:272 community observances from https://todaycelebrates.com/cat
+X-WR-CALDESC:275 community observances from https://todaycelebrates.com/cat
  egory/community/. Rebuilt daily.
 URL;VALUE=URI:https://todaycelebrates.com/category/community/calendar.ics
 SOURCE;VALUE=URI:https://todaycelebrates.com/category/community/calendar.ic
@@ -1036,29 +1036,17 @@ CLASS:PUBLIC
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
-UID:buy-nothing-day-20261127@todaycelebrates.com
-DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-SUMMARY:Buy Nothing Day
-DESCRIPTION:Buy Nothing Day\, observed on November 27\, encourages people a
- cross the United States to pause and recognize the people and causes behin
- d the day.\n\nhttps://todaycelebrates.com/holiday/buy-nothing-day/
-URL;VALUE=URI:https://todaycelebrates.com/holiday/buy-nothing-day/
-CATEGORIES:Community
-TRANSP:TRANSPARENT
-CLASS:PUBLIC
-SEQUENCE:0
-END:VEVENT
-BEGIN:VEVENT
 UID:buy-nothing-day-20271126@todaycelebrates.com
 DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20271126
 DTEND;VALUE=DATE:20271127
 SUMMARY:Buy Nothing Day
-DESCRIPTION:Buy Nothing Day\, observed on November 27\, encourages people a
- cross the United States to pause and recognize the people and causes behin
- d the day.\n\nhttps://todaycelebrates.com/holiday/buy-nothing-day/
+DESCRIPTION:Buy Nothing Day falls on the Friday after Thanksgiving in the U
+ nited States and Canada\, which is to say it is deliberately pinned to one
+  of the busiest shopping days of the year. The ask is a single thing: twen
+ ty-four hours of buying nothing at all. It is one of the few days on the c
+ alendar built as an argument against the day it shares.\n\nhttps://todayce
+ lebrates.com/holiday/buy-nothing-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/buy-nothing-day/
 CATEGORIES:Community
 TRANSP:TRANSPARENT
@@ -1071,9 +1059,12 @@ DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20281124
 DTEND;VALUE=DATE:20281125
 SUMMARY:Buy Nothing Day
-DESCRIPTION:Buy Nothing Day\, observed on November 27\, encourages people a
- cross the United States to pause and recognize the people and causes behin
- d the day.\n\nhttps://todaycelebrates.com/holiday/buy-nothing-day/
+DESCRIPTION:Buy Nothing Day falls on the Friday after Thanksgiving in the U
+ nited States and Canada\, which is to say it is deliberately pinned to one
+  of the busiest shopping days of the year. The ask is a single thing: twen
+ ty-four hours of buying nothing at all. It is one of the few days on the c
+ alendar built as an argument against the day it shares.\n\nhttps://todayce
+ lebrates.com/holiday/buy-nothing-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/buy-nothing-day/
 CATEGORIES:Community
 TRANSP:TRANSPARENT
@@ -1086,9 +1077,12 @@ DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20291123
 DTEND;VALUE=DATE:20291124
 SUMMARY:Buy Nothing Day
-DESCRIPTION:Buy Nothing Day\, observed on November 27\, encourages people a
- cross the United States to pause and recognize the people and causes behin
- d the day.\n\nhttps://todaycelebrates.com/holiday/buy-nothing-day/
+DESCRIPTION:Buy Nothing Day falls on the Friday after Thanksgiving in the U
+ nited States and Canada\, which is to say it is deliberately pinned to one
+  of the busiest shopping days of the year. The ask is a single thing: twen
+ ty-four hours of buying nothing at all. It is one of the few days on the c
+ alendar built as an argument against the day it shares.\n\nhttps://todayce
+ lebrates.com/holiday/buy-nothing-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/buy-nothing-day/
 CATEGORIES:Community
 TRANSP:TRANSPARENT
@@ -1101,9 +1095,12 @@ DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20301129
 DTEND;VALUE=DATE:20301130
 SUMMARY:Buy Nothing Day
-DESCRIPTION:Buy Nothing Day\, observed on November 27\, encourages people a
- cross the United States to pause and recognize the people and causes behin
- d the day.\n\nhttps://todaycelebrates.com/holiday/buy-nothing-day/
+DESCRIPTION:Buy Nothing Day falls on the Friday after Thanksgiving in the U
+ nited States and Canada\, which is to say it is deliberately pinned to one
+  of the busiest shopping days of the year. The ask is a single thing: twen
+ ty-four hours of buying nothing at all. It is one of the few days on the c
+ alendar built as an argument against the day it shares.\n\nhttps://todayce
+ lebrates.com/holiday/buy-nothing-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/buy-nothing-day/
 CATEGORIES:Community
 TRANSP:TRANSPARENT
@@ -1116,9 +1113,12 @@ DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20311128
 DTEND;VALUE=DATE:20311129
 SUMMARY:Buy Nothing Day
-DESCRIPTION:Buy Nothing Day\, observed on November 27\, encourages people a
- cross the United States to pause and recognize the people and causes behin
- d the day.\n\nhttps://todaycelebrates.com/holiday/buy-nothing-day/
+DESCRIPTION:Buy Nothing Day falls on the Friday after Thanksgiving in the U
+ nited States and Canada\, which is to say it is deliberately pinned to one
+  of the busiest shopping days of the year. The ask is a single thing: twen
+ ty-four hours of buying nothing at all. It is one of the few days on the c
+ alendar built as an argument against the day it shares.\n\nhttps://todayce
+ lebrates.com/holiday/buy-nothing-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/buy-nothing-day/
 CATEGORIES:Community
 TRANSP:TRANSPARENT
@@ -1131,9 +1131,12 @@ DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20321126
 DTEND;VALUE=DATE:20321127
 SUMMARY:Buy Nothing Day
-DESCRIPTION:Buy Nothing Day\, observed on November 27\, encourages people a
- cross the United States to pause and recognize the people and causes behin
- d the day.\n\nhttps://todaycelebrates.com/holiday/buy-nothing-day/
+DESCRIPTION:Buy Nothing Day falls on the Friday after Thanksgiving in the U
+ nited States and Canada\, which is to say it is deliberately pinned to one
+  of the busiest shopping days of the year. The ask is a single thing: twen
+ ty-four hours of buying nothing at all. It is one of the few days on the c
+ alendar built as an argument against the day it shares.\n\nhttps://todayce
+ lebrates.com/holiday/buy-nothing-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/buy-nothing-day/
 CATEGORIES:Community
 TRANSP:TRANSPARENT
@@ -1146,9 +1149,12 @@ DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20331125
 DTEND;VALUE=DATE:20331126
 SUMMARY:Buy Nothing Day
-DESCRIPTION:Buy Nothing Day\, observed on November 27\, encourages people a
- cross the United States to pause and recognize the people and causes behin
- d the day.\n\nhttps://todaycelebrates.com/holiday/buy-nothing-day/
+DESCRIPTION:Buy Nothing Day falls on the Friday after Thanksgiving in the U
+ nited States and Canada\, which is to say it is deliberately pinned to one
+  of the busiest shopping days of the year. The ask is a single thing: twen
+ ty-four hours of buying nothing at all. It is one of the few days on the c
+ alendar built as an argument against the day it shares.\n\nhttps://todayce
+ lebrates.com/holiday/buy-nothing-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/buy-nothing-day/
 CATEGORIES:Community
 TRANSP:TRANSPARENT
@@ -1161,9 +1167,12 @@ DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20341124
 DTEND;VALUE=DATE:20341125
 SUMMARY:Buy Nothing Day
-DESCRIPTION:Buy Nothing Day\, observed on November 27\, encourages people a
- cross the United States to pause and recognize the people and causes behin
- d the day.\n\nhttps://todaycelebrates.com/holiday/buy-nothing-day/
+DESCRIPTION:Buy Nothing Day falls on the Friday after Thanksgiving in the U
+ nited States and Canada\, which is to say it is deliberately pinned to one
+  of the busiest shopping days of the year. The ask is a single thing: twen
+ ty-four hours of buying nothing at all. It is one of the few days on the c
+ alendar built as an argument against the day it shares.\n\nhttps://todayce
+ lebrates.com/holiday/buy-nothing-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/buy-nothing-day/
 CATEGORIES:Community
 TRANSP:TRANSPARENT
@@ -1176,9 +1185,12 @@ DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20351123
 DTEND;VALUE=DATE:20351124
 SUMMARY:Buy Nothing Day
-DESCRIPTION:Buy Nothing Day\, observed on November 27\, encourages people a
- cross the United States to pause and recognize the people and causes behin
- d the day.\n\nhttps://todaycelebrates.com/holiday/buy-nothing-day/
+DESCRIPTION:Buy Nothing Day falls on the Friday after Thanksgiving in the U
+ nited States and Canada\, which is to say it is deliberately pinned to one
+  of the busiest shopping days of the year. The ask is a single thing: twen
+ ty-four hours of buying nothing at all. It is one of the few days on the c
+ alendar built as an argument against the day it shares.\n\nhttps://todayce
+ lebrates.com/holiday/buy-nothing-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/buy-nothing-day/
 CATEGORIES:Community
 TRANSP:TRANSPARENT
@@ -3447,14 +3459,19 @@ END:VEVENT
 BEGIN:VEVENT
 UID:humane-society-anniversary-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261122
-DTEND;VALUE=DATE:20261123
+DTSTART;VALUE=DATE:20271122
+DTEND;VALUE=DATE:20271123
 SUMMARY:Humane Society Anniversary Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:Humane Society Anniversary Day\, observed on November 22\, enco
- urages people across the United States to pause and recognize the people a
- nd causes behind the day.\n\nhttps://todaycelebrates.com/holiday/humane-so
- ciety-anniversary-day/
+DESCRIPTION:Humane Society Anniversary Day\, observed on November 22\, mark
+ s the founding of the organization known for most of its life as the Human
+ e Society of the United States. The date comes from an archive rather than
+  from the organization itself: North Carolina State University Libraries\,
+  which holds the group's records\, dates the founding to November 22\, 195
+ 4\, while the organization's own history gives only "November 1954." No fo
+ unding body\, proclamation or news report designates the observance\; it a
+ ppears only on calendar sites.\n\nhttps://todaycelebrates.com/holiday/huma
+ ne-society-anniversary-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/humane-society-anniversar
  y-day/
 CATEGORIES:Community
@@ -3612,8 +3629,8 @@ BEGIN:VEVENT
 UID:international-day-for-the-elimination-of-violence-against-women@todayce
  lebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261125
-DTEND;VALUE=DATE:20261126
+DTSTART;VALUE=DATE:20271125
+DTEND;VALUE=DATE:20271126
 SUMMARY:International Day for the Elimination of Violence against Women
 RRULE:FREQ=YEARLY
 DESCRIPTION:International Day for the Elimination of Violence against Women
@@ -4240,8 +4257,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:international-students-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261117
-DTEND;VALUE=DATE:20261118
+DTSTART;VALUE=DATE:20271117
+DTEND;VALUE=DATE:20271118
 SUMMARY:International Students' Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:International Students' Day\, observed on November 17\, encoura
@@ -5290,22 +5307,6 @@ CLASS:PUBLIC
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
-UID:national-adoption-day-20261121@todaycelebrates.com
-DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261121
-DTEND;VALUE=DATE:20261122
-SUMMARY:National Adoption Day
-DESCRIPTION:National Adoption Day\, observed on November 21\, encourages pe
- ople across the United States to pause and recognize the people and causes
-  behind the day.\n\nhttps://todaycelebrates.com/holiday/national-adoption-
- day/
-URL;VALUE=URI:https://todaycelebrates.com/holiday/national-adoption-day/
-CATEGORIES:Community
-TRANSP:TRANSPARENT
-CLASS:PUBLIC
-SEQUENCE:0
-END:VEVENT
-BEGIN:VEVENT
 UID:national-adoption-day-20271120@todaycelebrates.com
 DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20271120
@@ -5966,8 +5967,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-family-caregivers-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261125
-DTEND;VALUE=DATE:20261126
+DTSTART;VALUE=DATE:20271125
+DTEND;VALUE=DATE:20271126
 SUMMARY:National Family Caregivers Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:National Family Caregivers Day\, observed on November 25\, enco
@@ -8512,21 +8513,6 @@ CLASS:PUBLIC
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
-UID:secondhand-sunday-20261129@todaycelebrates.com
-DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
-SUMMARY:Secondhand Sunday
-DESCRIPTION:Secondhand Sunday\, observed on November 29\, encourages people
-  across the United States to pause and recognize the people and causes beh
- ind the day.\n\nhttps://todaycelebrates.com/holiday/secondhand-sunday/
-URL;VALUE=URI:https://todaycelebrates.com/holiday/secondhand-sunday/
-CATEGORIES:Community
-TRANSP:TRANSPARENT
-CLASS:PUBLIC
-SEQUENCE:0
-END:VEVENT
-BEGIN:VEVENT
 UID:secondhand-sunday-20271128@todaycelebrates.com
 DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20271128
@@ -8708,25 +8694,6 @@ DESCRIPTION:Single Working Women's Day\, observed on August 4\, encourages
  omens-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/single-working-womens-day
  /
-CATEGORIES:Community
-TRANSP:TRANSPARENT
-CLASS:PUBLIC
-SEQUENCE:0
-END:VEVENT
-BEGIN:VEVENT
-UID:small-business-saturday-20261128@todaycelebrates.com
-DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
-SUMMARY:Small Business Saturday
-DESCRIPTION:Small Business Saturday falls on the Saturday after Thanksgivin
- g\, wedged between Black Friday and Cyber Monday\, and it was created by a
-  credit card company. American Express launched it in 2010\, during the re
- cession\, to push some of the holiday weekend's spending toward small and 
- local businesses. Unlike the two days flanking it\, it has been formally d
- esignated by the United States Senate\, repeatedly and by name.\n\nhttps:/
- /todaycelebrates.com/holiday/small-business-saturday/
-URL;VALUE=URI:https://todaycelebrates.com/holiday/small-business-saturday/
 CATEGORIES:Community
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
@@ -9528,8 +9495,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:transgender-day-of-remembrance@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261120
-DTEND;VALUE=DATE:20261121
+DTSTART;VALUE=DATE:20271120
+DTEND;VALUE=DATE:20271121
 SUMMARY:Transgender Day of Remembrance
 RRULE:FREQ=YEARLY
 DESCRIPTION:Transgender Day of Remembrance\, observed on November 20\, enco
@@ -9987,13 +9954,15 @@ END:VEVENT
 BEGIN:VEVENT
 UID:world-hello-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261121
-DTEND;VALUE=DATE:20261122
+DTSTART;VALUE=DATE:20271121
+DTEND;VALUE=DATE:20271122
 SUMMARY:World Hello Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:World Hello Day\, observed on November 21\, encourages people a
- cross the United States to pause and recognize the people and causes behin
- d the day.\n\nhttps://todaycelebrates.com/holiday/world-hello-day/
+DESCRIPTION:World Hello Day falls on November 21 and asks almost nothing of
+  anyone: greet ten people. It was begun in response to the Arab-Israeli wa
+ r of October 1973\, by two brothers who spent their own money on postage\,
+  and its organizers say people in 180 countries have marked it since.\n\nh
+ ttps://todaycelebrates.com/holiday/world-hello-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/world-hello-day/
 CATEGORIES:Community
 TRANSP:TRANSPARENT
@@ -10072,8 +10041,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:world-toilet-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261119
-DTEND;VALUE=DATE:20261120
+DTSTART;VALUE=DATE:20271119
+DTEND;VALUE=DATE:20271120
 SUMMARY:World Toilet Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:World Toilet Day\, observed on November 19\, encourages people 
@@ -10296,6 +10265,483 @@ DESCRIPTION:Yom Kippur\, the Day of Atonement\, falls on the tenth day of T
  ifics are the rabbis' work.\n\nhttps://todaycelebrates.com/holiday/yom-kip
  pur/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/yom-kippur/
+CATEGORIES:Community
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:black-history-month-20270201@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270301
+SUMMARY:Black History Month
+DESCRIPTION:February is Black History Month. It grew out of Negro History W
+ eek\, which Carter G. Woodson and the Association for the Study of Negro L
+ ife and History announced in 1925 and first held in February 1926\, and be
+ came a full month in 1976\, the nation's bicentennial.\n\nhttps://todaycel
+ ebrates.com/holiday/black-history-month/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/black-history-month/
+CATEGORIES:Community
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:black-history-month-20280201@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20280201
+DTEND;VALUE=DATE:20280301
+SUMMARY:Black History Month
+DESCRIPTION:February is Black History Month. It grew out of Negro History W
+ eek\, which Carter G. Woodson and the Association for the Study of Negro L
+ ife and History announced in 1925 and first held in February 1926\, and be
+ came a full month in 1976\, the nation's bicentennial.\n\nhttps://todaycel
+ ebrates.com/holiday/black-history-month/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/black-history-month/
+CATEGORIES:Community
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:black-history-month-20290201@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20290201
+DTEND;VALUE=DATE:20290301
+SUMMARY:Black History Month
+DESCRIPTION:February is Black History Month. It grew out of Negro History W
+ eek\, which Carter G. Woodson and the Association for the Study of Negro L
+ ife and History announced in 1925 and first held in February 1926\, and be
+ came a full month in 1976\, the nation's bicentennial.\n\nhttps://todaycel
+ ebrates.com/holiday/black-history-month/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/black-history-month/
+CATEGORIES:Community
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:black-history-month-20300201@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20300201
+DTEND;VALUE=DATE:20300301
+SUMMARY:Black History Month
+DESCRIPTION:February is Black History Month. It grew out of Negro History W
+ eek\, which Carter G. Woodson and the Association for the Study of Negro L
+ ife and History announced in 1925 and first held in February 1926\, and be
+ came a full month in 1976\, the nation's bicentennial.\n\nhttps://todaycel
+ ebrates.com/holiday/black-history-month/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/black-history-month/
+CATEGORIES:Community
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:black-history-month-20310201@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20310201
+DTEND;VALUE=DATE:20310301
+SUMMARY:Black History Month
+DESCRIPTION:February is Black History Month. It grew out of Negro History W
+ eek\, which Carter G. Woodson and the Association for the Study of Negro L
+ ife and History announced in 1925 and first held in February 1926\, and be
+ came a full month in 1976\, the nation's bicentennial.\n\nhttps://todaycel
+ ebrates.com/holiday/black-history-month/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/black-history-month/
+CATEGORIES:Community
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:black-history-month-20320201@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20320201
+DTEND;VALUE=DATE:20320301
+SUMMARY:Black History Month
+DESCRIPTION:February is Black History Month. It grew out of Negro History W
+ eek\, which Carter G. Woodson and the Association for the Study of Negro L
+ ife and History announced in 1925 and first held in February 1926\, and be
+ came a full month in 1976\, the nation's bicentennial.\n\nhttps://todaycel
+ ebrates.com/holiday/black-history-month/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/black-history-month/
+CATEGORIES:Community
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:black-history-month-20330201@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20330201
+DTEND;VALUE=DATE:20330301
+SUMMARY:Black History Month
+DESCRIPTION:February is Black History Month. It grew out of Negro History W
+ eek\, which Carter G. Woodson and the Association for the Study of Negro L
+ ife and History announced in 1925 and first held in February 1926\, and be
+ came a full month in 1976\, the nation's bicentennial.\n\nhttps://todaycel
+ ebrates.com/holiday/black-history-month/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/black-history-month/
+CATEGORIES:Community
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:black-history-month-20340201@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20340201
+DTEND;VALUE=DATE:20340301
+SUMMARY:Black History Month
+DESCRIPTION:February is Black History Month. It grew out of Negro History W
+ eek\, which Carter G. Woodson and the Association for the Study of Negro L
+ ife and History announced in 1925 and first held in February 1926\, and be
+ came a full month in 1976\, the nation's bicentennial.\n\nhttps://todaycel
+ ebrates.com/holiday/black-history-month/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/black-history-month/
+CATEGORIES:Community
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:black-history-month-20350201@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20350201
+DTEND;VALUE=DATE:20350301
+SUMMARY:Black History Month
+DESCRIPTION:February is Black History Month. It grew out of Negro History W
+ eek\, which Carter G. Woodson and the Association for the Study of Negro L
+ ife and History announced in 1925 and first held in February 1926\, and be
+ came a full month in 1976\, the nation's bicentennial.\n\nhttps://todaycel
+ ebrates.com/holiday/black-history-month/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/black-history-month/
+CATEGORIES:Community
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:lent-20270210@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270326
+SUMMARY:Lent
+DESCRIPTION:Lent is a season of prayer\, fasting and almsgiving that prepar
+ es Christians for Easter. In the Catholic calendar it begins on Ash Wednes
+ day and ends at sundown on Holy Thursday.\n\nhttps://todaycelebrates.com/h
+ oliday/lent/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/lent/
+CATEGORIES:Community
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:lent-20280301@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20280301
+DTEND;VALUE=DATE:20280414
+SUMMARY:Lent
+DESCRIPTION:Lent is a season of prayer\, fasting and almsgiving that prepar
+ es Christians for Easter. In the Catholic calendar it begins on Ash Wednes
+ day and ends at sundown on Holy Thursday.\n\nhttps://todaycelebrates.com/h
+ oliday/lent/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/lent/
+CATEGORIES:Community
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:lent-20290214@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20290214
+DTEND;VALUE=DATE:20290330
+SUMMARY:Lent
+DESCRIPTION:Lent is a season of prayer\, fasting and almsgiving that prepar
+ es Christians for Easter. In the Catholic calendar it begins on Ash Wednes
+ day and ends at sundown on Holy Thursday.\n\nhttps://todaycelebrates.com/h
+ oliday/lent/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/lent/
+CATEGORIES:Community
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:lent-20300306@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20300306
+DTEND;VALUE=DATE:20300419
+SUMMARY:Lent
+DESCRIPTION:Lent is a season of prayer\, fasting and almsgiving that prepar
+ es Christians for Easter. In the Catholic calendar it begins on Ash Wednes
+ day and ends at sundown on Holy Thursday.\n\nhttps://todaycelebrates.com/h
+ oliday/lent/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/lent/
+CATEGORIES:Community
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:lent-20310226@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20310226
+DTEND;VALUE=DATE:20310411
+SUMMARY:Lent
+DESCRIPTION:Lent is a season of prayer\, fasting and almsgiving that prepar
+ es Christians for Easter. In the Catholic calendar it begins on Ash Wednes
+ day and ends at sundown on Holy Thursday.\n\nhttps://todaycelebrates.com/h
+ oliday/lent/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/lent/
+CATEGORIES:Community
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:lent-20320211@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20320211
+DTEND;VALUE=DATE:20320326
+SUMMARY:Lent
+DESCRIPTION:Lent is a season of prayer\, fasting and almsgiving that prepar
+ es Christians for Easter. In the Catholic calendar it begins on Ash Wednes
+ day and ends at sundown on Holy Thursday.\n\nhttps://todaycelebrates.com/h
+ oliday/lent/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/lent/
+CATEGORIES:Community
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:lent-20330302@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20330302
+DTEND;VALUE=DATE:20330415
+SUMMARY:Lent
+DESCRIPTION:Lent is a season of prayer\, fasting and almsgiving that prepar
+ es Christians for Easter. In the Catholic calendar it begins on Ash Wednes
+ day and ends at sundown on Holy Thursday.\n\nhttps://todaycelebrates.com/h
+ oliday/lent/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/lent/
+CATEGORIES:Community
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:lent-20340222@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20340222
+DTEND;VALUE=DATE:20340407
+SUMMARY:Lent
+DESCRIPTION:Lent is a season of prayer\, fasting and almsgiving that prepar
+ es Christians for Easter. In the Catholic calendar it begins on Ash Wednes
+ day and ends at sundown on Holy Thursday.\n\nhttps://todaycelebrates.com/h
+ oliday/lent/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/lent/
+CATEGORIES:Community
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:lent-20350207@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20350207
+DTEND;VALUE=DATE:20350323
+SUMMARY:Lent
+DESCRIPTION:Lent is a season of prayer\, fasting and almsgiving that prepar
+ es Christians for Easter. In the Catholic calendar it begins on Ash Wednes
+ day and ends at sundown on Holy Thursday.\n\nhttps://todaycelebrates.com/h
+ oliday/lent/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/lent/
+CATEGORIES:Community
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:national-impaired-driving-prevention-month-20261201@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20270101
+SUMMARY:National Impaired Driving Prevention Month
+DESCRIPTION:December is National Impaired Driving Prevention Month\, a nati
+ onal observance against driving under the influence of alcohol and drugs. 
+ The most recent presidential message recognizing it was issued on December
+  5\, 2025.\n\nhttps://todaycelebrates.com/holiday/national-impaired-drivin
+ g-prevention-month/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/national-impaired-driving
+ -prevention-month/
+CATEGORIES:Community
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:national-impaired-driving-prevention-month-20271201@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20280101
+SUMMARY:National Impaired Driving Prevention Month
+DESCRIPTION:December is National Impaired Driving Prevention Month\, a nati
+ onal observance against driving under the influence of alcohol and drugs. 
+ The most recent presidential message recognizing it was issued on December
+  5\, 2025.\n\nhttps://todaycelebrates.com/holiday/national-impaired-drivin
+ g-prevention-month/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/national-impaired-driving
+ -prevention-month/
+CATEGORIES:Community
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:national-impaired-driving-prevention-month-20281201@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20281201
+DTEND;VALUE=DATE:20290101
+SUMMARY:National Impaired Driving Prevention Month
+DESCRIPTION:December is National Impaired Driving Prevention Month\, a nati
+ onal observance against driving under the influence of alcohol and drugs. 
+ The most recent presidential message recognizing it was issued on December
+  5\, 2025.\n\nhttps://todaycelebrates.com/holiday/national-impaired-drivin
+ g-prevention-month/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/national-impaired-driving
+ -prevention-month/
+CATEGORIES:Community
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:national-impaired-driving-prevention-month-20291201@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20291201
+DTEND;VALUE=DATE:20300101
+SUMMARY:National Impaired Driving Prevention Month
+DESCRIPTION:December is National Impaired Driving Prevention Month\, a nati
+ onal observance against driving under the influence of alcohol and drugs. 
+ The most recent presidential message recognizing it was issued on December
+  5\, 2025.\n\nhttps://todaycelebrates.com/holiday/national-impaired-drivin
+ g-prevention-month/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/national-impaired-driving
+ -prevention-month/
+CATEGORIES:Community
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:national-impaired-driving-prevention-month-20301201@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20301201
+DTEND;VALUE=DATE:20310101
+SUMMARY:National Impaired Driving Prevention Month
+DESCRIPTION:December is National Impaired Driving Prevention Month\, a nati
+ onal observance against driving under the influence of alcohol and drugs. 
+ The most recent presidential message recognizing it was issued on December
+  5\, 2025.\n\nhttps://todaycelebrates.com/holiday/national-impaired-drivin
+ g-prevention-month/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/national-impaired-driving
+ -prevention-month/
+CATEGORIES:Community
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:national-impaired-driving-prevention-month-20311201@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20311201
+DTEND;VALUE=DATE:20320101
+SUMMARY:National Impaired Driving Prevention Month
+DESCRIPTION:December is National Impaired Driving Prevention Month\, a nati
+ onal observance against driving under the influence of alcohol and drugs. 
+ The most recent presidential message recognizing it was issued on December
+  5\, 2025.\n\nhttps://todaycelebrates.com/holiday/national-impaired-drivin
+ g-prevention-month/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/national-impaired-driving
+ -prevention-month/
+CATEGORIES:Community
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:national-impaired-driving-prevention-month-20321201@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20321201
+DTEND;VALUE=DATE:20330101
+SUMMARY:National Impaired Driving Prevention Month
+DESCRIPTION:December is National Impaired Driving Prevention Month\, a nati
+ onal observance against driving under the influence of alcohol and drugs. 
+ The most recent presidential message recognizing it was issued on December
+  5\, 2025.\n\nhttps://todaycelebrates.com/holiday/national-impaired-drivin
+ g-prevention-month/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/national-impaired-driving
+ -prevention-month/
+CATEGORIES:Community
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:national-impaired-driving-prevention-month-20331201@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20331201
+DTEND;VALUE=DATE:20340101
+SUMMARY:National Impaired Driving Prevention Month
+DESCRIPTION:December is National Impaired Driving Prevention Month\, a nati
+ onal observance against driving under the influence of alcohol and drugs. 
+ The most recent presidential message recognizing it was issued on December
+  5\, 2025.\n\nhttps://todaycelebrates.com/holiday/national-impaired-drivin
+ g-prevention-month/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/national-impaired-driving
+ -prevention-month/
+CATEGORIES:Community
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:national-impaired-driving-prevention-month-20341201@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20341201
+DTEND;VALUE=DATE:20350101
+SUMMARY:National Impaired Driving Prevention Month
+DESCRIPTION:December is National Impaired Driving Prevention Month\, a nati
+ onal observance against driving under the influence of alcohol and drugs. 
+ The most recent presidential message recognizing it was issued on December
+  5\, 2025.\n\nhttps://todaycelebrates.com/holiday/national-impaired-drivin
+ g-prevention-month/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/national-impaired-driving
+ -prevention-month/
+CATEGORIES:Community
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:national-impaired-driving-prevention-month-20351201@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20351201
+DTEND;VALUE=DATE:20360101
+SUMMARY:National Impaired Driving Prevention Month
+DESCRIPTION:December is National Impaired Driving Prevention Month\, a nati
+ onal observance against driving under the influence of alcohol and drugs. 
+ The most recent presidential message recognizing it was issued on December
+  5\, 2025.\n\nhttps://todaycelebrates.com/holiday/national-impaired-drivin
+ g-prevention-month/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/national-impaired-driving
+ -prevention-month/
 CATEGORIES:Community
 TRANSP:TRANSPARENT
 CLASS:PUBLIC

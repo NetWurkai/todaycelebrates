@@ -489,13 +489,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-electric-guitar-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
+DTSTART;VALUE=DATE:20271127
+DTEND;VALUE=DATE:20271128
 SUMMARY:National Electric Guitar Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:National Electric Guitar Day is a music-focused observance on N
- ovember 27\, celebrated by fans across the United States.\n\nhttps://today
- celebrates.com/holiday/national-electric-guitar-day/
+DESCRIPTION:National Electric Guitar Day falls on November 27\, the day Jim
+ i Hendrix was born in 1942 — though no source documents that the observa
+ nce was built around that\, or documents who built it at all. The instrume
+ nt's own history is well recorded\, and messier than the single-inventor v
+ ersion usually told. The electric guitar was not invented to sound differe
+ nt. It was invented to be louder.\n\nhttps://todaycelebrates.com/holiday/n
+ ational-electric-guitar-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-electric-guitar-
  day/
 CATEGORIES:Music
@@ -538,13 +542,16 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-jukebox-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261125
-DTEND;VALUE=DATE:20261126
+DTSTART;VALUE=DATE:20271125
+DTEND;VALUE=DATE:20271126
 SUMMARY:National Jukebox Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:National Jukebox Day is a music-focused observance on November 
- 25\, celebrated by fans across the United States.\n\nhttps://todaycelebrat
- es.com/holiday/national-jukebox-day/
+DESCRIPTION:National Jukebox Day falls on the Wednesday before Thanksgiving
+ \, which puts it on November 25 in 2026. It is a trade promotion rather th
+ an a civic observance: a jukebox company declared it in 2016 and picked th
+ e date because the night before Thanksgiving is the busiest bar night of t
+ he year. The machine it points back to is far better documented than the d
+ ay itself.\n\nhttps://todaycelebrates.com/holiday/national-jukebox-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-jukebox-day/
 CATEGORIES:Music
 TRANSP:TRANSPARENT

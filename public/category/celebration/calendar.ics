@@ -79,28 +79,18 @@ CLASS:PUBLIC
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
-UID:advent-sunday-20261129@todaycelebrates.com
-DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
-SUMMARY:Advent Sunday
-DESCRIPTION:Advent Sunday\, observed on November 29\, is a lighthearted hol
- iday celebrated across the United States.\n\nhttps://todaycelebrates.com/h
- oliday/advent-sunday/
-URL;VALUE=URI:https://todaycelebrates.com/holiday/advent-sunday/
-CATEGORIES:Celebration
-TRANSP:TRANSPARENT
-CLASS:PUBLIC
-SEQUENCE:0
-END:VEVENT
-BEGIN:VEVENT
 UID:advent-sunday-20271128@todaycelebrates.com
 DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20271128
 DTEND;VALUE=DATE:20271129
 SUMMARY:Advent Sunday
-DESCRIPTION:Advent Sunday\, observed on November 29\, is a lighthearted hol
- iday celebrated across the United States.\n\nhttps://todaycelebrates.com/h
+DESCRIPTION:Advent Sunday is the first day of the Christian liturgical year
+  in the Western churches\, and in 2026 it falls on November 29. The date m
+ oves because the rule behind it is anchored to a fixed point rather than a
+  fixed day: the season begins with Evening Prayer I of the Sunday that fal
+ ls on or closest to November 30. What it opens is four weeks of deliberate
+  waiting\, pointed at two arrivals at once — the birth remembered at Chr
+ istmas\, and a second coming still ahead.\n\nhttps://todaycelebrates.com/h
  oliday/advent-sunday/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/advent-sunday/
 CATEGORIES:Celebration
@@ -114,8 +104,13 @@ DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20281203
 DTEND;VALUE=DATE:20281204
 SUMMARY:Advent Sunday
-DESCRIPTION:Advent Sunday\, observed on November 29\, is a lighthearted hol
- iday celebrated across the United States.\n\nhttps://todaycelebrates.com/h
+DESCRIPTION:Advent Sunday is the first day of the Christian liturgical year
+  in the Western churches\, and in 2026 it falls on November 29. The date m
+ oves because the rule behind it is anchored to a fixed point rather than a
+  fixed day: the season begins with Evening Prayer I of the Sunday that fal
+ ls on or closest to November 30. What it opens is four weeks of deliberate
+  waiting\, pointed at two arrivals at once — the birth remembered at Chr
+ istmas\, and a second coming still ahead.\n\nhttps://todaycelebrates.com/h
  oliday/advent-sunday/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/advent-sunday/
 CATEGORIES:Celebration
@@ -129,8 +124,13 @@ DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20291202
 DTEND;VALUE=DATE:20291203
 SUMMARY:Advent Sunday
-DESCRIPTION:Advent Sunday\, observed on November 29\, is a lighthearted hol
- iday celebrated across the United States.\n\nhttps://todaycelebrates.com/h
+DESCRIPTION:Advent Sunday is the first day of the Christian liturgical year
+  in the Western churches\, and in 2026 it falls on November 29. The date m
+ oves because the rule behind it is anchored to a fixed point rather than a
+  fixed day: the season begins with Evening Prayer I of the Sunday that fal
+ ls on or closest to November 30. What it opens is four weeks of deliberate
+  waiting\, pointed at two arrivals at once — the birth remembered at Chr
+ istmas\, and a second coming still ahead.\n\nhttps://todaycelebrates.com/h
  oliday/advent-sunday/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/advent-sunday/
 CATEGORIES:Celebration
@@ -144,8 +144,13 @@ DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20301201
 DTEND;VALUE=DATE:20301202
 SUMMARY:Advent Sunday
-DESCRIPTION:Advent Sunday\, observed on November 29\, is a lighthearted hol
- iday celebrated across the United States.\n\nhttps://todaycelebrates.com/h
+DESCRIPTION:Advent Sunday is the first day of the Christian liturgical year
+  in the Western churches\, and in 2026 it falls on November 29. The date m
+ oves because the rule behind it is anchored to a fixed point rather than a
+  fixed day: the season begins with Evening Prayer I of the Sunday that fal
+ ls on or closest to November 30. What it opens is four weeks of deliberate
+  waiting\, pointed at two arrivals at once — the birth remembered at Chr
+ istmas\, and a second coming still ahead.\n\nhttps://todaycelebrates.com/h
  oliday/advent-sunday/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/advent-sunday/
 CATEGORIES:Celebration
@@ -159,8 +164,13 @@ DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20311130
 DTEND;VALUE=DATE:20311201
 SUMMARY:Advent Sunday
-DESCRIPTION:Advent Sunday\, observed on November 29\, is a lighthearted hol
- iday celebrated across the United States.\n\nhttps://todaycelebrates.com/h
+DESCRIPTION:Advent Sunday is the first day of the Christian liturgical year
+  in the Western churches\, and in 2026 it falls on November 29. The date m
+ oves because the rule behind it is anchored to a fixed point rather than a
+  fixed day: the season begins with Evening Prayer I of the Sunday that fal
+ ls on or closest to November 30. What it opens is four weeks of deliberate
+  waiting\, pointed at two arrivals at once — the birth remembered at Chr
+ istmas\, and a second coming still ahead.\n\nhttps://todaycelebrates.com/h
  oliday/advent-sunday/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/advent-sunday/
 CATEGORIES:Celebration
@@ -174,8 +184,13 @@ DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20321128
 DTEND;VALUE=DATE:20321129
 SUMMARY:Advent Sunday
-DESCRIPTION:Advent Sunday\, observed on November 29\, is a lighthearted hol
- iday celebrated across the United States.\n\nhttps://todaycelebrates.com/h
+DESCRIPTION:Advent Sunday is the first day of the Christian liturgical year
+  in the Western churches\, and in 2026 it falls on November 29. The date m
+ oves because the rule behind it is anchored to a fixed point rather than a
+  fixed day: the season begins with Evening Prayer I of the Sunday that fal
+ ls on or closest to November 30. What it opens is four weeks of deliberate
+  waiting\, pointed at two arrivals at once — the birth remembered at Chr
+ istmas\, and a second coming still ahead.\n\nhttps://todaycelebrates.com/h
  oliday/advent-sunday/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/advent-sunday/
 CATEGORIES:Celebration
@@ -189,8 +204,13 @@ DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20331127
 DTEND;VALUE=DATE:20331128
 SUMMARY:Advent Sunday
-DESCRIPTION:Advent Sunday\, observed on November 29\, is a lighthearted hol
- iday celebrated across the United States.\n\nhttps://todaycelebrates.com/h
+DESCRIPTION:Advent Sunday is the first day of the Christian liturgical year
+  in the Western churches\, and in 2026 it falls on November 29. The date m
+ oves because the rule behind it is anchored to a fixed point rather than a
+  fixed day: the season begins with Evening Prayer I of the Sunday that fal
+ ls on or closest to November 30. What it opens is four weeks of deliberate
+  waiting\, pointed at two arrivals at once — the birth remembered at Chr
+ istmas\, and a second coming still ahead.\n\nhttps://todaycelebrates.com/h
  oliday/advent-sunday/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/advent-sunday/
 CATEGORIES:Celebration
@@ -204,8 +224,13 @@ DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20341203
 DTEND;VALUE=DATE:20341204
 SUMMARY:Advent Sunday
-DESCRIPTION:Advent Sunday\, observed on November 29\, is a lighthearted hol
- iday celebrated across the United States.\n\nhttps://todaycelebrates.com/h
+DESCRIPTION:Advent Sunday is the first day of the Christian liturgical year
+  in the Western churches\, and in 2026 it falls on November 29. The date m
+ oves because the rule behind it is anchored to a fixed point rather than a
+  fixed day: the season begins with Evening Prayer I of the Sunday that fal
+ ls on or closest to November 30. What it opens is four weeks of deliberate
+  waiting\, pointed at two arrivals at once — the birth remembered at Chr
+ istmas\, and a second coming still ahead.\n\nhttps://todaycelebrates.com/h
  oliday/advent-sunday/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/advent-sunday/
 CATEGORIES:Celebration
@@ -219,8 +244,13 @@ DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20351202
 DTEND;VALUE=DATE:20351203
 SUMMARY:Advent Sunday
-DESCRIPTION:Advent Sunday\, observed on November 29\, is a lighthearted hol
- iday celebrated across the United States.\n\nhttps://todaycelebrates.com/h
+DESCRIPTION:Advent Sunday is the first day of the Christian liturgical year
+  in the Western churches\, and in 2026 it falls on November 29. The date m
+ oves because the rule behind it is anchored to a fixed point rather than a
+  fixed day: the season begins with Evening Prayer I of the Sunday that fal
+ ls on or closest to November 30. What it opens is four weeks of deliberate
+  waiting\, pointed at two arrivals at once — the birth remembered at Chr
+ istmas\, and a second coming still ahead.\n\nhttps://todaycelebrates.com/h
  oliday/advent-sunday/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/advent-sunday/
 CATEGORIES:Celebration
@@ -247,13 +277,18 @@ END:VEVENT
 BEGIN:VEVENT
 UID:africa-industrialization-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261120
-DTEND;VALUE=DATE:20261121
+DTSTART;VALUE=DATE:20271120
+DTEND;VALUE=DATE:20271121
 SUMMARY:Africa Industrialization Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:Africa Industrialization Day\, observed on November 20\, is a l
- ighthearted holiday celebrated across the United States.\n\nhttps://todayc
- elebrates.com/holiday/africa-industrialization-day/
+DESCRIPTION:Africa Industrialization Day falls on November 20 by proclamati
+ on of the UN General Assembly\, which designated it in December 1989 withi
+ n the framework of the Second Industrial Development Decade for Africa. It
+  is an advocacy day rather than a celebration: its subject is manufacturin
+ g on the continent and what stands in the way of more of it. Since 2018 th
+ e date has anchored a longer African Union event\, Africa Industrialisatio
+ n Week.\n\nhttps://todaycelebrates.com/holiday/africa-industrialization-da
+ y/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/africa-industrialization-
  day/
 CATEGORIES:Celebration
@@ -715,8 +750,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:beautiful-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261120
-DTEND;VALUE=DATE:20261121
+DTSTART;VALUE=DATE:20271120
+DTEND;VALUE=DATE:20271121
 SUMMARY:Beautiful Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:Beautiful Day\, observed on November 20\, is a lighthearted hol
@@ -836,26 +871,6 @@ DESCRIPTION:Biological Clock Day\, observed on April 28\, is a lighthearted
   holiday celebrated across the United States.\n\nhttps://todaycelebrates.c
  om/holiday/biological-clock-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/biological-clock-day/
-CATEGORIES:Celebration
-TRANSP:TRANSPARENT
-CLASS:PUBLIC
-SEQUENCE:0
-END:VEVENT
-BEGIN:VEVENT
-UID:black-friday-20261127@todaycelebrates.com
-DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-SUMMARY:Black Friday
-DESCRIPTION:Black Friday is the Friday after Thanksgiving and the conventio
- nal opening of the American Christmas shopping season. The tidy explanatio
- n of its name — that it marks the day retailers' books finally turn from
-  red ink to black — is not where the term came from\, and Britannica cal
- ls that version untrue. The phrase began as a complaint about crowds\, in 
- Philadelphia\, and was rebranded into a compliment by retailers roughly a 
- quarter of a century later.\n\nhttps://todaycelebrates.com/holiday/black-f
- riday/
-URL;VALUE=URI:https://todaycelebrates.com/holiday/black-friday/
 CATEGORIES:Celebration
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
@@ -1443,8 +1458,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:brownielocks-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261124
-DTEND;VALUE=DATE:20261125
+DTSTART;VALUE=DATE:20271124
+DTEND;VALUE=DATE:20271125
 SUMMARY:Brownielocks Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:Brownielocks Day\, observed on November 24\, is a lighthearted 
@@ -1791,13 +1806,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:celebrate-your-unique-talent-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261124
-DTEND;VALUE=DATE:20261125
+DTSTART;VALUE=DATE:20271124
+DTEND;VALUE=DATE:20271125
 SUMMARY:Celebrate Your Unique Talent Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:Celebrate Your Unique Talent Day\, observed on November 24\, is
-  a lighthearted holiday celebrated across the United States.\n\nhttps://to
- daycelebrates.com/holiday/celebrate-your-unique-talent-day/
+DESCRIPTION:Celebrate Your Unique Talent Day is observed on November 24\, a
+ nd nothing is known about where it came from: no founder\, no first year\,
+  no reason for the date. What can be said with a source is odder — that 
+ the English word "talent" began as a unit of weight\, took its modern mean
+ ing from a parable about money\, and that the federal government counts ho
+ w many American adults actually make or perform anything.\n\nhttps://today
+ celebrates.com/holiday/celebrate-your-unique-talent-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/celebrate-your-unique-tal
  ent-day/
 CATEGORIES:Celebration
@@ -2542,8 +2561,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:customer-is-wrong-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
+DTSTART;VALUE=DATE:20271129
+DTEND;VALUE=DATE:20271130
 SUMMARY:Customer is Wrong Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:Customer is Wrong Day\, observed on November 29\, is a lighthea
@@ -2592,8 +2611,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:day-of-the-covenant@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261126
-DTEND;VALUE=DATE:20261127
+DTSTART;VALUE=DATE:20271126
+DTEND;VALUE=DATE:20271127
 SUMMARY:Day of the Covenant
 RRULE:FREQ=YEARLY
 DESCRIPTION:Day of the Covenant\, observed on November 26\, is a lightheart
@@ -3128,8 +3147,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:doctor-who-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261123
-DTEND;VALUE=DATE:20261124
+DTSTART;VALUE=DATE:20271123
+DTEND;VALUE=DATE:20271124
 SUMMARY:Doctor Who Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:Doctor Who Day\, observed on November 23\, is a lighthearted ho
@@ -4531,8 +4550,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:go-for-a-ride-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261122
-DTEND;VALUE=DATE:20261123
+DTSTART;VALUE=DATE:20271122
+DTEND;VALUE=DATE:20271123
 SUMMARY:Go For a Ride Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:Go For a Ride Day\, observed on November 22\, is a lighthearted
@@ -4564,13 +4583,16 @@ END:VEVENT
 BEGIN:VEVENT
 UID:good-grief-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261126
-DTEND;VALUE=DATE:20261127
+DTSTART;VALUE=DATE:20271126
+DTEND;VALUE=DATE:20271127
 SUMMARY:Good Grief Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:Good Grief Day\, observed on November 26\, is a lighthearted ho
- liday celebrated across the United States.\n\nhttps://todaycelebrates.com/
- holiday/good-grief-day/
+DESCRIPTION:Good Grief Day falls on November 26\, which is the birthday of 
+ Charles M. Schulz\, who drew Peanuts for very nearly fifty years. The name
+  borrows Charlie Brown's standard exclamation — Merriam-Webster lists "g
+ ood grief" as an informal phrase "used to express surprise or annoyance." 
+ Who attached it to this date\, and when\, cannot be established from any r
+ eliable source.\n\nhttps://todaycelebrates.com/holiday/good-grief-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/good-grief-day/
 CATEGORIES:Celebration
 TRANSP:TRANSPARENT
@@ -5433,8 +5455,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:international-aura-awareness-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
+DTSTART;VALUE=DATE:20271128
+DTEND;VALUE=DATE:20271129
 SUMMARY:International Aura Awareness Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:International Aura Awareness Day\, observed on November 28\, is
@@ -6405,26 +6427,6 @@ CLASS:PUBLIC
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
-UID:kwanzaa@todaycelebrates.com
-DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261226
-DTEND;VALUE=DATE:20261227
-SUMMARY:Kwanzaa
-RRULE:FREQ=YEARLY
-DESCRIPTION:Kwanzaa runs for seven days\, from December 26 through January 
- 1\, and is an African American and Pan-African holiday organized around se
- ven principles rather than a single event. Maulana Karenga created it in 1
- 966\, which makes it unusual among holidays: its founder is living\, has p
- ublished a book on it\, and maintains an authoritative account of what it 
- is. One thing it is not\, on his own insistence\, is a substitute for Chri
- stmas.\n\nhttps://todaycelebrates.com/holiday/kwanzaa/
-URL;VALUE=URI:https://todaycelebrates.com/holiday/kwanzaa/
-CATEGORIES:Celebration
-TRANSP:TRANSPARENT
-CLASS:PUBLIC
-SEQUENCE:0
-END:VEVENT
-BEGIN:VEVENT
 UID:labor-day-20270906@todaycelebrates.com
 DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20270906
@@ -6887,8 +6889,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:make-your-own-head-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
+DTSTART;VALUE=DATE:20271128
+DTEND;VALUE=DATE:20271129
 SUMMARY:Make Your Own Head Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:Make Your Own Head Day\, observed on November 28\, is a lighthe
@@ -7472,8 +7474,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-absurdity-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261120
-DTEND;VALUE=DATE:20261121
+DTSTART;VALUE=DATE:20271120
+DTEND;VALUE=DATE:20271121
 SUMMARY:National Absurdity Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:National Absurdity Day\, observed on November 20\, is a lighthe
@@ -8885,8 +8887,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-entrepreneurs-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261117
-DTEND;VALUE=DATE:20261118
+DTSTART;VALUE=DATE:20271117
+DTEND;VALUE=DATE:20271118
 SUMMARY:National Entrepreneurs' Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:National Entrepreneurs' Day falls on the third Tuesday of Novem
@@ -10084,9 +10086,13 @@ DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 SUMMARY:National Mason Jar Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:National Mason Jar Day\, observed on November 30\, is a lighthe
- arted holiday celebrated across the United States.\n\nhttps://todaycelebra
- tes.com/holiday/national-mason-jar-day/
+DESCRIPTION:National Mason Jar Day falls on November 30\, the date embossed
+  on the base of millions of old glass jars. It marks U.S. patent No. 22\,1
+ 86\, "Improvements in the Necks of Bottles\, Jars\, &c.\," dated November 
+ 30\, 1858 and credited to John Landis Mason\, a New York tinsmith who solv
+ ed home canning's sealing problem\, signed the rights away\, and died brok
+ e. The patent is well documented. The observance built on top of it is not
+ .\n\nhttps://todaycelebrates.com/holiday/national-mason-jar-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-mason-jar-day/
 CATEGORIES:Celebration
 TRANSP:TRANSPARENT
@@ -11335,13 +11341,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-square-dance-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
+DTSTART;VALUE=DATE:20271129
+DTEND;VALUE=DATE:20271130
 SUMMARY:National Square Dance Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:National Square Dance Day\, observed on November 29\, is a ligh
- thearted holiday celebrated across the United States.\n\nhttps://todaycele
- brates.com/holiday/national-square-dance-day/
+DESCRIPTION:National Square Dance Day is marked on November 29\, and nothin
+ g documents who started it or why that date. What sits underneath the obse
+ rvance is far better recorded: a dance assembled from English and French f
+ igures\, a calling tradition with African American roots\, and a 1982 act 
+ of Congress that made the square dance the national folk dance of the Unit
+ ed States for exactly two years.\n\nhttps://todaycelebrates.com/holiday/na
+ tional-square-dance-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-square-dance-day
  /
 CATEGORIES:Celebration
@@ -12908,8 +12918,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:pie-in-the-face-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
+DTSTART;VALUE=DATE:20271127
+DTEND;VALUE=DATE:20271128
 SUMMARY:Pie in the Face Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:Pie in the Face Day\, observed on November 27\, is a lightheart
@@ -14232,8 +14242,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:start-your-own-country-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261122
-DTEND;VALUE=DATE:20261123
+DTSTART;VALUE=DATE:20271122
+DTEND;VALUE=DATE:20271123
 SUMMARY:Start Your Own Country Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:Start Your Own Country Day\, observed on November 22\, is a lig
@@ -14307,21 +14317,6 @@ DESCRIPTION:Still Need to Do Day\, observed on December 29\, is a lighthear
  ted holiday celebrated across the United States.\n\nhttps://todaycelebrate
  s.com/holiday/still-need-to-do-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/still-need-to-do-day/
-CATEGORIES:Celebration
-TRANSP:TRANSPARENT
-CLASS:PUBLIC
-SEQUENCE:0
-END:VEVENT
-BEGIN:VEVENT
-UID:stir-up-sunday-20261122@todaycelebrates.com
-DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261122
-DTEND;VALUE=DATE:20261123
-SUMMARY:Stir-up Sunday
-DESCRIPTION:Stir-up Sunday\, observed on November 22\, is a lighthearted ho
- liday celebrated across the United States.\n\nhttps://todaycelebrates.com/
- holiday/stir-up-sunday/
-URL;VALUE=URI:https://todaycelebrates.com/holiday/stir-up-sunday/
 CATEGORIES:Celebration
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
@@ -14954,25 +14949,6 @@ CLASS:PUBLIC
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
-UID:thanksgiving-day-20261126@todaycelebrates.com
-DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261126
-DTEND;VALUE=DATE:20261127
-SUMMARY:Thanksgiving Day
-DESCRIPTION:Thanksgiving falls on the fourth Thursday of November — Novem
- ber 26 in 2026 — and is a federal holiday. The story most people know\, 
- a 1621 feast at Plymouth\, rests on a single eyewitness letter that never 
- uses the word. The national holiday itself came later and more bureaucrati
- cally: presidential proclamations\, a magazine editor's years-long campaig
- n\, a Civil War\, and a 1941 argument over the Christmas shopping calendar
- .\n\nhttps://todaycelebrates.com/holiday/thanksgiving-day/
-URL;VALUE=URI:https://todaycelebrates.com/holiday/thanksgiving-day/
-CATEGORIES:Celebration
-TRANSP:TRANSPARENT
-CLASS:PUBLIC
-SEQUENCE:0
-END:VEVENT
-BEGIN:VEVENT
 UID:thanksgiving-day-20271125@todaycelebrates.com
 DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20271125
@@ -15521,29 +15497,17 @@ CLASS:PUBLIC
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
-UID:tie-one-on-day-20261125@todaycelebrates.com
-DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261125
-DTEND;VALUE=DATE:20261126
-SUMMARY:Tie One On Day
-DESCRIPTION:Tie One On Day\, observed on November 25\, is a lighthearted ho
- liday celebrated across the United States.\n\nhttps://todaycelebrates.com/
- holiday/tie-one-on-day/
-URL;VALUE=URI:https://todaycelebrates.com/holiday/tie-one-on-day/
-CATEGORIES:Celebration
-TRANSP:TRANSPARENT
-CLASS:PUBLIC
-SEQUENCE:0
-END:VEVENT
-BEGIN:VEVENT
 UID:tie-one-on-day-20271124@todaycelebrates.com
 DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20271124
 DTEND;VALUE=DATE:20271125
 SUMMARY:Tie One On Day
-DESCRIPTION:Tie One On Day\, observed on November 25\, is a lighthearted ho
- liday celebrated across the United States.\n\nhttps://todaycelebrates.com/
- holiday/tie-one-on-day/
+DESCRIPTION:Tie One On Day falls on the day before Thanksgiving\, which put
+ s it on November 25 in 2026\, and despite the name it has nothing to do wi
+ th drinking. The "one" is an apron. EllynAnne Geisel\, a Colorado writer a
+ nd apron collector\, began the day after she wrapped a baked good in an ap
+ ron\, tucked in a note\, and gave it to a neighbor who was having a hard t
+ ime.\n\nhttps://todaycelebrates.com/holiday/tie-one-on-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/tie-one-on-day/
 CATEGORIES:Celebration
 TRANSP:TRANSPARENT
@@ -15556,9 +15520,12 @@ DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20281122
 DTEND;VALUE=DATE:20281123
 SUMMARY:Tie One On Day
-DESCRIPTION:Tie One On Day\, observed on November 25\, is a lighthearted ho
- liday celebrated across the United States.\n\nhttps://todaycelebrates.com/
- holiday/tie-one-on-day/
+DESCRIPTION:Tie One On Day falls on the day before Thanksgiving\, which put
+ s it on November 25 in 2026\, and despite the name it has nothing to do wi
+ th drinking. The "one" is an apron. EllynAnne Geisel\, a Colorado writer a
+ nd apron collector\, began the day after she wrapped a baked good in an ap
+ ron\, tucked in a note\, and gave it to a neighbor who was having a hard t
+ ime.\n\nhttps://todaycelebrates.com/holiday/tie-one-on-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/tie-one-on-day/
 CATEGORIES:Celebration
 TRANSP:TRANSPARENT
@@ -15571,9 +15538,12 @@ DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20291121
 DTEND;VALUE=DATE:20291122
 SUMMARY:Tie One On Day
-DESCRIPTION:Tie One On Day\, observed on November 25\, is a lighthearted ho
- liday celebrated across the United States.\n\nhttps://todaycelebrates.com/
- holiday/tie-one-on-day/
+DESCRIPTION:Tie One On Day falls on the day before Thanksgiving\, which put
+ s it on November 25 in 2026\, and despite the name it has nothing to do wi
+ th drinking. The "one" is an apron. EllynAnne Geisel\, a Colorado writer a
+ nd apron collector\, began the day after she wrapped a baked good in an ap
+ ron\, tucked in a note\, and gave it to a neighbor who was having a hard t
+ ime.\n\nhttps://todaycelebrates.com/holiday/tie-one-on-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/tie-one-on-day/
 CATEGORIES:Celebration
 TRANSP:TRANSPARENT
@@ -15586,9 +15556,12 @@ DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20301127
 DTEND;VALUE=DATE:20301128
 SUMMARY:Tie One On Day
-DESCRIPTION:Tie One On Day\, observed on November 25\, is a lighthearted ho
- liday celebrated across the United States.\n\nhttps://todaycelebrates.com/
- holiday/tie-one-on-day/
+DESCRIPTION:Tie One On Day falls on the day before Thanksgiving\, which put
+ s it on November 25 in 2026\, and despite the name it has nothing to do wi
+ th drinking. The "one" is an apron. EllynAnne Geisel\, a Colorado writer a
+ nd apron collector\, began the day after she wrapped a baked good in an ap
+ ron\, tucked in a note\, and gave it to a neighbor who was having a hard t
+ ime.\n\nhttps://todaycelebrates.com/holiday/tie-one-on-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/tie-one-on-day/
 CATEGORIES:Celebration
 TRANSP:TRANSPARENT
@@ -15601,9 +15574,12 @@ DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20311126
 DTEND;VALUE=DATE:20311127
 SUMMARY:Tie One On Day
-DESCRIPTION:Tie One On Day\, observed on November 25\, is a lighthearted ho
- liday celebrated across the United States.\n\nhttps://todaycelebrates.com/
- holiday/tie-one-on-day/
+DESCRIPTION:Tie One On Day falls on the day before Thanksgiving\, which put
+ s it on November 25 in 2026\, and despite the name it has nothing to do wi
+ th drinking. The "one" is an apron. EllynAnne Geisel\, a Colorado writer a
+ nd apron collector\, began the day after she wrapped a baked good in an ap
+ ron\, tucked in a note\, and gave it to a neighbor who was having a hard t
+ ime.\n\nhttps://todaycelebrates.com/holiday/tie-one-on-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/tie-one-on-day/
 CATEGORIES:Celebration
 TRANSP:TRANSPARENT
@@ -15616,9 +15592,12 @@ DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20321124
 DTEND;VALUE=DATE:20321125
 SUMMARY:Tie One On Day
-DESCRIPTION:Tie One On Day\, observed on November 25\, is a lighthearted ho
- liday celebrated across the United States.\n\nhttps://todaycelebrates.com/
- holiday/tie-one-on-day/
+DESCRIPTION:Tie One On Day falls on the day before Thanksgiving\, which put
+ s it on November 25 in 2026\, and despite the name it has nothing to do wi
+ th drinking. The "one" is an apron. EllynAnne Geisel\, a Colorado writer a
+ nd apron collector\, began the day after she wrapped a baked good in an ap
+ ron\, tucked in a note\, and gave it to a neighbor who was having a hard t
+ ime.\n\nhttps://todaycelebrates.com/holiday/tie-one-on-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/tie-one-on-day/
 CATEGORIES:Celebration
 TRANSP:TRANSPARENT
@@ -15631,9 +15610,12 @@ DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20331123
 DTEND;VALUE=DATE:20331124
 SUMMARY:Tie One On Day
-DESCRIPTION:Tie One On Day\, observed on November 25\, is a lighthearted ho
- liday celebrated across the United States.\n\nhttps://todaycelebrates.com/
- holiday/tie-one-on-day/
+DESCRIPTION:Tie One On Day falls on the day before Thanksgiving\, which put
+ s it on November 25 in 2026\, and despite the name it has nothing to do wi
+ th drinking. The "one" is an apron. EllynAnne Geisel\, a Colorado writer a
+ nd apron collector\, began the day after she wrapped a baked good in an ap
+ ron\, tucked in a note\, and gave it to a neighbor who was having a hard t
+ ime.\n\nhttps://todaycelebrates.com/holiday/tie-one-on-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/tie-one-on-day/
 CATEGORIES:Celebration
 TRANSP:TRANSPARENT
@@ -15646,9 +15628,12 @@ DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20341122
 DTEND;VALUE=DATE:20341123
 SUMMARY:Tie One On Day
-DESCRIPTION:Tie One On Day\, observed on November 25\, is a lighthearted ho
- liday celebrated across the United States.\n\nhttps://todaycelebrates.com/
- holiday/tie-one-on-day/
+DESCRIPTION:Tie One On Day falls on the day before Thanksgiving\, which put
+ s it on November 25 in 2026\, and despite the name it has nothing to do wi
+ th drinking. The "one" is an apron. EllynAnne Geisel\, a Colorado writer a
+ nd apron collector\, began the day after she wrapped a baked good in an ap
+ ron\, tucked in a note\, and gave it to a neighbor who was having a hard t
+ ime.\n\nhttps://todaycelebrates.com/holiday/tie-one-on-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/tie-one-on-day/
 CATEGORIES:Celebration
 TRANSP:TRANSPARENT
@@ -15661,9 +15646,12 @@ DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20351121
 DTEND;VALUE=DATE:20351122
 SUMMARY:Tie One On Day
-DESCRIPTION:Tie One On Day\, observed on November 25\, is a lighthearted ho
- liday celebrated across the United States.\n\nhttps://todaycelebrates.com/
- holiday/tie-one-on-day/
+DESCRIPTION:Tie One On Day falls on the day before Thanksgiving\, which put
+ s it on November 25 in 2026\, and despite the name it has nothing to do wi
+ th drinking. The "one" is an apron. EllynAnne Geisel\, a Colorado writer a
+ nd apron collector\, began the day after she wrapped a baked good in an ap
+ ron\, tucked in a note\, and gave it to a neighbor who was having a hard t
+ ime.\n\nhttps://todaycelebrates.com/holiday/tie-one-on-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/tie-one-on-day/
 CATEGORIES:Celebration
 TRANSP:TRANSPARENT
@@ -16292,8 +16280,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:what-do-you-love-about-america-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261125
-DTEND;VALUE=DATE:20261126
+DTSTART;VALUE=DATE:20271125
+DTEND;VALUE=DATE:20271126
 SUMMARY:What Do You Love About America Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:What Do You Love About America Day\, observed on November 25\, 
@@ -16374,8 +16362,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:william-tell-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261118
-DTEND;VALUE=DATE:20261119
+DTSTART;VALUE=DATE:20271118
+DTEND;VALUE=DATE:20271119
 SUMMARY:William Tell Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:William Tell Day\, observed on November 18\, is a lighthearted 
@@ -16917,8 +16905,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:world-peace-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261117
-DTEND;VALUE=DATE:20261118
+DTSTART;VALUE=DATE:20271117
+DTEND;VALUE=DATE:20271118
 SUMMARY:World Peace Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:World Peace Day turns up on November 17 in most American day-of
@@ -16973,8 +16961,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:world-philosophy-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261119
-DTEND;VALUE=DATE:20261120
+DTSTART;VALUE=DATE:20271119
+DTEND;VALUE=DATE:20271120
 SUMMARY:World Philosophy Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:World Philosophy Day\, observed on November 19\, is a lighthear
@@ -17492,6 +17480,196 @@ DESCRIPTION:Yule\, observed on December 21\, is a lighthearted holiday cele
  brated across the United States.\n\nhttps://todaycelebrates.com/holiday/yu
  le/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/yule/
+CATEGORIES:Celebration
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:kwanzaa-20261226@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20270102
+SUMMARY:Kwanzaa
+DESCRIPTION:Kwanzaa runs for seven days\, from December 26 through January 
+ 1\, and is an African American and Pan-African holiday organized around se
+ ven principles rather than a single event. Maulana Karenga created it in 1
+ 966\, which makes it unusual among holidays: its founder is living\, has p
+ ublished a book on it\, and maintains an authoritative account of what it 
+ is. One thing it is not\, on his own insistence\, is a substitute for Chri
+ stmas.\n\nhttps://todaycelebrates.com/holiday/kwanzaa/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/kwanzaa/
+CATEGORIES:Celebration
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:kwanzaa-20271226@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20271226
+DTEND;VALUE=DATE:20280102
+SUMMARY:Kwanzaa
+DESCRIPTION:Kwanzaa runs for seven days\, from December 26 through January 
+ 1\, and is an African American and Pan-African holiday organized around se
+ ven principles rather than a single event. Maulana Karenga created it in 1
+ 966\, which makes it unusual among holidays: its founder is living\, has p
+ ublished a book on it\, and maintains an authoritative account of what it 
+ is. One thing it is not\, on his own insistence\, is a substitute for Chri
+ stmas.\n\nhttps://todaycelebrates.com/holiday/kwanzaa/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/kwanzaa/
+CATEGORIES:Celebration
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:kwanzaa-20281226@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20281226
+DTEND;VALUE=DATE:20290102
+SUMMARY:Kwanzaa
+DESCRIPTION:Kwanzaa runs for seven days\, from December 26 through January 
+ 1\, and is an African American and Pan-African holiday organized around se
+ ven principles rather than a single event. Maulana Karenga created it in 1
+ 966\, which makes it unusual among holidays: its founder is living\, has p
+ ublished a book on it\, and maintains an authoritative account of what it 
+ is. One thing it is not\, on his own insistence\, is a substitute for Chri
+ stmas.\n\nhttps://todaycelebrates.com/holiday/kwanzaa/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/kwanzaa/
+CATEGORIES:Celebration
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:kwanzaa-20291226@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20291226
+DTEND;VALUE=DATE:20300102
+SUMMARY:Kwanzaa
+DESCRIPTION:Kwanzaa runs for seven days\, from December 26 through January 
+ 1\, and is an African American and Pan-African holiday organized around se
+ ven principles rather than a single event. Maulana Karenga created it in 1
+ 966\, which makes it unusual among holidays: its founder is living\, has p
+ ublished a book on it\, and maintains an authoritative account of what it 
+ is. One thing it is not\, on his own insistence\, is a substitute for Chri
+ stmas.\n\nhttps://todaycelebrates.com/holiday/kwanzaa/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/kwanzaa/
+CATEGORIES:Celebration
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:kwanzaa-20301226@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20301226
+DTEND;VALUE=DATE:20310102
+SUMMARY:Kwanzaa
+DESCRIPTION:Kwanzaa runs for seven days\, from December 26 through January 
+ 1\, and is an African American and Pan-African holiday organized around se
+ ven principles rather than a single event. Maulana Karenga created it in 1
+ 966\, which makes it unusual among holidays: its founder is living\, has p
+ ublished a book on it\, and maintains an authoritative account of what it 
+ is. One thing it is not\, on his own insistence\, is a substitute for Chri
+ stmas.\n\nhttps://todaycelebrates.com/holiday/kwanzaa/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/kwanzaa/
+CATEGORIES:Celebration
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:kwanzaa-20311226@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20311226
+DTEND;VALUE=DATE:20320102
+SUMMARY:Kwanzaa
+DESCRIPTION:Kwanzaa runs for seven days\, from December 26 through January 
+ 1\, and is an African American and Pan-African holiday organized around se
+ ven principles rather than a single event. Maulana Karenga created it in 1
+ 966\, which makes it unusual among holidays: its founder is living\, has p
+ ublished a book on it\, and maintains an authoritative account of what it 
+ is. One thing it is not\, on his own insistence\, is a substitute for Chri
+ stmas.\n\nhttps://todaycelebrates.com/holiday/kwanzaa/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/kwanzaa/
+CATEGORIES:Celebration
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:kwanzaa-20321226@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20321226
+DTEND;VALUE=DATE:20330102
+SUMMARY:Kwanzaa
+DESCRIPTION:Kwanzaa runs for seven days\, from December 26 through January 
+ 1\, and is an African American and Pan-African holiday organized around se
+ ven principles rather than a single event. Maulana Karenga created it in 1
+ 966\, which makes it unusual among holidays: its founder is living\, has p
+ ublished a book on it\, and maintains an authoritative account of what it 
+ is. One thing it is not\, on his own insistence\, is a substitute for Chri
+ stmas.\n\nhttps://todaycelebrates.com/holiday/kwanzaa/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/kwanzaa/
+CATEGORIES:Celebration
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:kwanzaa-20331226@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20331226
+DTEND;VALUE=DATE:20340102
+SUMMARY:Kwanzaa
+DESCRIPTION:Kwanzaa runs for seven days\, from December 26 through January 
+ 1\, and is an African American and Pan-African holiday organized around se
+ ven principles rather than a single event. Maulana Karenga created it in 1
+ 966\, which makes it unusual among holidays: its founder is living\, has p
+ ublished a book on it\, and maintains an authoritative account of what it 
+ is. One thing it is not\, on his own insistence\, is a substitute for Chri
+ stmas.\n\nhttps://todaycelebrates.com/holiday/kwanzaa/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/kwanzaa/
+CATEGORIES:Celebration
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:kwanzaa-20341226@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20341226
+DTEND;VALUE=DATE:20350102
+SUMMARY:Kwanzaa
+DESCRIPTION:Kwanzaa runs for seven days\, from December 26 through January 
+ 1\, and is an African American and Pan-African holiday organized around se
+ ven principles rather than a single event. Maulana Karenga created it in 1
+ 966\, which makes it unusual among holidays: its founder is living\, has p
+ ublished a book on it\, and maintains an authoritative account of what it 
+ is. One thing it is not\, on his own insistence\, is a substitute for Chri
+ stmas.\n\nhttps://todaycelebrates.com/holiday/kwanzaa/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/kwanzaa/
+CATEGORIES:Celebration
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:kwanzaa-20351226@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20351226
+DTEND;VALUE=DATE:20360102
+SUMMARY:Kwanzaa
+DESCRIPTION:Kwanzaa runs for seven days\, from December 26 through January 
+ 1\, and is an African American and Pan-African holiday organized around se
+ ven principles rather than a single event. Maulana Karenga created it in 1
+ 966\, which makes it unusual among holidays: its founder is living\, has p
+ ublished a book on it\, and maintains an authoritative account of what it 
+ is. One thing it is not\, on his own insistence\, is a substitute for Chri
+ stmas.\n\nhttps://todaycelebrates.com/holiday/kwanzaa/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/kwanzaa/
 CATEGORIES:Celebration
 TRANSP:TRANSPARENT
 CLASS:PUBLIC

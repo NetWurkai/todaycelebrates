@@ -551,13 +551,16 @@ END:VEVENT
 BEGIN:VEVENT
 UID:its-letter-writing-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
+DTSTART;VALUE=DATE:20271128
+DTEND;VALUE=DATE:20271129
 SUMMARY:It's Letter Writing Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:It's Letter Writing Day is a reading- and writing-focused obser
- vance on November 28\, celebrated by book lovers across the United States.
- \n\nhttps://todaycelebrates.com/holiday/its-letter-writing-day/
+DESCRIPTION:It's Letter Writing Day is marked on November 28\, and nothing 
+ can be found behind either the day or the date — no agency\, no organiza
+ tion\, no named founder. The United States Postal Service does run a lette
+ r-writing observance\, but it is a month and it falls in April. The activi
+ ty itself is far better documented than the holiday attached to it.\n\nhtt
+ ps://todaycelebrates.com/holiday/its-letter-writing-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/its-letter-writing-day/
 CATEGORIES:Books
 TRANSP:TRANSPARENT
@@ -784,8 +787,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-illustration-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261124
-DTEND;VALUE=DATE:20261125
+DTSTART;VALUE=DATE:20271124
+DTEND;VALUE=DATE:20271125
 SUMMARY:National Illustration Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:National Illustration Day is a reading- and writing-focused obs

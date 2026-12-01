@@ -5,9 +5,9 @@ CALSCALE:GREGORIAN
 NAME:Today Celebrates
 X-WR-CALNAME:Today Celebrates
 DESCRIPTION:Every national\, international and world observance on Today Ce
- lebrates: 2\,450 of them. Rebuilt daily at https://todaycelebrates.com/.
+ lebrates: 2\,457 of them. Rebuilt daily at https://todaycelebrates.com/.
 X-WR-CALDESC:Every national\, international and world observance on Today C
- elebrates: 2\,450 of them. Rebuilt daily at https://todaycelebrates.com/.
+ elebrates: 2\,457 of them. Rebuilt daily at https://todaycelebrates.com/.
 URL;VALUE=URI:https://todaycelebrates.com/calendar.ics
 SOURCE;VALUE=URI:https://todaycelebrates.com/calendar.ics
 REFRESH-INTERVAL;VALUE=DURATION:P1D
@@ -501,28 +501,18 @@ CLASS:PUBLIC
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
-UID:advent-sunday-20261129@todaycelebrates.com
-DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
-SUMMARY:Advent Sunday
-DESCRIPTION:Advent Sunday\, observed on November 29\, is a lighthearted hol
- iday celebrated across the United States.\n\nhttps://todaycelebrates.com/h
- oliday/advent-sunday/
-URL;VALUE=URI:https://todaycelebrates.com/holiday/advent-sunday/
-CATEGORIES:Celebration
-TRANSP:TRANSPARENT
-CLASS:PUBLIC
-SEQUENCE:0
-END:VEVENT
-BEGIN:VEVENT
 UID:advent-sunday-20271128@todaycelebrates.com
 DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20271128
 DTEND;VALUE=DATE:20271129
 SUMMARY:Advent Sunday
-DESCRIPTION:Advent Sunday\, observed on November 29\, is a lighthearted hol
- iday celebrated across the United States.\n\nhttps://todaycelebrates.com/h
+DESCRIPTION:Advent Sunday is the first day of the Christian liturgical year
+  in the Western churches\, and in 2026 it falls on November 29. The date m
+ oves because the rule behind it is anchored to a fixed point rather than a
+  fixed day: the season begins with Evening Prayer I of the Sunday that fal
+ ls on or closest to November 30. What it opens is four weeks of deliberate
+  waiting\, pointed at two arrivals at once — the birth remembered at Chr
+ istmas\, and a second coming still ahead.\n\nhttps://todaycelebrates.com/h
  oliday/advent-sunday/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/advent-sunday/
 CATEGORIES:Celebration
@@ -536,8 +526,13 @@ DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20281203
 DTEND;VALUE=DATE:20281204
 SUMMARY:Advent Sunday
-DESCRIPTION:Advent Sunday\, observed on November 29\, is a lighthearted hol
- iday celebrated across the United States.\n\nhttps://todaycelebrates.com/h
+DESCRIPTION:Advent Sunday is the first day of the Christian liturgical year
+  in the Western churches\, and in 2026 it falls on November 29. The date m
+ oves because the rule behind it is anchored to a fixed point rather than a
+  fixed day: the season begins with Evening Prayer I of the Sunday that fal
+ ls on or closest to November 30. What it opens is four weeks of deliberate
+  waiting\, pointed at two arrivals at once — the birth remembered at Chr
+ istmas\, and a second coming still ahead.\n\nhttps://todaycelebrates.com/h
  oliday/advent-sunday/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/advent-sunday/
 CATEGORIES:Celebration
@@ -551,8 +546,13 @@ DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20291202
 DTEND;VALUE=DATE:20291203
 SUMMARY:Advent Sunday
-DESCRIPTION:Advent Sunday\, observed on November 29\, is a lighthearted hol
- iday celebrated across the United States.\n\nhttps://todaycelebrates.com/h
+DESCRIPTION:Advent Sunday is the first day of the Christian liturgical year
+  in the Western churches\, and in 2026 it falls on November 29. The date m
+ oves because the rule behind it is anchored to a fixed point rather than a
+  fixed day: the season begins with Evening Prayer I of the Sunday that fal
+ ls on or closest to November 30. What it opens is four weeks of deliberate
+  waiting\, pointed at two arrivals at once — the birth remembered at Chr
+ istmas\, and a second coming still ahead.\n\nhttps://todaycelebrates.com/h
  oliday/advent-sunday/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/advent-sunday/
 CATEGORIES:Celebration
@@ -566,8 +566,13 @@ DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20301201
 DTEND;VALUE=DATE:20301202
 SUMMARY:Advent Sunday
-DESCRIPTION:Advent Sunday\, observed on November 29\, is a lighthearted hol
- iday celebrated across the United States.\n\nhttps://todaycelebrates.com/h
+DESCRIPTION:Advent Sunday is the first day of the Christian liturgical year
+  in the Western churches\, and in 2026 it falls on November 29. The date m
+ oves because the rule behind it is anchored to a fixed point rather than a
+  fixed day: the season begins with Evening Prayer I of the Sunday that fal
+ ls on or closest to November 30. What it opens is four weeks of deliberate
+  waiting\, pointed at two arrivals at once — the birth remembered at Chr
+ istmas\, and a second coming still ahead.\n\nhttps://todaycelebrates.com/h
  oliday/advent-sunday/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/advent-sunday/
 CATEGORIES:Celebration
@@ -581,8 +586,13 @@ DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20311130
 DTEND;VALUE=DATE:20311201
 SUMMARY:Advent Sunday
-DESCRIPTION:Advent Sunday\, observed on November 29\, is a lighthearted hol
- iday celebrated across the United States.\n\nhttps://todaycelebrates.com/h
+DESCRIPTION:Advent Sunday is the first day of the Christian liturgical year
+  in the Western churches\, and in 2026 it falls on November 29. The date m
+ oves because the rule behind it is anchored to a fixed point rather than a
+  fixed day: the season begins with Evening Prayer I of the Sunday that fal
+ ls on or closest to November 30. What it opens is four weeks of deliberate
+  waiting\, pointed at two arrivals at once — the birth remembered at Chr
+ istmas\, and a second coming still ahead.\n\nhttps://todaycelebrates.com/h
  oliday/advent-sunday/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/advent-sunday/
 CATEGORIES:Celebration
@@ -596,8 +606,13 @@ DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20321128
 DTEND;VALUE=DATE:20321129
 SUMMARY:Advent Sunday
-DESCRIPTION:Advent Sunday\, observed on November 29\, is a lighthearted hol
- iday celebrated across the United States.\n\nhttps://todaycelebrates.com/h
+DESCRIPTION:Advent Sunday is the first day of the Christian liturgical year
+  in the Western churches\, and in 2026 it falls on November 29. The date m
+ oves because the rule behind it is anchored to a fixed point rather than a
+  fixed day: the season begins with Evening Prayer I of the Sunday that fal
+ ls on or closest to November 30. What it opens is four weeks of deliberate
+  waiting\, pointed at two arrivals at once — the birth remembered at Chr
+ istmas\, and a second coming still ahead.\n\nhttps://todaycelebrates.com/h
  oliday/advent-sunday/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/advent-sunday/
 CATEGORIES:Celebration
@@ -611,8 +626,13 @@ DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20331127
 DTEND;VALUE=DATE:20331128
 SUMMARY:Advent Sunday
-DESCRIPTION:Advent Sunday\, observed on November 29\, is a lighthearted hol
- iday celebrated across the United States.\n\nhttps://todaycelebrates.com/h
+DESCRIPTION:Advent Sunday is the first day of the Christian liturgical year
+  in the Western churches\, and in 2026 it falls on November 29. The date m
+ oves because the rule behind it is anchored to a fixed point rather than a
+  fixed day: the season begins with Evening Prayer I of the Sunday that fal
+ ls on or closest to November 30. What it opens is four weeks of deliberate
+  waiting\, pointed at two arrivals at once — the birth remembered at Chr
+ istmas\, and a second coming still ahead.\n\nhttps://todaycelebrates.com/h
  oliday/advent-sunday/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/advent-sunday/
 CATEGORIES:Celebration
@@ -626,8 +646,13 @@ DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20341203
 DTEND;VALUE=DATE:20341204
 SUMMARY:Advent Sunday
-DESCRIPTION:Advent Sunday\, observed on November 29\, is a lighthearted hol
- iday celebrated across the United States.\n\nhttps://todaycelebrates.com/h
+DESCRIPTION:Advent Sunday is the first day of the Christian liturgical year
+  in the Western churches\, and in 2026 it falls on November 29. The date m
+ oves because the rule behind it is anchored to a fixed point rather than a
+  fixed day: the season begins with Evening Prayer I of the Sunday that fal
+ ls on or closest to November 30. What it opens is four weeks of deliberate
+  waiting\, pointed at two arrivals at once — the birth remembered at Chr
+ istmas\, and a second coming still ahead.\n\nhttps://todaycelebrates.com/h
  oliday/advent-sunday/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/advent-sunday/
 CATEGORIES:Celebration
@@ -641,8 +666,13 @@ DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20351202
 DTEND;VALUE=DATE:20351203
 SUMMARY:Advent Sunday
-DESCRIPTION:Advent Sunday\, observed on November 29\, is a lighthearted hol
- iday celebrated across the United States.\n\nhttps://todaycelebrates.com/h
+DESCRIPTION:Advent Sunday is the first day of the Christian liturgical year
+  in the Western churches\, and in 2026 it falls on November 29. The date m
+ oves because the rule behind it is anchored to a fixed point rather than a
+  fixed day: the season begins with Evening Prayer I of the Sunday that fal
+ ls on or closest to November 30. What it opens is four weeks of deliberate
+  waiting\, pointed at two arrivals at once — the birth remembered at Chr
+ istmas\, and a second coming still ahead.\n\nhttps://todaycelebrates.com/h
  oliday/advent-sunday/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/advent-sunday/
 CATEGORIES:Celebration
@@ -669,13 +699,18 @@ END:VEVENT
 BEGIN:VEVENT
 UID:africa-industrialization-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261120
-DTEND;VALUE=DATE:20261121
+DTSTART;VALUE=DATE:20271120
+DTEND;VALUE=DATE:20271121
 SUMMARY:Africa Industrialization Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:Africa Industrialization Day\, observed on November 20\, is a l
- ighthearted holiday celebrated across the United States.\n\nhttps://todayc
- elebrates.com/holiday/africa-industrialization-day/
+DESCRIPTION:Africa Industrialization Day falls on November 20 by proclamati
+ on of the UN General Assembly\, which designated it in December 1989 withi
+ n the framework of the Second Industrial Development Decade for Africa. It
+  is an advocacy day rather than a celebration: its subject is manufacturin
+ g on the continent and what stands in the way of more of it. Since 2018 th
+ e date has anchored a longer African Union event\, Africa Industrialisatio
+ n Week.\n\nhttps://todaycelebrates.com/holiday/africa-industrialization-da
+ y/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/africa-industrialization-
  day/
 CATEGORIES:Celebration
@@ -2720,29 +2755,19 @@ CLASS:PUBLIC
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
-UID:beaujolais-nouveau-day-20261119@todaycelebrates.com
-DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261119
-DTEND;VALUE=DATE:20261120
-SUMMARY:Beaujolais Nouveau Day
-DESCRIPTION:Beaujolais Nouveau Day is a drinks-focused observance on Novemb
- er 19\, celebrated by beer and craft-brewery fans across the United States
- .\n\nhttps://todaycelebrates.com/holiday/beaujolais-nouveau-day/
-URL;VALUE=URI:https://todaycelebrates.com/holiday/beaujolais-nouveau-day/
-CATEGORIES:Beer
-TRANSP:TRANSPARENT
-CLASS:PUBLIC
-SEQUENCE:0
-END:VEVENT
-BEGIN:VEVENT
 UID:beaujolais-nouveau-day-20271118@todaycelebrates.com
 DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20271118
 DTEND;VALUE=DATE:20271119
 SUMMARY:Beaujolais Nouveau Day
-DESCRIPTION:Beaujolais Nouveau Day is a drinks-focused observance on Novemb
- er 19\, celebrated by beer and craft-brewery fans across the United States
- .\n\nhttps://todaycelebrates.com/holiday/beaujolais-nouveau-day/
+DESCRIPTION:Beaujolais Nouveau Day is the single date on which the year's B
+ eaujolais Nouveau may go on sale — a young red wine bottled weeks after 
+ the harvest\, released on the third Thursday of November\, which in 2026 i
+ s November 19. The date is a rule rather than a marketing choice: Inter Be
+ aujolais\, the region's trade body\, traces it to a French decree of 1985.
+  In 2022\, 16.5 million bottles of Beaujolais and Beaujolais Villages Nouv
+ eaux were sold\, 6.5 million of them exported to more than 100 countries.\
+ n\nhttps://todaycelebrates.com/holiday/beaujolais-nouveau-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/beaujolais-nouveau-day/
 CATEGORIES:Beer
 TRANSP:TRANSPARENT
@@ -2755,9 +2780,14 @@ DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20281116
 DTEND;VALUE=DATE:20281117
 SUMMARY:Beaujolais Nouveau Day
-DESCRIPTION:Beaujolais Nouveau Day is a drinks-focused observance on Novemb
- er 19\, celebrated by beer and craft-brewery fans across the United States
- .\n\nhttps://todaycelebrates.com/holiday/beaujolais-nouveau-day/
+DESCRIPTION:Beaujolais Nouveau Day is the single date on which the year's B
+ eaujolais Nouveau may go on sale — a young red wine bottled weeks after 
+ the harvest\, released on the third Thursday of November\, which in 2026 i
+ s November 19. The date is a rule rather than a marketing choice: Inter Be
+ aujolais\, the region's trade body\, traces it to a French decree of 1985.
+  In 2022\, 16.5 million bottles of Beaujolais and Beaujolais Villages Nouv
+ eaux were sold\, 6.5 million of them exported to more than 100 countries.\
+ n\nhttps://todaycelebrates.com/holiday/beaujolais-nouveau-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/beaujolais-nouveau-day/
 CATEGORIES:Beer
 TRANSP:TRANSPARENT
@@ -2770,9 +2800,14 @@ DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20291115
 DTEND;VALUE=DATE:20291116
 SUMMARY:Beaujolais Nouveau Day
-DESCRIPTION:Beaujolais Nouveau Day is a drinks-focused observance on Novemb
- er 19\, celebrated by beer and craft-brewery fans across the United States
- .\n\nhttps://todaycelebrates.com/holiday/beaujolais-nouveau-day/
+DESCRIPTION:Beaujolais Nouveau Day is the single date on which the year's B
+ eaujolais Nouveau may go on sale — a young red wine bottled weeks after 
+ the harvest\, released on the third Thursday of November\, which in 2026 i
+ s November 19. The date is a rule rather than a marketing choice: Inter Be
+ aujolais\, the region's trade body\, traces it to a French decree of 1985.
+  In 2022\, 16.5 million bottles of Beaujolais and Beaujolais Villages Nouv
+ eaux were sold\, 6.5 million of them exported to more than 100 countries.\
+ n\nhttps://todaycelebrates.com/holiday/beaujolais-nouveau-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/beaujolais-nouveau-day/
 CATEGORIES:Beer
 TRANSP:TRANSPARENT
@@ -2785,9 +2820,14 @@ DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20301121
 DTEND;VALUE=DATE:20301122
 SUMMARY:Beaujolais Nouveau Day
-DESCRIPTION:Beaujolais Nouveau Day is a drinks-focused observance on Novemb
- er 19\, celebrated by beer and craft-brewery fans across the United States
- .\n\nhttps://todaycelebrates.com/holiday/beaujolais-nouveau-day/
+DESCRIPTION:Beaujolais Nouveau Day is the single date on which the year's B
+ eaujolais Nouveau may go on sale — a young red wine bottled weeks after 
+ the harvest\, released on the third Thursday of November\, which in 2026 i
+ s November 19. The date is a rule rather than a marketing choice: Inter Be
+ aujolais\, the region's trade body\, traces it to a French decree of 1985.
+  In 2022\, 16.5 million bottles of Beaujolais and Beaujolais Villages Nouv
+ eaux were sold\, 6.5 million of them exported to more than 100 countries.\
+ n\nhttps://todaycelebrates.com/holiday/beaujolais-nouveau-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/beaujolais-nouveau-day/
 CATEGORIES:Beer
 TRANSP:TRANSPARENT
@@ -2800,9 +2840,14 @@ DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20311120
 DTEND;VALUE=DATE:20311121
 SUMMARY:Beaujolais Nouveau Day
-DESCRIPTION:Beaujolais Nouveau Day is a drinks-focused observance on Novemb
- er 19\, celebrated by beer and craft-brewery fans across the United States
- .\n\nhttps://todaycelebrates.com/holiday/beaujolais-nouveau-day/
+DESCRIPTION:Beaujolais Nouveau Day is the single date on which the year's B
+ eaujolais Nouveau may go on sale — a young red wine bottled weeks after 
+ the harvest\, released on the third Thursday of November\, which in 2026 i
+ s November 19. The date is a rule rather than a marketing choice: Inter Be
+ aujolais\, the region's trade body\, traces it to a French decree of 1985.
+  In 2022\, 16.5 million bottles of Beaujolais and Beaujolais Villages Nouv
+ eaux were sold\, 6.5 million of them exported to more than 100 countries.\
+ n\nhttps://todaycelebrates.com/holiday/beaujolais-nouveau-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/beaujolais-nouveau-day/
 CATEGORIES:Beer
 TRANSP:TRANSPARENT
@@ -2815,9 +2860,14 @@ DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20321118
 DTEND;VALUE=DATE:20321119
 SUMMARY:Beaujolais Nouveau Day
-DESCRIPTION:Beaujolais Nouveau Day is a drinks-focused observance on Novemb
- er 19\, celebrated by beer and craft-brewery fans across the United States
- .\n\nhttps://todaycelebrates.com/holiday/beaujolais-nouveau-day/
+DESCRIPTION:Beaujolais Nouveau Day is the single date on which the year's B
+ eaujolais Nouveau may go on sale — a young red wine bottled weeks after 
+ the harvest\, released on the third Thursday of November\, which in 2026 i
+ s November 19. The date is a rule rather than a marketing choice: Inter Be
+ aujolais\, the region's trade body\, traces it to a French decree of 1985.
+  In 2022\, 16.5 million bottles of Beaujolais and Beaujolais Villages Nouv
+ eaux were sold\, 6.5 million of them exported to more than 100 countries.\
+ n\nhttps://todaycelebrates.com/holiday/beaujolais-nouveau-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/beaujolais-nouveau-day/
 CATEGORIES:Beer
 TRANSP:TRANSPARENT
@@ -2830,9 +2880,14 @@ DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20331117
 DTEND;VALUE=DATE:20331118
 SUMMARY:Beaujolais Nouveau Day
-DESCRIPTION:Beaujolais Nouveau Day is a drinks-focused observance on Novemb
- er 19\, celebrated by beer and craft-brewery fans across the United States
- .\n\nhttps://todaycelebrates.com/holiday/beaujolais-nouveau-day/
+DESCRIPTION:Beaujolais Nouveau Day is the single date on which the year's B
+ eaujolais Nouveau may go on sale — a young red wine bottled weeks after 
+ the harvest\, released on the third Thursday of November\, which in 2026 i
+ s November 19. The date is a rule rather than a marketing choice: Inter Be
+ aujolais\, the region's trade body\, traces it to a French decree of 1985.
+  In 2022\, 16.5 million bottles of Beaujolais and Beaujolais Villages Nouv
+ eaux were sold\, 6.5 million of them exported to more than 100 countries.\
+ n\nhttps://todaycelebrates.com/holiday/beaujolais-nouveau-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/beaujolais-nouveau-day/
 CATEGORIES:Beer
 TRANSP:TRANSPARENT
@@ -2845,9 +2900,14 @@ DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20341116
 DTEND;VALUE=DATE:20341117
 SUMMARY:Beaujolais Nouveau Day
-DESCRIPTION:Beaujolais Nouveau Day is a drinks-focused observance on Novemb
- er 19\, celebrated by beer and craft-brewery fans across the United States
- .\n\nhttps://todaycelebrates.com/holiday/beaujolais-nouveau-day/
+DESCRIPTION:Beaujolais Nouveau Day is the single date on which the year's B
+ eaujolais Nouveau may go on sale — a young red wine bottled weeks after 
+ the harvest\, released on the third Thursday of November\, which in 2026 i
+ s November 19. The date is a rule rather than a marketing choice: Inter Be
+ aujolais\, the region's trade body\, traces it to a French decree of 1985.
+  In 2022\, 16.5 million bottles of Beaujolais and Beaujolais Villages Nouv
+ eaux were sold\, 6.5 million of them exported to more than 100 countries.\
+ n\nhttps://todaycelebrates.com/holiday/beaujolais-nouveau-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/beaujolais-nouveau-day/
 CATEGORIES:Beer
 TRANSP:TRANSPARENT
@@ -2860,9 +2920,14 @@ DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20351115
 DTEND;VALUE=DATE:20351116
 SUMMARY:Beaujolais Nouveau Day
-DESCRIPTION:Beaujolais Nouveau Day is a drinks-focused observance on Novemb
- er 19\, celebrated by beer and craft-brewery fans across the United States
- .\n\nhttps://todaycelebrates.com/holiday/beaujolais-nouveau-day/
+DESCRIPTION:Beaujolais Nouveau Day is the single date on which the year's B
+ eaujolais Nouveau may go on sale — a young red wine bottled weeks after 
+ the harvest\, released on the third Thursday of November\, which in 2026 i
+ s November 19. The date is a rule rather than a marketing choice: Inter Be
+ aujolais\, the region's trade body\, traces it to a French decree of 1985.
+  In 2022\, 16.5 million bottles of Beaujolais and Beaujolais Villages Nouv
+ eaux were sold\, 6.5 million of them exported to more than 100 countries.\
+ n\nhttps://todaycelebrates.com/holiday/beaujolais-nouveau-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/beaujolais-nouveau-day/
 CATEGORIES:Beer
 TRANSP:TRANSPARENT
@@ -2872,8 +2937,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:beautiful-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261120
-DTEND;VALUE=DATE:20261121
+DTSTART;VALUE=DATE:20271120
+DTEND;VALUE=DATE:20271121
 SUMMARY:Beautiful Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:Beautiful Day\, observed on November 20\, is a lighthearted hol
@@ -3171,26 +3236,6 @@ DESCRIPTION:Black Cat Day is one of the spookier stops on the October calen
  ycelebrates.com/holiday/black-cat-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/black-cat-day/
 CATEGORIES:Halloween
-TRANSP:TRANSPARENT
-CLASS:PUBLIC
-SEQUENCE:0
-END:VEVENT
-BEGIN:VEVENT
-UID:black-friday-20261127@todaycelebrates.com
-DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-SUMMARY:Black Friday
-DESCRIPTION:Black Friday is the Friday after Thanksgiving and the conventio
- nal opening of the American Christmas shopping season. The tidy explanatio
- n of its name — that it marks the day retailers' books finally turn from
-  red ink to black — is not where the term came from\, and Britannica cal
- ls that version untrue. The phrase began as a complaint about crowds\, in 
- Philadelphia\, and was rebranded into a compliment by retailers roughly a 
- quarter of a century later.\n\nhttps://todaycelebrates.com/holiday/black-f
- riday/
-URL;VALUE=URI:https://todaycelebrates.com/holiday/black-friday/
-CATEGORIES:Celebration
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 SEQUENCE:0
@@ -4195,8 +4240,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:brownielocks-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261124
-DTEND;VALUE=DATE:20261125
+DTSTART;VALUE=DATE:20271124
+DTEND;VALUE=DATE:20271125
 SUMMARY:Brownielocks Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:Brownielocks Day\, observed on November 24\, is a lighthearted 
@@ -4392,29 +4437,17 @@ CLASS:PUBLIC
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
-UID:buy-nothing-day-20261127@todaycelebrates.com
-DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-SUMMARY:Buy Nothing Day
-DESCRIPTION:Buy Nothing Day\, observed on November 27\, encourages people a
- cross the United States to pause and recognize the people and causes behin
- d the day.\n\nhttps://todaycelebrates.com/holiday/buy-nothing-day/
-URL;VALUE=URI:https://todaycelebrates.com/holiday/buy-nothing-day/
-CATEGORIES:Community
-TRANSP:TRANSPARENT
-CLASS:PUBLIC
-SEQUENCE:0
-END:VEVENT
-BEGIN:VEVENT
 UID:buy-nothing-day-20271126@todaycelebrates.com
 DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20271126
 DTEND;VALUE=DATE:20271127
 SUMMARY:Buy Nothing Day
-DESCRIPTION:Buy Nothing Day\, observed on November 27\, encourages people a
- cross the United States to pause and recognize the people and causes behin
- d the day.\n\nhttps://todaycelebrates.com/holiday/buy-nothing-day/
+DESCRIPTION:Buy Nothing Day falls on the Friday after Thanksgiving in the U
+ nited States and Canada\, which is to say it is deliberately pinned to one
+  of the busiest shopping days of the year. The ask is a single thing: twen
+ ty-four hours of buying nothing at all. It is one of the few days on the c
+ alendar built as an argument against the day it shares.\n\nhttps://todayce
+ lebrates.com/holiday/buy-nothing-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/buy-nothing-day/
 CATEGORIES:Community
 TRANSP:TRANSPARENT
@@ -4427,9 +4460,12 @@ DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20281124
 DTEND;VALUE=DATE:20281125
 SUMMARY:Buy Nothing Day
-DESCRIPTION:Buy Nothing Day\, observed on November 27\, encourages people a
- cross the United States to pause and recognize the people and causes behin
- d the day.\n\nhttps://todaycelebrates.com/holiday/buy-nothing-day/
+DESCRIPTION:Buy Nothing Day falls on the Friday after Thanksgiving in the U
+ nited States and Canada\, which is to say it is deliberately pinned to one
+  of the busiest shopping days of the year. The ask is a single thing: twen
+ ty-four hours of buying nothing at all. It is one of the few days on the c
+ alendar built as an argument against the day it shares.\n\nhttps://todayce
+ lebrates.com/holiday/buy-nothing-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/buy-nothing-day/
 CATEGORIES:Community
 TRANSP:TRANSPARENT
@@ -4442,9 +4478,12 @@ DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20291123
 DTEND;VALUE=DATE:20291124
 SUMMARY:Buy Nothing Day
-DESCRIPTION:Buy Nothing Day\, observed on November 27\, encourages people a
- cross the United States to pause and recognize the people and causes behin
- d the day.\n\nhttps://todaycelebrates.com/holiday/buy-nothing-day/
+DESCRIPTION:Buy Nothing Day falls on the Friday after Thanksgiving in the U
+ nited States and Canada\, which is to say it is deliberately pinned to one
+  of the busiest shopping days of the year. The ask is a single thing: twen
+ ty-four hours of buying nothing at all. It is one of the few days on the c
+ alendar built as an argument against the day it shares.\n\nhttps://todayce
+ lebrates.com/holiday/buy-nothing-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/buy-nothing-day/
 CATEGORIES:Community
 TRANSP:TRANSPARENT
@@ -4457,9 +4496,12 @@ DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20301129
 DTEND;VALUE=DATE:20301130
 SUMMARY:Buy Nothing Day
-DESCRIPTION:Buy Nothing Day\, observed on November 27\, encourages people a
- cross the United States to pause and recognize the people and causes behin
- d the day.\n\nhttps://todaycelebrates.com/holiday/buy-nothing-day/
+DESCRIPTION:Buy Nothing Day falls on the Friday after Thanksgiving in the U
+ nited States and Canada\, which is to say it is deliberately pinned to one
+  of the busiest shopping days of the year. The ask is a single thing: twen
+ ty-four hours of buying nothing at all. It is one of the few days on the c
+ alendar built as an argument against the day it shares.\n\nhttps://todayce
+ lebrates.com/holiday/buy-nothing-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/buy-nothing-day/
 CATEGORIES:Community
 TRANSP:TRANSPARENT
@@ -4472,9 +4514,12 @@ DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20311128
 DTEND;VALUE=DATE:20311129
 SUMMARY:Buy Nothing Day
-DESCRIPTION:Buy Nothing Day\, observed on November 27\, encourages people a
- cross the United States to pause and recognize the people and causes behin
- d the day.\n\nhttps://todaycelebrates.com/holiday/buy-nothing-day/
+DESCRIPTION:Buy Nothing Day falls on the Friday after Thanksgiving in the U
+ nited States and Canada\, which is to say it is deliberately pinned to one
+  of the busiest shopping days of the year. The ask is a single thing: twen
+ ty-four hours of buying nothing at all. It is one of the few days on the c
+ alendar built as an argument against the day it shares.\n\nhttps://todayce
+ lebrates.com/holiday/buy-nothing-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/buy-nothing-day/
 CATEGORIES:Community
 TRANSP:TRANSPARENT
@@ -4487,9 +4532,12 @@ DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20321126
 DTEND;VALUE=DATE:20321127
 SUMMARY:Buy Nothing Day
-DESCRIPTION:Buy Nothing Day\, observed on November 27\, encourages people a
- cross the United States to pause and recognize the people and causes behin
- d the day.\n\nhttps://todaycelebrates.com/holiday/buy-nothing-day/
+DESCRIPTION:Buy Nothing Day falls on the Friday after Thanksgiving in the U
+ nited States and Canada\, which is to say it is deliberately pinned to one
+  of the busiest shopping days of the year. The ask is a single thing: twen
+ ty-four hours of buying nothing at all. It is one of the few days on the c
+ alendar built as an argument against the day it shares.\n\nhttps://todayce
+ lebrates.com/holiday/buy-nothing-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/buy-nothing-day/
 CATEGORIES:Community
 TRANSP:TRANSPARENT
@@ -4502,9 +4550,12 @@ DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20331125
 DTEND;VALUE=DATE:20331126
 SUMMARY:Buy Nothing Day
-DESCRIPTION:Buy Nothing Day\, observed on November 27\, encourages people a
- cross the United States to pause and recognize the people and causes behin
- d the day.\n\nhttps://todaycelebrates.com/holiday/buy-nothing-day/
+DESCRIPTION:Buy Nothing Day falls on the Friday after Thanksgiving in the U
+ nited States and Canada\, which is to say it is deliberately pinned to one
+  of the busiest shopping days of the year. The ask is a single thing: twen
+ ty-four hours of buying nothing at all. It is one of the few days on the c
+ alendar built as an argument against the day it shares.\n\nhttps://todayce
+ lebrates.com/holiday/buy-nothing-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/buy-nothing-day/
 CATEGORIES:Community
 TRANSP:TRANSPARENT
@@ -4517,9 +4568,12 @@ DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20341124
 DTEND;VALUE=DATE:20341125
 SUMMARY:Buy Nothing Day
-DESCRIPTION:Buy Nothing Day\, observed on November 27\, encourages people a
- cross the United States to pause and recognize the people and causes behin
- d the day.\n\nhttps://todaycelebrates.com/holiday/buy-nothing-day/
+DESCRIPTION:Buy Nothing Day falls on the Friday after Thanksgiving in the U
+ nited States and Canada\, which is to say it is deliberately pinned to one
+  of the busiest shopping days of the year. The ask is a single thing: twen
+ ty-four hours of buying nothing at all. It is one of the few days on the c
+ alendar built as an argument against the day it shares.\n\nhttps://todayce
+ lebrates.com/holiday/buy-nothing-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/buy-nothing-day/
 CATEGORIES:Community
 TRANSP:TRANSPARENT
@@ -4532,9 +4586,12 @@ DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20351123
 DTEND;VALUE=DATE:20351124
 SUMMARY:Buy Nothing Day
-DESCRIPTION:Buy Nothing Day\, observed on November 27\, encourages people a
- cross the United States to pause and recognize the people and causes behin
- d the day.\n\nhttps://todaycelebrates.com/holiday/buy-nothing-day/
+DESCRIPTION:Buy Nothing Day falls on the Friday after Thanksgiving in the U
+ nited States and Canada\, which is to say it is deliberately pinned to one
+  of the busiest shopping days of the year. The ask is a single thing: twen
+ ty-four hours of buying nothing at all. It is one of the few days on the c
+ alendar built as an argument against the day it shares.\n\nhttps://todayce
+ lebrates.com/holiday/buy-nothing-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/buy-nothing-day/
 CATEGORIES:Community
 TRANSP:TRANSPARENT
@@ -5108,13 +5165,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:celebrate-your-unique-talent-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261124
-DTEND;VALUE=DATE:20261125
+DTSTART;VALUE=DATE:20271124
+DTEND;VALUE=DATE:20271125
 SUMMARY:Celebrate Your Unique Talent Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:Celebrate Your Unique Talent Day\, observed on November 24\, is
-  a lighthearted holiday celebrated across the United States.\n\nhttps://to
- daycelebrates.com/holiday/celebrate-your-unique-talent-day/
+DESCRIPTION:Celebrate Your Unique Talent Day is observed on November 24\, a
+ nd nothing is known about where it came from: no founder\, no first year\,
+  no reason for the date. What can be said with a source is odder — that 
+ the English word "talent" began as a unit of weight\, took its modern mean
+ ing from a parable about money\, and that the federal government counts ho
+ w many American adults actually make or perform anything.\n\nhttps://today
+ celebrates.com/holiday/celebrate-your-unique-talent-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/celebrate-your-unique-tal
  ent-day/
 CATEGORIES:Celebration
@@ -6206,10 +6267,13 @@ DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 SUMMARY:Computer Security Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:Computer Security Day\, observed on November 30\, celebrates a 
- piece of technology or digital culture that's become part of everyday life
-  across the United States.\n\nhttps://todaycelebrates.com/holiday/computer
- -security-day/
+DESCRIPTION:Computer Security Day falls on November 30 and has no documente
+ d founder. The story repeated everywhere — that a chapter of the Associa
+ tion for Computing Machinery started it in 1988 — appears only on daily-
+ holiday aggregators and in no ACM publication that can be found. The year 
+ at least makes sense: November 1988 is when computer security in the Unite
+ d States stopped being a specialist concern.\n\nhttps://todaycelebrates.co
+ m/holiday/computer-security-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/computer-security-day/
 CATEGORIES:Tech
 TRANSP:TRANSPARENT
@@ -6545,8 +6609,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:customer-is-wrong-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
+DTSTART;VALUE=DATE:20271129
+DTEND;VALUE=DATE:20271130
 SUMMARY:Customer is Wrong Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:Customer is Wrong Day\, observed on November 29\, is a lighthea
@@ -6853,8 +6917,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:day-of-the-covenant@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261126
-DTEND;VALUE=DATE:20261127
+DTSTART;VALUE=DATE:20271126
+DTEND;VALUE=DATE:20271127
 SUMMARY:Day of the Covenant
 RRULE:FREQ=YEARLY
 DESCRIPTION:Day of the Covenant\, observed on November 26\, is a lightheart
@@ -7537,8 +7601,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:doctor-who-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261123
-DTEND;VALUE=DATE:20261124
+DTSTART;VALUE=DATE:20271123
+DTEND;VALUE=DATE:20271124
 SUMMARY:Doctor Who Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:Doctor Who Day\, observed on November 23\, is a lighthearted ho
@@ -8407,8 +8471,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:eat-a-cranberry-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261123
-DTEND;VALUE=DATE:20261124
+DTSTART;VALUE=DATE:20271123
+DTEND;VALUE=DATE:20271124
 SUMMARY:Eat a Cranberry Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:Eat a Cranberry Day is a food-focused observance celebrated acr
@@ -8995,14 +9059,19 @@ END:VEVENT
 BEGIN:VEVENT
 UID:family-health-history-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261126
-DTEND;VALUE=DATE:20261127
+DTSTART;VALUE=DATE:20271126
+DTEND;VALUE=DATE:20271127
 SUMMARY:Family Health History Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:Family Health History Day is a health-awareness observance on N
- ovember 26\, marked across the United States to spotlight a wellness topic
-  worth a second look.\n\nhttps://todaycelebrates.com/holiday/family-health
- -history-day/
+DESCRIPTION:Family Health History Day is one of the rare observances on thi
+ s calendar with a documented founder\, a documented date and a stated purp
+ ose. In November 2004 the U.S. Surgeon General\, Richard H. Carmona\, decl
+ ared Thanksgiving Day the first annual National Family History Day\, on th
+ e reasoning that the one day a year when an extended family is in the same
+  room is the day to ask relatives what they have been diagnosed with and w
+ hat their parents died of. Because it is pinned to Thanksgiving rather tha
+ n to a fixed date\, it moves: in 2026 it falls on November 26.\n\nhttps://
+ todaycelebrates.com/holiday/family-health-history-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/family-health-history-day
  /
 CATEGORIES:Health
@@ -9365,13 +9434,16 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fibonacci-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261123
-DTEND;VALUE=DATE:20261124
+DTSTART;VALUE=DATE:20271123
+DTEND;VALUE=DATE:20271124
 SUMMARY:Fibonacci Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:Fibonacci Day\, observed on November 23\, celebrates a piece of
-  technology or digital culture that's become part of everyday life across 
- the United States.\n\nhttps://todaycelebrates.com/holiday/fibonacci-day/
+DESCRIPTION:Fibonacci Day falls on November 23 because the American way of 
+ writing the date\, 11/23\, spells out 1\, 1\, 2\, 3 — the opening of the
+  Fibonacci sequence. No founding body or proclamation designates the day\,
+  and that arithmetic is the only explanation on offer. It suits a sequence
+  older than the man it is named for\, and a man whose name is disputed.\n\
+ nhttps://todaycelebrates.com/holiday/fibonacci-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/fibonacci-day/
 CATEGORIES:Tech
 TRANSP:TRANSPARENT
@@ -10572,14 +10644,18 @@ END:VEVENT
 BEGIN:VEVENT
 UID:geographic-information-systems-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261118
-DTEND;VALUE=DATE:20261119
+DTSTART;VALUE=DATE:20271118
+DTEND;VALUE=DATE:20271119
 SUMMARY:Geographic Information Systems Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:Geographic Information Systems Day\, observed on November 18\, 
- celebrates a piece of technology or digital culture that's become part of 
- everyday life across the United States.\n\nhttps://todaycelebrates.com/hol
- iday/geographic-information-systems-day/
+DESCRIPTION:Geographic Information Systems Day\, usually just GIS Day\, is 
+ the mapping world's open house: one day on which county GIS departments\, 
+ universities and utilities show the public what they do with spatial data.
+  Esri\, the software company that runs the day's website\, dates the first
+  formal GIS Day to 1999 and credits the consumer advocate Ralph Nader with
+  inspiring it. It falls on the third Wednesday of November\, inside Geogra
+ phy Awareness Week\, which puts it on November 18 in 2026.\n\nhttps://toda
+ ycelebrates.com/holiday/geographic-information-systems-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/geographic-information-sy
  stems-day/
 CATEGORIES:Tech
@@ -11353,8 +11429,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:go-for-a-ride-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261122
-DTEND;VALUE=DATE:20261123
+DTSTART;VALUE=DATE:20271122
+DTEND;VALUE=DATE:20271123
 SUMMARY:Go For a Ride Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:Go For a Ride Day\, observed on November 22\, is a lighthearted
@@ -11623,13 +11699,16 @@ END:VEVENT
 BEGIN:VEVENT
 UID:good-grief-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261126
-DTEND;VALUE=DATE:20261127
+DTSTART;VALUE=DATE:20271126
+DTEND;VALUE=DATE:20271127
 SUMMARY:Good Grief Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:Good Grief Day\, observed on November 26\, is a lighthearted ho
- liday celebrated across the United States.\n\nhttps://todaycelebrates.com/
- holiday/good-grief-day/
+DESCRIPTION:Good Grief Day falls on November 26\, which is the birthday of 
+ Charles M. Schulz\, who drew Peanuts for very nearly fifty years. The name
+  borrows Charlie Brown's standard exclamation — Merriam-Webster lists "g
+ ood grief" as an informal phrase "used to express surprise or annoyance." 
+ Who attached it to this date\, and when\, cannot be established from any r
+ eliable source.\n\nhttps://todaycelebrates.com/holiday/good-grief-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/good-grief-day/
 CATEGORIES:Celebration
 TRANSP:TRANSPARENT
@@ -11821,31 +11900,18 @@ CLASS:PUBLIC
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
-UID:great-american-smokeout-20261119@todaycelebrates.com
-DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261119
-DTEND;VALUE=DATE:20261120
-SUMMARY:Great American Smokeout
-DESCRIPTION:Great American Smokeout is a health-awareness observance on Nov
- ember 19\, marked across the United States to spotlight a wellness topic w
- orth a second look.\n\nhttps://todaycelebrates.com/holiday/great-american-
- smokeout/
-URL;VALUE=URI:https://todaycelebrates.com/holiday/great-american-smokeout/
-CATEGORIES:Health
-TRANSP:TRANSPARENT
-CLASS:PUBLIC
-SEQUENCE:0
-END:VEVENT
-BEGIN:VEVENT
 UID:great-american-smokeout-20271118@todaycelebrates.com
 DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20271118
 DTEND;VALUE=DATE:20271119
 SUMMARY:Great American Smokeout
-DESCRIPTION:Great American Smokeout is a health-awareness observance on Nov
- ember 19\, marked across the United States to spotlight a wellness topic w
- orth a second look.\n\nhttps://todaycelebrates.com/holiday/great-american-
- smokeout/
+DESCRIPTION:The Great American Smokeout is the American Cancer Society's an
+ nual invitation to people who smoke to stop for one day\, on the premise t
+ hat a single fixed date is a plan someone can actually start on. It falls 
+ on the third Thursday of November\, which in 2026 is November 19. The Soci
+ ety has run it nationally since 1977\, a year after a California event per
+ suaded close to a million people to quit for the day.\n\nhttps://todaycele
+ brates.com/holiday/great-american-smokeout/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/great-american-smokeout/
 CATEGORIES:Health
 TRANSP:TRANSPARENT
@@ -11858,10 +11924,13 @@ DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20281116
 DTEND;VALUE=DATE:20281117
 SUMMARY:Great American Smokeout
-DESCRIPTION:Great American Smokeout is a health-awareness observance on Nov
- ember 19\, marked across the United States to spotlight a wellness topic w
- orth a second look.\n\nhttps://todaycelebrates.com/holiday/great-american-
- smokeout/
+DESCRIPTION:The Great American Smokeout is the American Cancer Society's an
+ nual invitation to people who smoke to stop for one day\, on the premise t
+ hat a single fixed date is a plan someone can actually start on. It falls 
+ on the third Thursday of November\, which in 2026 is November 19. The Soci
+ ety has run it nationally since 1977\, a year after a California event per
+ suaded close to a million people to quit for the day.\n\nhttps://todaycele
+ brates.com/holiday/great-american-smokeout/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/great-american-smokeout/
 CATEGORIES:Health
 TRANSP:TRANSPARENT
@@ -11874,10 +11943,13 @@ DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20291115
 DTEND;VALUE=DATE:20291116
 SUMMARY:Great American Smokeout
-DESCRIPTION:Great American Smokeout is a health-awareness observance on Nov
- ember 19\, marked across the United States to spotlight a wellness topic w
- orth a second look.\n\nhttps://todaycelebrates.com/holiday/great-american-
- smokeout/
+DESCRIPTION:The Great American Smokeout is the American Cancer Society's an
+ nual invitation to people who smoke to stop for one day\, on the premise t
+ hat a single fixed date is a plan someone can actually start on. It falls 
+ on the third Thursday of November\, which in 2026 is November 19. The Soci
+ ety has run it nationally since 1977\, a year after a California event per
+ suaded close to a million people to quit for the day.\n\nhttps://todaycele
+ brates.com/holiday/great-american-smokeout/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/great-american-smokeout/
 CATEGORIES:Health
 TRANSP:TRANSPARENT
@@ -11890,10 +11962,13 @@ DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20301121
 DTEND;VALUE=DATE:20301122
 SUMMARY:Great American Smokeout
-DESCRIPTION:Great American Smokeout is a health-awareness observance on Nov
- ember 19\, marked across the United States to spotlight a wellness topic w
- orth a second look.\n\nhttps://todaycelebrates.com/holiday/great-american-
- smokeout/
+DESCRIPTION:The Great American Smokeout is the American Cancer Society's an
+ nual invitation to people who smoke to stop for one day\, on the premise t
+ hat a single fixed date is a plan someone can actually start on. It falls 
+ on the third Thursday of November\, which in 2026 is November 19. The Soci
+ ety has run it nationally since 1977\, a year after a California event per
+ suaded close to a million people to quit for the day.\n\nhttps://todaycele
+ brates.com/holiday/great-american-smokeout/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/great-american-smokeout/
 CATEGORIES:Health
 TRANSP:TRANSPARENT
@@ -11906,10 +11981,13 @@ DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20311120
 DTEND;VALUE=DATE:20311121
 SUMMARY:Great American Smokeout
-DESCRIPTION:Great American Smokeout is a health-awareness observance on Nov
- ember 19\, marked across the United States to spotlight a wellness topic w
- orth a second look.\n\nhttps://todaycelebrates.com/holiday/great-american-
- smokeout/
+DESCRIPTION:The Great American Smokeout is the American Cancer Society's an
+ nual invitation to people who smoke to stop for one day\, on the premise t
+ hat a single fixed date is a plan someone can actually start on. It falls 
+ on the third Thursday of November\, which in 2026 is November 19. The Soci
+ ety has run it nationally since 1977\, a year after a California event per
+ suaded close to a million people to quit for the day.\n\nhttps://todaycele
+ brates.com/holiday/great-american-smokeout/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/great-american-smokeout/
 CATEGORIES:Health
 TRANSP:TRANSPARENT
@@ -11922,10 +12000,13 @@ DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20321118
 DTEND;VALUE=DATE:20321119
 SUMMARY:Great American Smokeout
-DESCRIPTION:Great American Smokeout is a health-awareness observance on Nov
- ember 19\, marked across the United States to spotlight a wellness topic w
- orth a second look.\n\nhttps://todaycelebrates.com/holiday/great-american-
- smokeout/
+DESCRIPTION:The Great American Smokeout is the American Cancer Society's an
+ nual invitation to people who smoke to stop for one day\, on the premise t
+ hat a single fixed date is a plan someone can actually start on. It falls 
+ on the third Thursday of November\, which in 2026 is November 19. The Soci
+ ety has run it nationally since 1977\, a year after a California event per
+ suaded close to a million people to quit for the day.\n\nhttps://todaycele
+ brates.com/holiday/great-american-smokeout/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/great-american-smokeout/
 CATEGORIES:Health
 TRANSP:TRANSPARENT
@@ -11938,10 +12019,13 @@ DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20331117
 DTEND;VALUE=DATE:20331118
 SUMMARY:Great American Smokeout
-DESCRIPTION:Great American Smokeout is a health-awareness observance on Nov
- ember 19\, marked across the United States to spotlight a wellness topic w
- orth a second look.\n\nhttps://todaycelebrates.com/holiday/great-american-
- smokeout/
+DESCRIPTION:The Great American Smokeout is the American Cancer Society's an
+ nual invitation to people who smoke to stop for one day\, on the premise t
+ hat a single fixed date is a plan someone can actually start on. It falls 
+ on the third Thursday of November\, which in 2026 is November 19. The Soci
+ ety has run it nationally since 1977\, a year after a California event per
+ suaded close to a million people to quit for the day.\n\nhttps://todaycele
+ brates.com/holiday/great-american-smokeout/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/great-american-smokeout/
 CATEGORIES:Health
 TRANSP:TRANSPARENT
@@ -11954,10 +12038,13 @@ DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20341116
 DTEND;VALUE=DATE:20341117
 SUMMARY:Great American Smokeout
-DESCRIPTION:Great American Smokeout is a health-awareness observance on Nov
- ember 19\, marked across the United States to spotlight a wellness topic w
- orth a second look.\n\nhttps://todaycelebrates.com/holiday/great-american-
- smokeout/
+DESCRIPTION:The Great American Smokeout is the American Cancer Society's an
+ nual invitation to people who smoke to stop for one day\, on the premise t
+ hat a single fixed date is a plan someone can actually start on. It falls 
+ on the third Thursday of November\, which in 2026 is November 19. The Soci
+ ety has run it nationally since 1977\, a year after a California event per
+ suaded close to a million people to quit for the day.\n\nhttps://todaycele
+ brates.com/holiday/great-american-smokeout/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/great-american-smokeout/
 CATEGORIES:Health
 TRANSP:TRANSPARENT
@@ -11970,10 +12057,13 @@ DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20351115
 DTEND;VALUE=DATE:20351116
 SUMMARY:Great American Smokeout
-DESCRIPTION:Great American Smokeout is a health-awareness observance on Nov
- ember 19\, marked across the United States to spotlight a wellness topic w
- orth a second look.\n\nhttps://todaycelebrates.com/holiday/great-american-
- smokeout/
+DESCRIPTION:The Great American Smokeout is the American Cancer Society's an
+ nual invitation to people who smoke to stop for one day\, on the premise t
+ hat a single fixed date is a plan someone can actually start on. It falls 
+ on the third Thursday of November\, which in 2026 is November 19. The Soci
+ ety has run it nationally since 1977\, a year after a California event per
+ suaded close to a million people to quit for the day.\n\nhttps://todaycele
+ brates.com/holiday/great-american-smokeout/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/great-american-smokeout/
 CATEGORIES:Health
 TRANSP:TRANSPARENT
@@ -13159,14 +13249,19 @@ END:VEVENT
 BEGIN:VEVENT
 UID:humane-society-anniversary-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261122
-DTEND;VALUE=DATE:20261123
+DTSTART;VALUE=DATE:20271122
+DTEND;VALUE=DATE:20271123
 SUMMARY:Humane Society Anniversary Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:Humane Society Anniversary Day\, observed on November 22\, enco
- urages people across the United States to pause and recognize the people a
- nd causes behind the day.\n\nhttps://todaycelebrates.com/holiday/humane-so
- ciety-anniversary-day/
+DESCRIPTION:Humane Society Anniversary Day\, observed on November 22\, mark
+ s the founding of the organization known for most of its life as the Human
+ e Society of the United States. The date comes from an archive rather than
+  from the organization itself: North Carolina State University Libraries\,
+  which holds the group's records\, dates the founding to November 22\, 195
+ 4\, while the organization's own history gives only "November 1954." No fo
+ unding body\, proclamation or news report designates the observance\; it a
+ ppears only on calendar sites.\n\nhttps://todaycelebrates.com/holiday/huma
+ ne-society-anniversary-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/humane-society-anniversar
  y-day/
 CATEGORIES:Community
@@ -13854,8 +13949,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:international-aura-awareness-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
+DTSTART;VALUE=DATE:20271128
+DTEND;VALUE=DATE:20271129
 SUMMARY:International Aura Awareness Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:International Aura Awareness Day\, observed on November 28\, is
@@ -14783,8 +14878,8 @@ BEGIN:VEVENT
 UID:international-day-for-the-elimination-of-violence-against-women@todayce
  lebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261125
-DTEND;VALUE=DATE:20261126
+DTSTART;VALUE=DATE:20271125
+DTEND;VALUE=DATE:20271126
 SUMMARY:International Day for the Elimination of Violence against Women
 RRULE:FREQ=YEARLY
 DESCRIPTION:International Day for the Elimination of Violence against Women
@@ -16386,14 +16481,18 @@ END:VEVENT
 BEGIN:VEVENT
 UID:international-mens-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261119
-DTEND;VALUE=DATE:20261120
+DTSTART;VALUE=DATE:20271119
+DTEND;VALUE=DATE:20271120
 SUMMARY:International Men's Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:International Men's Day is a health-awareness observance on Nov
- ember 19\, marked across the United States to spotlight a wellness topic w
- orth a second look.\n\nhttps://todaycelebrates.com/holiday/international-m
- ens-day/
+DESCRIPTION:International Men's Day falls on November 19 and is marked most
+ ly by men's health organizations\, fatherhood charities and\, in some year
+ s\, by national parliaments. It was founded in 1999 by Dr Jerome Teelucksi
+ ngh\, a history lecturer at the University of the West Indies in Trinidad 
+ and Tobago. It carries no official status: it is not a United Nations obse
+ rvance\, and the day's own coordinating body still lists formal recognitio
+ n on the UN calendar among its goals for 2026.\n\nhttps://todaycelebrates.
+ com/holiday/international-mens-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/international-mens-day/
 CATEGORIES:Health
 TRANSP:TRANSPARENT
@@ -17162,8 +17261,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:international-students-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261117
-DTEND;VALUE=DATE:20261118
+DTSTART;VALUE=DATE:20271117
+DTEND;VALUE=DATE:20271118
 SUMMARY:International Students' Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:International Students' Day\, observed on November 17\, encoura
@@ -17800,13 +17899,16 @@ END:VEVENT
 BEGIN:VEVENT
 UID:its-letter-writing-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
+DTSTART;VALUE=DATE:20271128
+DTEND;VALUE=DATE:20271129
 SUMMARY:It's Letter Writing Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:It's Letter Writing Day is a reading- and writing-focused obser
- vance on November 28\, celebrated by book lovers across the United States.
- \n\nhttps://todaycelebrates.com/holiday/its-letter-writing-day/
+DESCRIPTION:It's Letter Writing Day is marked on November 28\, and nothing 
+ can be found behind either the day or the date — no agency\, no organiza
+ tion\, no named founder. The United States Postal Service does run a lette
+ r-writing observance\, but it is a month and it falls in April. The activi
+ ty itself is far better documented than the holiday attached to it.\n\nhtt
+ ps://todaycelebrates.com/holiday/its-letter-writing-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/its-letter-writing-day/
 CATEGORIES:Books
 TRANSP:TRANSPARENT
@@ -18192,26 +18294,6 @@ DESCRIPTION:Korean American Day\, observed on January 13\, encourages peopl
  hind the day.\n\nhttps://todaycelebrates.com/holiday/korean-american-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/korean-american-day/
 CATEGORIES:Community
-TRANSP:TRANSPARENT
-CLASS:PUBLIC
-SEQUENCE:0
-END:VEVENT
-BEGIN:VEVENT
-UID:kwanzaa@todaycelebrates.com
-DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261226
-DTEND;VALUE=DATE:20261227
-SUMMARY:Kwanzaa
-RRULE:FREQ=YEARLY
-DESCRIPTION:Kwanzaa runs for seven days\, from December 26 through January 
- 1\, and is an African American and Pan-African holiday organized around se
- ven principles rather than a single event. Maulana Karenga created it in 1
- 966\, which makes it unusual among holidays: its founder is living\, has p
- ublished a book on it\, and maintains an authoritative account of what it 
- is. One thing it is not\, on his own insistence\, is a substitute for Chri
- stmas.\n\nhttps://todaycelebrates.com/holiday/kwanzaa/
-URL;VALUE=URI:https://todaycelebrates.com/holiday/kwanzaa/
-CATEGORIES:Celebration
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 SEQUENCE:0
@@ -19130,8 +19212,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:make-your-own-head-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
+DTSTART;VALUE=DATE:20271128
+DTEND;VALUE=DATE:20271129
 SUMMARY:Make Your Own Head Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:Make Your Own Head Day\, observed on November 28\, is a lighthe
@@ -20100,13 +20182,18 @@ END:VEVENT
 BEGIN:VEVENT
 UID:mickey-mouse-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261118
-DTEND;VALUE=DATE:20261119
+DTSTART;VALUE=DATE:20271118
+DTEND;VALUE=DATE:20271119
 SUMMARY:Mickey Mouse Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:Mickey Mouse Day\, observed on November 18\, is a lighthearted\
- , family-friendly day celebrated across the United States.\n\nhttps://toda
- ycelebrates.com/holiday/mickey-mouse-day/
+DESCRIPTION:Mickey Mouse Day falls on November 18\, the date Disney itself 
+ treats as Mickey's birthday. It marks the 1928 opening of Steamboat Willie
+  at the Colony Theater in New York\, the short that put the character in f
+ ront of a paying audience with synchronized sound after two earlier Mickey
+  cartoons had failed to find a distributor. The date is younger than the m
+ ouse: for four decades the studio moved the birthday around the calendar b
+ efore an archivist settled it.\n\nhttps://todaycelebrates.com/holiday/mick
+ ey-mouse-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/mickey-mouse-day/
 CATEGORIES:Kids & Family
 TRANSP:TRANSPARENT
@@ -20298,13 +20385,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:mother-goose-parade-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261122
-DTEND;VALUE=DATE:20261123
+DTSTART;VALUE=DATE:20271122
+DTEND;VALUE=DATE:20271123
 SUMMARY:Mother Goose Parade Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:Mother Goose Parade Day\, observed on November 22\, is a lighth
- earted\, family-friendly day celebrated across the United States.\n\nhttps
- ://todaycelebrates.com/holiday/mother-goose-parade-day/
+DESCRIPTION:Mother Goose Parade Day marks one parade in one city: the Mothe
+ r Goose Parade\, first staged in El Cajon\, California in 1947 and traditi
+ onally held on the Sunday before Thanksgiving. It is an unusual entry on a
+ ny holiday calendar\, because the thing it commemorates may no longer exis
+ t. The parade has not marched live since 2019\, and the association that r
+ an it was described by El Cajon's city manager in 2023 as defunct.\n\nhttp
+ s://todaycelebrates.com/holiday/mother-goose-parade-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/mother-goose-parade-day/
 CATEGORIES:Kids & Family
 TRANSP:TRANSPARENT
@@ -20665,8 +20756,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:name-your-pc-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261120
-DTEND;VALUE=DATE:20261121
+DTSTART;VALUE=DATE:20271120
+DTEND;VALUE=DATE:20271121
 SUMMARY:Name Your PC Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:Name Your PC Day\, observed on November 20\, celebrates a piece
@@ -20797,8 +20888,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-absurdity-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261120
-DTEND;VALUE=DATE:20261121
+DTSTART;VALUE=DATE:20271120
+DTEND;VALUE=DATE:20271121
 SUMMARY:National Absurdity Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:National Absurdity Day\, observed on November 20\, is a lighthe
@@ -20860,22 +20951,6 @@ DESCRIPTION:National Activity Professionals Day\, observed on January 22\,
  nal-activity-professionals-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-activity-profess
  ionals-day/
-CATEGORIES:Community
-TRANSP:TRANSPARENT
-CLASS:PUBLIC
-SEQUENCE:0
-END:VEVENT
-BEGIN:VEVENT
-UID:national-adoption-day-20261121@todaycelebrates.com
-DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261121
-DTEND;VALUE=DATE:20261122
-SUMMARY:National Adoption Day
-DESCRIPTION:National Adoption Day\, observed on November 21\, encourages pe
- ople across the United States to pause and recognize the people and causes
-  behind the day.\n\nhttps://todaycelebrates.com/holiday/national-adoption-
- day/
-URL;VALUE=URI:https://todaycelebrates.com/holiday/national-adoption-day/
 CATEGORIES:Community
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
@@ -21356,8 +21431,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-apple-cider-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261118
-DTEND;VALUE=DATE:20261119
+DTSTART;VALUE=DATE:20271118
+DTEND;VALUE=DATE:20271119
 SUMMARY:National Apple Cider Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:National Apple Cider Day is a food-focused observance celebrate
@@ -21788,8 +21863,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-baklava-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261117
-DTEND;VALUE=DATE:20261118
+DTSTART;VALUE=DATE:20271117
+DTEND;VALUE=DATE:20271118
 SUMMARY:National Baklava Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:National Baklava Day is a food-focused observance celebrated ac
@@ -23482,14 +23557,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-cake-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261126
-DTEND;VALUE=DATE:20261127
+DTSTART;VALUE=DATE:20271126
+DTEND;VALUE=DATE:20271127
 SUMMARY:National Cake Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:National Cake Day is a food-focused observance celebrated acros
- s the United States on November 26\, giving fans of the dish or ingredient
-  an excuse to seek it out and share it with others.\n\nhttps://todaycelebr
- ates.com/holiday/national-cake-day/
+DESCRIPTION:National Cake Day falls on November 26\, and nobody appears to 
+ have asked for it: no bakery trade group\, manufacturer\, agency or news o
+ utlet claims the day\, and no source explains the date. The subject is stu
+ rdier than the observance. Cake as Americans now bake it — tall\, soft\,
+  sweet and reliably repeatable — depends on two pieces of industrial che
+ mistry that are younger than the country\, and both are well documented.\n
+ \nhttps://todaycelebrates.com/holiday/national-cake-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-cake-day/
 CATEGORIES:Food
 TRANSP:TRANSPARENT
@@ -23888,14 +23966,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-carmenere-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261124
-DTEND;VALUE=DATE:20261125
+DTSTART;VALUE=DATE:20271124
+DTEND;VALUE=DATE:20271125
 SUMMARY:National Carmenere Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:National Carmenere Day is a food-focused observance celebrated 
- across the United States on November 24\, giving fans of the dish or ingre
- dient an excuse to seek it out and share it with others.\n\nhttps://todayc
- elebrates.com/holiday/national-carmenere-day/
+DESCRIPTION:November 24 marks Carménère Day\, which commemorates a case o
+ f mistaken identity. For more than a century Chilean growers tended a Bord
+ eaux grape they believed was Merlot\; in 1994 a French ampelographer looke
+ d at the vines and said they were Carménère\, a variety phylloxera and p
+ oor fruit set had all but erased in France. The trade body Wines of Chile 
+ launched the day in 2014\, on the twentieth anniversary of that correction
+ .\n\nhttps://todaycelebrates.com/holiday/national-carmenere-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-carmenere-day/
 CATEGORIES:Food
 TRANSP:TRANSPARENT
@@ -23971,14 +24052,16 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-cashew-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261123
-DTEND;VALUE=DATE:20261124
+DTSTART;VALUE=DATE:20271123
+DTEND;VALUE=DATE:20271124
 SUMMARY:National Cashew Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:National Cashew Day is a food-focused observance celebrated acr
- oss the United States on November 23\, giving fans of the dish or ingredie
- nt an excuse to seek it out and share it with others.\n\nhttps://todaycele
- brates.com/holiday/national-cashew-day/
+DESCRIPTION:National Cashew Day falls on November 23. No founding body\, go
+ vernment page or news report designates it\; only calendar sites carry the
+  name. The plant is the more interesting half: a Brazilian tree whose nut 
+ is a seed\, whose apple is a swollen flower stalk\, and whose shell is cau
+ stic enough that nobody sells cashews in it.\n\nhttps://todaycelebrates.co
+ m/holiday/national-cashew-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-cashew-day/
 CATEGORIES:Food
 TRANSP:TRANSPARENT
@@ -25336,14 +25419,18 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-chocolates-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
+DTSTART;VALUE=DATE:20271129
+DTEND;VALUE=DATE:20271130
 SUMMARY:National Chocolates Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:National Chocolates Day is a food-focused observance celebrated
-  across the United States on November 29\, giving fans of the dish or ingr
- edient an excuse to seek it out and share it with others.\n\nhttps://today
- celebrates.com/holiday/national-chocolates-day/
+DESCRIPTION:National Chocolates Day is marked on November 29\, in the plura
+ l\, and no company\, trade body or agency claims it. The calendar sites ca
+ rrying it do not even agree with one another — several of the same sites
+  also run a singular National Chocolate Day in late October. What is docum
+ ented\, and precisely\, is everything underneath the observance: the oldes
+ t known use of cacao\, about 5\,300 years ago in the upper Amazon\, and th
+ e federal rules that decide what may legally be sold here as chocolate.\n\
+ nhttps://todaycelebrates.com/holiday/national-chocolates-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-chocolates-day/
 CATEGORIES:Food
 TRANSP:TRANSPARENT
@@ -26220,8 +26307,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-cranberry-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261121
-DTEND;VALUE=DATE:20261122
+DTSTART;VALUE=DATE:20271121
+DTEND;VALUE=DATE:20271122
 SUMMARY:National Cranberry Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:National Cranberry Day is a food-focused observance celebrated 
@@ -26237,8 +26324,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-cranberry-relish-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261122
-DTEND;VALUE=DATE:20261123
+DTSTART;VALUE=DATE:20271122
+DTEND;VALUE=DATE:20271123
 SUMMARY:National Cranberry Relish Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:National Cranberry Relish Day is a food-focused observance cele
@@ -27758,8 +27845,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-eat-with-a-friend-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261125
-DTEND;VALUE=DATE:20261126
+DTSTART;VALUE=DATE:20271125
+DTEND;VALUE=DATE:20271126
 SUMMARY:National Eat with a Friend Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:National Eat with a Friend Day is a food-focused observance cel
@@ -27953,13 +28040,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-electric-guitar-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
+DTSTART;VALUE=DATE:20271127
+DTEND;VALUE=DATE:20271128
 SUMMARY:National Electric Guitar Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:National Electric Guitar Day is a music-focused observance on N
- ovember 27\, celebrated by fans across the United States.\n\nhttps://today
- celebrates.com/holiday/national-electric-guitar-day/
+DESCRIPTION:National Electric Guitar Day falls on November 27\, the day Jim
+ i Hendrix was born in 1942 — though no source documents that the observa
+ nce was built around that\, or documents who built it at all. The instrume
+ nt's own history is well recorded\, and messier than the single-inventor v
+ ersion usually told. The electric guitar was not invented to sound differe
+ nt. It was invented to be louder.\n\nhttps://todaycelebrates.com/holiday/n
+ ational-electric-guitar-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-electric-guitar-
  day/
 CATEGORIES:Music
@@ -28073,8 +28164,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-entrepreneurs-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261117
-DTEND;VALUE=DATE:20261118
+DTSTART;VALUE=DATE:20271117
+DTEND;VALUE=DATE:20271118
 SUMMARY:National Entrepreneurs' Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:National Entrepreneurs' Day falls on the third Tuesday of Novem
@@ -28126,13 +28217,16 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-espresso-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261123
-DTEND;VALUE=DATE:20261124
+DTSTART;VALUE=DATE:20271123
+DTEND;VALUE=DATE:20271124
 SUMMARY:National Espresso Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:National Espresso Day\, observed on November 23\, gives coffee 
- lovers across the United States a reason to slow down and enjoy a favorite
-  cup.\n\nhttps://todaycelebrates.com/holiday/national-espresso-day/
+DESCRIPTION:National Espresso Day falls on November 23. No founding organiz
+ ation\, government page or news report designates it\, and nothing on reco
+ rd explains the date — only calendar sites carry it. The drink is better
+  documented than its holiday: the idea that made espresso espresso survive
+ s in a patent anyone can read.\n\nhttps://todaycelebrates.com/holiday/nati
+ onal-espresso-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-espresso-day/
 CATEGORIES:Coffee
 TRANSP:TRANSPARENT
@@ -28193,8 +28287,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-family-caregivers-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261125
-DTEND;VALUE=DATE:20261126
+DTSTART;VALUE=DATE:20271125
+DTEND;VALUE=DATE:20271126
 SUMMARY:National Family Caregivers Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:National Family Caregivers Day\, observed on November 25\, enco
@@ -28608,14 +28702,18 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-flossing-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
+DTSTART;VALUE=DATE:20271127
+DTEND;VALUE=DATE:20271128
 SUMMARY:National Flossing Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:National Flossing Day is a health-awareness observance on Novem
- ber 27\, marked across the United States to spotlight a wellness topic wor
- th a second look.\n\nhttps://todaycelebrates.com/holiday/national-flossing
- -day/
+DESCRIPTION:National Flossing Day falls on November 27\, and nobody appears
+  to be claiming it: no dentist\, dental association\, manufacturer or agen
+ cy is documented as having started it\, and no source explains the date. T
+ he subject underneath is both well documented and genuinely contested. Flo
+ ssing is one of the most repeated pieces of health advice in the country\,
+  and the one the federal government quietly dropped from its dietary guide
+ lines in 2016.\n\nhttps://todaycelebrates.com/holiday/national-flossing-da
+ y/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-flossing-day/
 CATEGORIES:Health
 TRANSP:TRANSPARENT
@@ -28887,14 +28985,16 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-french-toast-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
+DTSTART;VALUE=DATE:20271128
+DTEND;VALUE=DATE:20271129
 SUMMARY:National French Toast Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:National French Toast Day is a food-focused observance celebrat
- ed across the United States on November 28\, giving fans of the dish or in
- gredient an excuse to seek it out and share it with others.\n\nhttps://tod
- aycelebrates.com/holiday/national-french-toast-day/
+DESCRIPTION:National French Toast Day falls on November 28\, and no source 
+ explains either the day or the date. What is documented is the dish: a rec
+ ipe for soaking bread in milk and egg and frying it appears in a Roman coo
+ kbook\, and the English phrase "French toast" is older than the United Sta
+ tes. The observance is recent and unattributed\; the food is neither.\n\nh
+ ttps://todaycelebrates.com/holiday/national-french-toast-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-french-toast-day
  /
 CATEGORIES:Food
@@ -29269,14 +29369,16 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-gingerbread-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261121
-DTEND;VALUE=DATE:20261122
+DTSTART;VALUE=DATE:20271121
+DTEND;VALUE=DATE:20271122
 SUMMARY:National Gingerbread Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:National Gingerbread Day is a food-focused observance celebrate
- d across the United States on November 21\, giving fans of the dish or ing
- redient an excuse to seek it out and share it with others.\n\nhttps://toda
- ycelebrates.com/holiday/national-gingerbread-day/
+DESCRIPTION:National Gingerbread Day falls on November 21\, at the front ed
+ ge of the season when Americans actually bake gingerbread. No body designa
+ tes it\, and the aggregator pages carrying the date do not even agree on i
+ ts name. Gingerbread itself has a better record: older\, hedgier and more 
+ legally protected than it looks.\n\nhttps://todaycelebrates.com/holiday/na
+ tional-gingerbread-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-gingerbread-day/
 CATEGORIES:Food
 TRANSP:TRANSPARENT
@@ -30565,8 +30667,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-homemade-bread-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261117
-DTEND;VALUE=DATE:20261118
+DTSTART;VALUE=DATE:20271117
+DTEND;VALUE=DATE:20271118
 SUMMARY:National Homemade Bread Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:National Homemade Bread Day falls on November 17\, and no organ
@@ -31357,8 +31459,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-illustration-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261124
-DTEND;VALUE=DATE:20261125
+DTSTART;VALUE=DATE:20271124
+DTEND;VALUE=DATE:20271125
 SUMMARY:National Illustration Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:National Illustration Day is a reading- and writing-focused obs
@@ -31684,13 +31786,16 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-jukebox-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261125
-DTEND;VALUE=DATE:20261126
+DTSTART;VALUE=DATE:20271125
+DTEND;VALUE=DATE:20271126
 SUMMARY:National Jukebox Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:National Jukebox Day is a music-focused observance on November 
- 25\, celebrated by fans across the United States.\n\nhttps://todaycelebrat
- es.com/holiday/national-jukebox-day/
+DESCRIPTION:National Jukebox Day falls on the Wednesday before Thanksgiving
+ \, which puts it on November 25 in 2026. It is a trade promotion rather th
+ an a civic observance: a jukebox company declared it in 2016 and picked th
+ e date because the night before Thanksgiving is the busiest bar night of t
+ he year. The machine it points back to is far better documented than the d
+ ay itself.\n\nhttps://todaycelebrates.com/holiday/national-jukebox-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-jukebox-day/
 CATEGORIES:Music
 TRANSP:TRANSPARENT
@@ -31934,14 +32039,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-kimchi-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261122
-DTEND;VALUE=DATE:20261123
+DTSTART;VALUE=DATE:20271122
+DTEND;VALUE=DATE:20271123
 SUMMARY:National Kimchi Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:National Kimchi Day is a food-focused observance celebrated acr
- oss the United States on November 22\, giving fans of the dish or ingredie
- nt an excuse to seek it out and share it with others.\n\nhttps://todaycele
- brates.com/holiday/national-kimchi-day/
+DESCRIPTION:November 22 is Kimchi Day\, and unusually for a food observance
+ \, it exists because a national legislature wrote it into a statute. South
+  Korea amended its Kimchi Industry Promotion Act in February 2020 to add a
+ n article designating the date\, and since 2021 several U.S. state legisla
+ tures have adopted the same day by resolution. What none of those document
+ s explains is why November 22 in particular.\n\nhttps://todaycelebrates.co
+ m/holiday/national-kimchi-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-kimchi-day/
 CATEGORIES:Food
 TRANSP:TRANSPARENT
@@ -32249,22 +32357,6 @@ DESCRIPTION:National Leave the Office Early Day\, observed on June 2\, is a
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-leave-the-office
  -early-day/
 CATEGORIES:Celebration
-TRANSP:TRANSPARENT
-CLASS:PUBLIC
-SEQUENCE:0
-END:VEVENT
-BEGIN:VEVENT
-UID:national-leftovers-day-20261127@todaycelebrates.com
-DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-SUMMARY:National Leftovers Day
-DESCRIPTION:National Leftovers Day is a food-focused observance celebrated 
- across the United States on November 27\, giving fans of the dish or ingre
- dient an excuse to seek it out and share it with others.\n\nhttps://todayc
- elebrates.com/holiday/national-leftovers-day/
-URL;VALUE=URI:https://todaycelebrates.com/holiday/national-leftovers-day/
-CATEGORIES:Food
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 SEQUENCE:0
@@ -32846,8 +32938,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-macchiato-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261119
-DTEND;VALUE=DATE:20261120
+DTSTART;VALUE=DATE:20271119
+DTEND;VALUE=DATE:20271120
 SUMMARY:National Macchiato Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:National Macchiato Day\, observed on November 19\, gives coffee
@@ -33104,9 +33196,13 @@ DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 SUMMARY:National Mason Jar Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:National Mason Jar Day\, observed on November 30\, is a lighthe
- arted holiday celebrated across the United States.\n\nhttps://todaycelebra
- tes.com/holiday/national-mason-jar-day/
+DESCRIPTION:National Mason Jar Day falls on November 30\, the date embossed
+  on the base of millions of old glass jars. It marks U.S. patent No. 22\,1
+ 86\, "Improvements in the Necks of Bottles\, Jars\, &c.\," dated November 
+ 30\, 1858 and credited to John Landis Mason\, a New York tinsmith who solv
+ ed home canning's sealing problem\, signed the rights away\, and died brok
+ e. The patent is well documented. The observance built on top of it is not
+ .\n\nhttps://todaycelebrates.com/holiday/national-mason-jar-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-mason-jar-day/
 CATEGORIES:Celebration
 TRANSP:TRANSPARENT
@@ -33786,10 +33882,13 @@ DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 SUMMARY:National Mousse Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:National Mousse Day is a food-focused observance celebrated acr
- oss the United States on November 30\, giving fans of the dish or ingredie
- nt an excuse to seek it out and share it with others.\n\nhttps://todaycele
- brates.com/holiday/national-mousse-day/
+DESCRIPTION:National Mousse Day falls on November 30 and marks a dessert de
+ fined by what has been beaten into it rather than by any ingredient. "Mous
+ se" is French for froth\, and the food sense of the word is first recorded
+  in English in 1885. Who created the observance\, and why they put it on N
+ ovember 30\, is not documented — so this page is shorter than most\, and
+  sticks to what can be sourced.\n\nhttps://todaycelebrates.com/holiday/nat
+ ional-mousse-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-mousse-day/
 CATEGORIES:Food
 TRANSP:TRANSPARENT
@@ -34852,14 +34951,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-parfait-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261125
-DTEND;VALUE=DATE:20261126
+DTSTART;VALUE=DATE:20271125
+DTEND;VALUE=DATE:20271126
 SUMMARY:National Parfait Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:National Parfait Day is a food-focused observance celebrated ac
- ross the United States on November 25\, giving fans of the dish or ingredi
- ent an excuse to seek it out and share it with others.\n\nhttps://todaycel
- ebrates.com/holiday/national-parfait-day/
+DESCRIPTION:National Parfait Day is marked on November 25\, and nobody has 
+ ever claimed it: no dairy group\, ice cream company\, trade body or govern
+ ment page designates it\, and the date appears only on calendar sites that
+  name neither a founder nor a first year. The dessert's own history is doc
+ umented\, and confusing. It began as a custard frozen in a mold without ch
+ urning\, and in American soda fountains it became something else.\n\nhttps
+ ://todaycelebrates.com/holiday/national-parfait-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-parfait-day/
 CATEGORIES:Food
 TRANSP:TRANSPARENT
@@ -35165,14 +35267,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-peanut-butter-fudge-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261120
-DTEND;VALUE=DATE:20261121
+DTSTART;VALUE=DATE:20271120
+DTEND;VALUE=DATE:20271121
 SUMMARY:National Peanut Butter Fudge Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:National Peanut Butter Fudge Day is a food-focused observance c
- elebrated across the United States on November 20\, giving fans of the dis
- h or ingredient an excuse to seek it out and share it with others.\n\nhttp
- s://todaycelebrates.com/holiday/national-peanut-butter-fudge-day/
+DESCRIPTION:National Peanut Butter Fudge Day is marked on November 20\, and
+  no organization appears to claim it. What can be documented is the pair o
+ f things its name joins: a candy whose earliest recorded appearance is at 
+ an American women's college in the 1880s\, and a ground-peanut paste paten
+ ted in 1884 as an ingredient for candy. The observance is undocumented\; t
+ he confection is not.\n\nhttps://todaycelebrates.com/holiday/national-pean
+ ut-butter-fudge-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-peanut-butter-fu
  dge-day/
 CATEGORIES:Food
@@ -36370,8 +36475,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-princess-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261118
-DTEND;VALUE=DATE:20261119
+DTSTART;VALUE=DATE:20271118
+DTEND;VALUE=DATE:20271119
 SUMMARY:National Princess Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:National Princess Day\, observed on November 18\, is a lighthea
@@ -36591,8 +36696,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-pumpkin-pie-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261121
-DTEND;VALUE=DATE:20261122
+DTSTART;VALUE=DATE:20271121
+DTEND;VALUE=DATE:20271122
 SUMMARY:National Pumpkin Pie Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:National Pumpkin Pie Day is a food-focused observance celebrate
@@ -37031,8 +37136,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-rice-cake-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
+DTSTART;VALUE=DATE:20271129
+DTEND;VALUE=DATE:20271130
 SUMMARY:National Rice Cake Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:National Rice Cake Day is a food-focused observance celebrated 
@@ -37340,14 +37445,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-sardines-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261124
-DTEND;VALUE=DATE:20261125
+DTSTART;VALUE=DATE:20271124
+DTEND;VALUE=DATE:20271125
 SUMMARY:National Sardines Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:National Sardines Day is a food-focused observance celebrated a
- cross the United States on November 24\, giving fans of the dish or ingred
- ient an excuse to seek it out and share it with others.\n\nhttps://todayce
- lebrates.com/holiday/national-sardines-day/
+DESCRIPTION:National Sardines Day falls on November 24\, and no one appears
+  to claim it: no fishery agency\, processor or trade body designates the d
+ ate\, and nothing explains the choice of day. The fish is better documente
+ d than the holiday. A sardine is not one species but a label shared by mor
+ e than twenty\, and both American sardine industries — Maine's canneries
+  and the Pacific fishery — are now gone or closed.\n\nhttps://todayceleb
+ rates.com/holiday/national-sardines-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-sardines-day/
 CATEGORIES:Food
 TRANSP:TRANSPARENT
@@ -38383,13 +38491,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-square-dance-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
+DTSTART;VALUE=DATE:20271129
+DTEND;VALUE=DATE:20271130
 SUMMARY:National Square Dance Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:National Square Dance Day\, observed on November 29\, is a ligh
- thearted holiday celebrated across the United States.\n\nhttps://todaycele
- brates.com/holiday/national-square-dance-day/
+DESCRIPTION:National Square Dance Day is marked on November 29\, and nothin
+ g documents who started it or why that date. What sits underneath the obse
+ rvance is far better recorded: a dance assembled from English and French f
+ igures\, a calling tradition with African American roots\, and a 1982 act 
+ of Congress that made the square dance the national folk dance of the Unit
+ ed States for exactly two years.\n\nhttps://todaycelebrates.com/holiday/na
+ tional-square-dance-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-square-dance-day
  /
 CATEGORIES:Celebration
@@ -38717,14 +38829,16 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-stuffing-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261121
-DTEND;VALUE=DATE:20261122
+DTSTART;VALUE=DATE:20271121
+DTEND;VALUE=DATE:20271122
 SUMMARY:National Stuffing Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:National Stuffing Day is a food-focused observance celebrated a
- cross the United States on November 21\, giving fans of the dish or ingred
- ient an excuse to seek it out and share it with others.\n\nhttps://todayce
- lebrates.com/holiday/national-stuffing-day/
+DESCRIPTION:National Stuffing Day falls on November 21\, a few days before 
+ the one meal of the year at which most American households make stuffing a
+ t all. No organization claims to have created the observance. What is well
+  documented is the dish itself: its regional names\, its best-known indust
+ rial version\, and the federal food-safety guidance that governs it.\n\nht
+ tps://todaycelebrates.com/holiday/national-stuffing-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-stuffing-day/
 CATEGORIES:Food
 TRANSP:TRANSPARENT
@@ -38947,8 +39061,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-take-a-hike-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261117
-DTEND;VALUE=DATE:20261118
+DTSTART;VALUE=DATE:20271117
+DTEND;VALUE=DATE:20271118
 SUMMARY:National Take a Hike Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:National Take a Hike Day is a nature-focused observance on Nove
@@ -41599,14 +41713,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-zinfandel-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261118
-DTEND;VALUE=DATE:20261119
+DTSTART;VALUE=DATE:20271118
+DTEND;VALUE=DATE:20271119
 SUMMARY:National Zinfandel Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:National Zinfandel Day is a food-focused observance celebrated 
- across the United States on November 18\, giving fans of the dish or ingre
- dient an excuse to seek it out and share it with others.\n\nhttps://todayc
- elebrates.com/holiday/national-zinfandel-day/
+DESCRIPTION:National Zinfandel Day celebrates the grape American wine spent
+  a century and a half treating as its own\, until DNA tests placed its ori
+ gin on the Croatian coast. The observance is held on the third Wednesday o
+ f November\, which in 2026 is November 18. Its own history is already mudd
+ led: the organization behind it announced a first Zinfandel Day for Novemb
+ er 19\, 2010\, then later wrote that it created National Zinfandel Day in 
+ 2012.\n\nhttps://todaycelebrates.com/holiday/national-zinfandel-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-zinfandel-day/
 CATEGORIES:Food
 TRANSP:TRANSPARENT
@@ -43797,8 +43914,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:pie-in-the-face-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
+DTSTART;VALUE=DATE:20271127
+DTEND;VALUE=DATE:20271128
 SUMMARY:Pie in the Face Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:Pie in the Face Day\, observed on November 27\, is a lightheart
@@ -43992,8 +44109,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:play-monopoly-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261119
-DTEND;VALUE=DATE:20261120
+DTSTART;VALUE=DATE:20271119
+DTEND;VALUE=DATE:20271120
 SUMMARY:Play Monopoly Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:Play Monopoly Day\, observed on November 19\, is a lighthearted
@@ -44962,8 +45079,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:push-button-phone-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261118
-DTEND;VALUE=DATE:20261119
+DTSTART;VALUE=DATE:20271118
+DTEND;VALUE=DATE:20271119
 SUMMARY:Push-Button Phone Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:Push-Button Phone Day\, observed on November 18\, celebrates a 
@@ -45257,13 +45374,16 @@ END:VEVENT
 BEGIN:VEVENT
 UID:red-planet-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
+DTSTART;VALUE=DATE:20271128
+DTEND;VALUE=DATE:20271129
 SUMMARY:Red Planet Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:Red Planet Day\, observed on November 28\, celebrates a piece o
- f technology or digital culture that's become part of everyday life across
-  the United States.\n\nhttps://todaycelebrates.com/holiday/red-planet-day/
+DESCRIPTION:Red Planet Day falls on November 28\, the date in 1964 that NAS
+ A launched Mariner 4 — the spacecraft that returned the first close-up i
+ mages of another planet and found Mars to be a cratered\, nearly airless d
+ esert. No founder or first year can be traced for the observance itself. T
+ he anniversary it sits on is documented down to the second.\n\nhttps://tod
+ aycelebrates.com/holiday/red-planet-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/red-planet-day/
 CATEGORIES:Tech
 TRANSP:TRANSPARENT
@@ -46011,21 +46131,6 @@ CLASS:PUBLIC
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
-UID:secondhand-sunday-20261129@todaycelebrates.com
-DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
-SUMMARY:Secondhand Sunday
-DESCRIPTION:Secondhand Sunday\, observed on November 29\, encourages people
-  across the United States to pause and recognize the people and causes beh
- ind the day.\n\nhttps://todaycelebrates.com/holiday/secondhand-sunday/
-URL;VALUE=URI:https://todaycelebrates.com/holiday/secondhand-sunday/
-CATEGORIES:Community
-TRANSP:TRANSPARENT
-CLASS:PUBLIC
-SEQUENCE:0
-END:VEVENT
-BEGIN:VEVENT
 UID:secondhand-sunday-20271128@todaycelebrates.com
 DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20271128
@@ -46611,21 +46716,6 @@ CLASS:PUBLIC
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
-UID:small-brewery-sunday-20261129@todaycelebrates.com
-DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
-SUMMARY:Small Brewery Sunday
-DESCRIPTION:Small Brewery Sunday is a drinks-focused observance on November
-  29\, celebrated by beer and craft-brewery fans across the United States.\
- n\nhttps://todaycelebrates.com/holiday/small-brewery-sunday/
-URL;VALUE=URI:https://todaycelebrates.com/holiday/small-brewery-sunday/
-CATEGORIES:Beer
-TRANSP:TRANSPARENT
-CLASS:PUBLIC
-SEQUENCE:0
-END:VEVENT
-BEGIN:VEVENT
 UID:small-brewery-sunday-20271128@todaycelebrates.com
 DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20271128
@@ -46756,25 +46846,6 @@ DESCRIPTION:Small Brewery Sunday is a drinks-focused observance on November
  n\nhttps://todaycelebrates.com/holiday/small-brewery-sunday/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/small-brewery-sunday/
 CATEGORIES:Beer
-TRANSP:TRANSPARENT
-CLASS:PUBLIC
-SEQUENCE:0
-END:VEVENT
-BEGIN:VEVENT
-UID:small-business-saturday-20261128@todaycelebrates.com
-DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
-SUMMARY:Small Business Saturday
-DESCRIPTION:Small Business Saturday falls on the Saturday after Thanksgivin
- g\, wedged between Black Friday and Cyber Monday\, and it was created by a
-  credit card company. American Express launched it in 2010\, during the re
- cession\, to push some of the holiday weekend's spending toward small and 
- local businesses. Unlike the two days flanking it\, it has been formally d
- esignated by the United States Senate\, repeatedly and by name.\n\nhttps:/
- /todaycelebrates.com/holiday/small-business-saturday/
-URL;VALUE=URI:https://todaycelebrates.com/holiday/small-business-saturday/
-CATEGORIES:Community
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 SEQUENCE:0
@@ -47352,8 +47423,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:start-your-own-country-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261122
-DTEND;VALUE=DATE:20261123
+DTSTART;VALUE=DATE:20271122
+DTEND;VALUE=DATE:20271123
 SUMMARY:Start Your Own Country Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:Start Your Own Country Day\, observed on November 22\, is a lig
@@ -47645,21 +47716,6 @@ DESCRIPTION:Still Need to Do Day\, observed on December 29\, is a lighthear
  ted holiday celebrated across the United States.\n\nhttps://todaycelebrate
  s.com/holiday/still-need-to-do-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/still-need-to-do-day/
-CATEGORIES:Celebration
-TRANSP:TRANSPARENT
-CLASS:PUBLIC
-SEQUENCE:0
-END:VEVENT
-BEGIN:VEVENT
-UID:stir-up-sunday-20261122@todaycelebrates.com
-DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261122
-DTEND;VALUE=DATE:20261123
-SUMMARY:Stir-up Sunday
-DESCRIPTION:Stir-up Sunday\, observed on November 22\, is a lighthearted ho
- liday celebrated across the United States.\n\nhttps://todaycelebrates.com/
- holiday/stir-up-sunday/
-URL;VALUE=URI:https://todaycelebrates.com/holiday/stir-up-sunday/
 CATEGORIES:Celebration
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
@@ -48938,25 +48994,6 @@ CLASS:PUBLIC
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
-UID:thanksgiving-day-20261126@todaycelebrates.com
-DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261126
-DTEND;VALUE=DATE:20261127
-SUMMARY:Thanksgiving Day
-DESCRIPTION:Thanksgiving falls on the fourth Thursday of November — Novem
- ber 26 in 2026 — and is a federal holiday. The story most people know\, 
- a 1621 feast at Plymouth\, rests on a single eyewitness letter that never 
- uses the word. The national holiday itself came later and more bureaucrati
- cally: presidential proclamations\, a magazine editor's years-long campaig
- n\, a Civil War\, and a 1941 argument over the Christmas shopping calendar
- .\n\nhttps://todaycelebrates.com/holiday/thanksgiving-day/
-URL;VALUE=URI:https://todaycelebrates.com/holiday/thanksgiving-day/
-CATEGORIES:Celebration
-TRANSP:TRANSPARENT
-CLASS:PUBLIC
-SEQUENCE:0
-END:VEVENT
-BEGIN:VEVENT
 UID:thanksgiving-day-20271125@todaycelebrates.com
 DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20271125
@@ -50117,29 +50154,17 @@ CLASS:PUBLIC
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
-UID:tie-one-on-day-20261125@todaycelebrates.com
-DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261125
-DTEND;VALUE=DATE:20261126
-SUMMARY:Tie One On Day
-DESCRIPTION:Tie One On Day\, observed on November 25\, is a lighthearted ho
- liday celebrated across the United States.\n\nhttps://todaycelebrates.com/
- holiday/tie-one-on-day/
-URL;VALUE=URI:https://todaycelebrates.com/holiday/tie-one-on-day/
-CATEGORIES:Celebration
-TRANSP:TRANSPARENT
-CLASS:PUBLIC
-SEQUENCE:0
-END:VEVENT
-BEGIN:VEVENT
 UID:tie-one-on-day-20271124@todaycelebrates.com
 DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20271124
 DTEND;VALUE=DATE:20271125
 SUMMARY:Tie One On Day
-DESCRIPTION:Tie One On Day\, observed on November 25\, is a lighthearted ho
- liday celebrated across the United States.\n\nhttps://todaycelebrates.com/
- holiday/tie-one-on-day/
+DESCRIPTION:Tie One On Day falls on the day before Thanksgiving\, which put
+ s it on November 25 in 2026\, and despite the name it has nothing to do wi
+ th drinking. The "one" is an apron. EllynAnne Geisel\, a Colorado writer a
+ nd apron collector\, began the day after she wrapped a baked good in an ap
+ ron\, tucked in a note\, and gave it to a neighbor who was having a hard t
+ ime.\n\nhttps://todaycelebrates.com/holiday/tie-one-on-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/tie-one-on-day/
 CATEGORIES:Celebration
 TRANSP:TRANSPARENT
@@ -50152,9 +50177,12 @@ DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20281122
 DTEND;VALUE=DATE:20281123
 SUMMARY:Tie One On Day
-DESCRIPTION:Tie One On Day\, observed on November 25\, is a lighthearted ho
- liday celebrated across the United States.\n\nhttps://todaycelebrates.com/
- holiday/tie-one-on-day/
+DESCRIPTION:Tie One On Day falls on the day before Thanksgiving\, which put
+ s it on November 25 in 2026\, and despite the name it has nothing to do wi
+ th drinking. The "one" is an apron. EllynAnne Geisel\, a Colorado writer a
+ nd apron collector\, began the day after she wrapped a baked good in an ap
+ ron\, tucked in a note\, and gave it to a neighbor who was having a hard t
+ ime.\n\nhttps://todaycelebrates.com/holiday/tie-one-on-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/tie-one-on-day/
 CATEGORIES:Celebration
 TRANSP:TRANSPARENT
@@ -50167,9 +50195,12 @@ DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20291121
 DTEND;VALUE=DATE:20291122
 SUMMARY:Tie One On Day
-DESCRIPTION:Tie One On Day\, observed on November 25\, is a lighthearted ho
- liday celebrated across the United States.\n\nhttps://todaycelebrates.com/
- holiday/tie-one-on-day/
+DESCRIPTION:Tie One On Day falls on the day before Thanksgiving\, which put
+ s it on November 25 in 2026\, and despite the name it has nothing to do wi
+ th drinking. The "one" is an apron. EllynAnne Geisel\, a Colorado writer a
+ nd apron collector\, began the day after she wrapped a baked good in an ap
+ ron\, tucked in a note\, and gave it to a neighbor who was having a hard t
+ ime.\n\nhttps://todaycelebrates.com/holiday/tie-one-on-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/tie-one-on-day/
 CATEGORIES:Celebration
 TRANSP:TRANSPARENT
@@ -50182,9 +50213,12 @@ DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20301127
 DTEND;VALUE=DATE:20301128
 SUMMARY:Tie One On Day
-DESCRIPTION:Tie One On Day\, observed on November 25\, is a lighthearted ho
- liday celebrated across the United States.\n\nhttps://todaycelebrates.com/
- holiday/tie-one-on-day/
+DESCRIPTION:Tie One On Day falls on the day before Thanksgiving\, which put
+ s it on November 25 in 2026\, and despite the name it has nothing to do wi
+ th drinking. The "one" is an apron. EllynAnne Geisel\, a Colorado writer a
+ nd apron collector\, began the day after she wrapped a baked good in an ap
+ ron\, tucked in a note\, and gave it to a neighbor who was having a hard t
+ ime.\n\nhttps://todaycelebrates.com/holiday/tie-one-on-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/tie-one-on-day/
 CATEGORIES:Celebration
 TRANSP:TRANSPARENT
@@ -50197,9 +50231,12 @@ DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20311126
 DTEND;VALUE=DATE:20311127
 SUMMARY:Tie One On Day
-DESCRIPTION:Tie One On Day\, observed on November 25\, is a lighthearted ho
- liday celebrated across the United States.\n\nhttps://todaycelebrates.com/
- holiday/tie-one-on-day/
+DESCRIPTION:Tie One On Day falls on the day before Thanksgiving\, which put
+ s it on November 25 in 2026\, and despite the name it has nothing to do wi
+ th drinking. The "one" is an apron. EllynAnne Geisel\, a Colorado writer a
+ nd apron collector\, began the day after she wrapped a baked good in an ap
+ ron\, tucked in a note\, and gave it to a neighbor who was having a hard t
+ ime.\n\nhttps://todaycelebrates.com/holiday/tie-one-on-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/tie-one-on-day/
 CATEGORIES:Celebration
 TRANSP:TRANSPARENT
@@ -50212,9 +50249,12 @@ DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20321124
 DTEND;VALUE=DATE:20321125
 SUMMARY:Tie One On Day
-DESCRIPTION:Tie One On Day\, observed on November 25\, is a lighthearted ho
- liday celebrated across the United States.\n\nhttps://todaycelebrates.com/
- holiday/tie-one-on-day/
+DESCRIPTION:Tie One On Day falls on the day before Thanksgiving\, which put
+ s it on November 25 in 2026\, and despite the name it has nothing to do wi
+ th drinking. The "one" is an apron. EllynAnne Geisel\, a Colorado writer a
+ nd apron collector\, began the day after she wrapped a baked good in an ap
+ ron\, tucked in a note\, and gave it to a neighbor who was having a hard t
+ ime.\n\nhttps://todaycelebrates.com/holiday/tie-one-on-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/tie-one-on-day/
 CATEGORIES:Celebration
 TRANSP:TRANSPARENT
@@ -50227,9 +50267,12 @@ DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20331123
 DTEND;VALUE=DATE:20331124
 SUMMARY:Tie One On Day
-DESCRIPTION:Tie One On Day\, observed on November 25\, is a lighthearted ho
- liday celebrated across the United States.\n\nhttps://todaycelebrates.com/
- holiday/tie-one-on-day/
+DESCRIPTION:Tie One On Day falls on the day before Thanksgiving\, which put
+ s it on November 25 in 2026\, and despite the name it has nothing to do wi
+ th drinking. The "one" is an apron. EllynAnne Geisel\, a Colorado writer a
+ nd apron collector\, began the day after she wrapped a baked good in an ap
+ ron\, tucked in a note\, and gave it to a neighbor who was having a hard t
+ ime.\n\nhttps://todaycelebrates.com/holiday/tie-one-on-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/tie-one-on-day/
 CATEGORIES:Celebration
 TRANSP:TRANSPARENT
@@ -50242,9 +50285,12 @@ DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20341122
 DTEND;VALUE=DATE:20341123
 SUMMARY:Tie One On Day
-DESCRIPTION:Tie One On Day\, observed on November 25\, is a lighthearted ho
- liday celebrated across the United States.\n\nhttps://todaycelebrates.com/
- holiday/tie-one-on-day/
+DESCRIPTION:Tie One On Day falls on the day before Thanksgiving\, which put
+ s it on November 25 in 2026\, and despite the name it has nothing to do wi
+ th drinking. The "one" is an apron. EllynAnne Geisel\, a Colorado writer a
+ nd apron collector\, began the day after she wrapped a baked good in an ap
+ ron\, tucked in a note\, and gave it to a neighbor who was having a hard t
+ ime.\n\nhttps://todaycelebrates.com/holiday/tie-one-on-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/tie-one-on-day/
 CATEGORIES:Celebration
 TRANSP:TRANSPARENT
@@ -50257,9 +50303,12 @@ DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20351121
 DTEND;VALUE=DATE:20351122
 SUMMARY:Tie One On Day
-DESCRIPTION:Tie One On Day\, observed on November 25\, is a lighthearted ho
- liday celebrated across the United States.\n\nhttps://todaycelebrates.com/
- holiday/tie-one-on-day/
+DESCRIPTION:Tie One On Day falls on the day before Thanksgiving\, which put
+ s it on November 25 in 2026\, and despite the name it has nothing to do wi
+ th drinking. The "one" is an apron. EllynAnne Geisel\, a Colorado writer a
+ nd apron collector\, began the day after she wrapped a baked good in an ap
+ ron\, tucked in a note\, and gave it to a neighbor who was having a hard t
+ ime.\n\nhttps://todaycelebrates.com/holiday/tie-one-on-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/tie-one-on-day/
 CATEGORIES:Celebration
 TRANSP:TRANSPARENT
@@ -50400,8 +50449,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:transgender-day-of-remembrance@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261120
-DTEND;VALUE=DATE:20261121
+DTSTART;VALUE=DATE:20271120
+DTEND;VALUE=DATE:20271121
 SUMMARY:Transgender Day of Remembrance
 RRULE:FREQ=YEARLY
 DESCRIPTION:Transgender Day of Remembrance\, observed on November 20\, enco
@@ -50634,8 +50683,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:turtle-adoption-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
+DTSTART;VALUE=DATE:20271127
+DTEND;VALUE=DATE:20271128
 SUMMARY:Turtle Adoption Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:Turtle Adoption Day is a nature-focused observance on November 
@@ -51488,8 +51537,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:what-do-you-love-about-america-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261125
-DTEND;VALUE=DATE:20261126
+DTSTART;VALUE=DATE:20271125
+DTEND;VALUE=DATE:20271126
 SUMMARY:What Do You Love About America Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:What Do You Love About America Day\, observed on November 25\, 
@@ -51620,8 +51669,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:william-tell-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261118
-DTEND;VALUE=DATE:20261119
+DTSTART;VALUE=DATE:20271118
+DTEND;VALUE=DATE:20271119
 SUMMARY:William Tell Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:William Tell Day\, observed on November 18\, is a lighthearted 
@@ -51686,8 +51735,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wolfenoot@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261123
-DTEND;VALUE=DATE:20261124
+DTSTART;VALUE=DATE:20271123
+DTEND;VALUE=DATE:20271124
 SUMMARY:Wolfenoot
 RRULE:FREQ=YEARLY
 DESCRIPTION:Wolfenoot\, observed on November 23\, is a lighthearted\, famil
@@ -52213,13 +52262,19 @@ END:VEVENT
 BEGIN:VEVENT
 UID:world-childrens-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261120
-DTEND;VALUE=DATE:20261121
+DTSTART;VALUE=DATE:20271120
+DTEND;VALUE=DATE:20271121
 SUMMARY:World Children's Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:World Children's Day\, observed on November 20\, is a lighthear
- ted\, family-friendly day celebrated across the United States.\n\nhttps://
- todaycelebrates.com/holiday/world-childrens-day/
+DESCRIPTION:World Children's Day falls on November 20\, the date the United
+  Nations General Assembly adopted the Declaration of the Rights of the Chi
+ ld in 1959 and\, thirty years later to the day\, the Convention on the Rig
+ hts of the Child. UNICEF runs it as a day of action for children and\, inc
+ reasingly\, by children: the signature event is a "kid takeover\," in whic
+ h young people step into adult roles in media\, politics\, business and sp
+ ort. The observance is older than its current name\, and the UN's own page
+ s for it no longer explain where it began.\n\nhttps://todaycelebrates.com/
+ holiday/world-childrens-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/world-childrens-day/
 CATEGORIES:Kids & Family
 TRANSP:TRANSPARENT
@@ -52827,13 +52882,15 @@ END:VEVENT
 BEGIN:VEVENT
 UID:world-hello-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261121
-DTEND;VALUE=DATE:20261122
+DTSTART;VALUE=DATE:20271121
+DTEND;VALUE=DATE:20271122
 SUMMARY:World Hello Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:World Hello Day\, observed on November 21\, encourages people a
- cross the United States to pause and recognize the people and causes behin
- d the day.\n\nhttps://todaycelebrates.com/holiday/world-hello-day/
+DESCRIPTION:World Hello Day falls on November 21 and asks almost nothing of
+  anyone: greet ten people. It was begun in response to the Arab-Israeli wa
+ r of October 1973\, by two brothers who spent their own money on postage\,
+  and its organizers say people in 180 countries have marked it since.\n\nh
+ ttps://todaycelebrates.com/holiday/world-hello-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/world-hello-day/
 CATEGORIES:Community
 TRANSP:TRANSPARENT
@@ -53565,8 +53622,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:world-peace-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261117
-DTEND;VALUE=DATE:20261118
+DTSTART;VALUE=DATE:20271117
+DTEND;VALUE=DATE:20271118
 SUMMARY:World Peace Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:World Peace Day turns up on November 17 in most American day-of
@@ -53638,8 +53695,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:world-philosophy-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261119
-DTEND;VALUE=DATE:20261120
+DTSTART;VALUE=DATE:20271119
+DTEND;VALUE=DATE:20271120
 SUMMARY:World Philosophy Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:World Philosophy Day\, observed on November 19\, is a lighthear
@@ -53818,8 +53875,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:world-prematurity-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261117
-DTEND;VALUE=DATE:20261118
+DTSTART;VALUE=DATE:20271117
+DTEND;VALUE=DATE:20271118
 SUMMARY:World Prematurity Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:World Prematurity Day is a health-awareness observance on Novem
@@ -54652,8 +54709,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:world-television-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261121
-DTEND;VALUE=DATE:20261122
+DTSTART;VALUE=DATE:20271121
+DTEND;VALUE=DATE:20271122
 SUMMARY:World Television Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:World Television Day\, observed on November 21\, celebrates a p
@@ -54702,8 +54759,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:world-toilet-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261119
-DTEND;VALUE=DATE:20261120
+DTSTART;VALUE=DATE:20271119
+DTEND;VALUE=DATE:20271120
 SUMMARY:World Toilet Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:World Toilet Day\, observed on November 19\, encourages people 
@@ -55410,6 +55467,1267 @@ DESCRIPTION:Zoo Lovers Day is a nature-focused observance on April 8\, cele
  ers-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/zoo-lovers-day/
 CATEGORIES:Nature
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:american-heart-month-20270201@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270301
+SUMMARY:American Heart Month
+DESCRIPTION:February is American Heart Month. A joint resolution of Congres
+ s approved December 30\, 1963\, asks the president to proclaim it every ye
+ ar\, and Lyndon B. Johnson proclaimed the first\, for February 1964\, the 
+ same day.\n\nhttps://todaycelebrates.com/holiday/american-heart-month/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/american-heart-month/
+CATEGORIES:Health
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:american-heart-month-20280201@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20280201
+DTEND;VALUE=DATE:20280301
+SUMMARY:American Heart Month
+DESCRIPTION:February is American Heart Month. A joint resolution of Congres
+ s approved December 30\, 1963\, asks the president to proclaim it every ye
+ ar\, and Lyndon B. Johnson proclaimed the first\, for February 1964\, the 
+ same day.\n\nhttps://todaycelebrates.com/holiday/american-heart-month/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/american-heart-month/
+CATEGORIES:Health
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:american-heart-month-20290201@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20290201
+DTEND;VALUE=DATE:20290301
+SUMMARY:American Heart Month
+DESCRIPTION:February is American Heart Month. A joint resolution of Congres
+ s approved December 30\, 1963\, asks the president to proclaim it every ye
+ ar\, and Lyndon B. Johnson proclaimed the first\, for February 1964\, the 
+ same day.\n\nhttps://todaycelebrates.com/holiday/american-heart-month/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/american-heart-month/
+CATEGORIES:Health
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:american-heart-month-20300201@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20300201
+DTEND;VALUE=DATE:20300301
+SUMMARY:American Heart Month
+DESCRIPTION:February is American Heart Month. A joint resolution of Congres
+ s approved December 30\, 1963\, asks the president to proclaim it every ye
+ ar\, and Lyndon B. Johnson proclaimed the first\, for February 1964\, the 
+ same day.\n\nhttps://todaycelebrates.com/holiday/american-heart-month/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/american-heart-month/
+CATEGORIES:Health
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:american-heart-month-20310201@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20310201
+DTEND;VALUE=DATE:20310301
+SUMMARY:American Heart Month
+DESCRIPTION:February is American Heart Month. A joint resolution of Congres
+ s approved December 30\, 1963\, asks the president to proclaim it every ye
+ ar\, and Lyndon B. Johnson proclaimed the first\, for February 1964\, the 
+ same day.\n\nhttps://todaycelebrates.com/holiday/american-heart-month/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/american-heart-month/
+CATEGORIES:Health
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:american-heart-month-20320201@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20320201
+DTEND;VALUE=DATE:20320301
+SUMMARY:American Heart Month
+DESCRIPTION:February is American Heart Month. A joint resolution of Congres
+ s approved December 30\, 1963\, asks the president to proclaim it every ye
+ ar\, and Lyndon B. Johnson proclaimed the first\, for February 1964\, the 
+ same day.\n\nhttps://todaycelebrates.com/holiday/american-heart-month/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/american-heart-month/
+CATEGORIES:Health
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:american-heart-month-20330201@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20330201
+DTEND;VALUE=DATE:20330301
+SUMMARY:American Heart Month
+DESCRIPTION:February is American Heart Month. A joint resolution of Congres
+ s approved December 30\, 1963\, asks the president to proclaim it every ye
+ ar\, and Lyndon B. Johnson proclaimed the first\, for February 1964\, the 
+ same day.\n\nhttps://todaycelebrates.com/holiday/american-heart-month/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/american-heart-month/
+CATEGORIES:Health
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:american-heart-month-20340201@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20340201
+DTEND;VALUE=DATE:20340301
+SUMMARY:American Heart Month
+DESCRIPTION:February is American Heart Month. A joint resolution of Congres
+ s approved December 30\, 1963\, asks the president to proclaim it every ye
+ ar\, and Lyndon B. Johnson proclaimed the first\, for February 1964\, the 
+ same day.\n\nhttps://todaycelebrates.com/holiday/american-heart-month/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/american-heart-month/
+CATEGORIES:Health
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:american-heart-month-20350201@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20350201
+DTEND;VALUE=DATE:20350301
+SUMMARY:American Heart Month
+DESCRIPTION:February is American Heart Month. A joint resolution of Congres
+ s approved December 30\, 1963\, asks the president to proclaim it every ye
+ ar\, and Lyndon B. Johnson proclaimed the first\, for February 1964\, the 
+ same day.\n\nhttps://todaycelebrates.com/holiday/american-heart-month/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/american-heart-month/
+CATEGORIES:Health
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:black-history-month-20270201@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270301
+SUMMARY:Black History Month
+DESCRIPTION:February is Black History Month. It grew out of Negro History W
+ eek\, which Carter G. Woodson and the Association for the Study of Negro L
+ ife and History announced in 1925 and first held in February 1926\, and be
+ came a full month in 1976\, the nation's bicentennial.\n\nhttps://todaycel
+ ebrates.com/holiday/black-history-month/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/black-history-month/
+CATEGORIES:Community
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:black-history-month-20280201@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20280201
+DTEND;VALUE=DATE:20280301
+SUMMARY:Black History Month
+DESCRIPTION:February is Black History Month. It grew out of Negro History W
+ eek\, which Carter G. Woodson and the Association for the Study of Negro L
+ ife and History announced in 1925 and first held in February 1926\, and be
+ came a full month in 1976\, the nation's bicentennial.\n\nhttps://todaycel
+ ebrates.com/holiday/black-history-month/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/black-history-month/
+CATEGORIES:Community
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:black-history-month-20290201@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20290201
+DTEND;VALUE=DATE:20290301
+SUMMARY:Black History Month
+DESCRIPTION:February is Black History Month. It grew out of Negro History W
+ eek\, which Carter G. Woodson and the Association for the Study of Negro L
+ ife and History announced in 1925 and first held in February 1926\, and be
+ came a full month in 1976\, the nation's bicentennial.\n\nhttps://todaycel
+ ebrates.com/holiday/black-history-month/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/black-history-month/
+CATEGORIES:Community
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:black-history-month-20300201@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20300201
+DTEND;VALUE=DATE:20300301
+SUMMARY:Black History Month
+DESCRIPTION:February is Black History Month. It grew out of Negro History W
+ eek\, which Carter G. Woodson and the Association for the Study of Negro L
+ ife and History announced in 1925 and first held in February 1926\, and be
+ came a full month in 1976\, the nation's bicentennial.\n\nhttps://todaycel
+ ebrates.com/holiday/black-history-month/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/black-history-month/
+CATEGORIES:Community
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:black-history-month-20310201@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20310201
+DTEND;VALUE=DATE:20310301
+SUMMARY:Black History Month
+DESCRIPTION:February is Black History Month. It grew out of Negro History W
+ eek\, which Carter G. Woodson and the Association for the Study of Negro L
+ ife and History announced in 1925 and first held in February 1926\, and be
+ came a full month in 1976\, the nation's bicentennial.\n\nhttps://todaycel
+ ebrates.com/holiday/black-history-month/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/black-history-month/
+CATEGORIES:Community
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:black-history-month-20320201@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20320201
+DTEND;VALUE=DATE:20320301
+SUMMARY:Black History Month
+DESCRIPTION:February is Black History Month. It grew out of Negro History W
+ eek\, which Carter G. Woodson and the Association for the Study of Negro L
+ ife and History announced in 1925 and first held in February 1926\, and be
+ came a full month in 1976\, the nation's bicentennial.\n\nhttps://todaycel
+ ebrates.com/holiday/black-history-month/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/black-history-month/
+CATEGORIES:Community
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:black-history-month-20330201@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20330201
+DTEND;VALUE=DATE:20330301
+SUMMARY:Black History Month
+DESCRIPTION:February is Black History Month. It grew out of Negro History W
+ eek\, which Carter G. Woodson and the Association for the Study of Negro L
+ ife and History announced in 1925 and first held in February 1926\, and be
+ came a full month in 1976\, the nation's bicentennial.\n\nhttps://todaycel
+ ebrates.com/holiday/black-history-month/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/black-history-month/
+CATEGORIES:Community
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:black-history-month-20340201@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20340201
+DTEND;VALUE=DATE:20340301
+SUMMARY:Black History Month
+DESCRIPTION:February is Black History Month. It grew out of Negro History W
+ eek\, which Carter G. Woodson and the Association for the Study of Negro L
+ ife and History announced in 1925 and first held in February 1926\, and be
+ came a full month in 1976\, the nation's bicentennial.\n\nhttps://todaycel
+ ebrates.com/holiday/black-history-month/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/black-history-month/
+CATEGORIES:Community
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:black-history-month-20350201@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20350201
+DTEND;VALUE=DATE:20350301
+SUMMARY:Black History Month
+DESCRIPTION:February is Black History Month. It grew out of Negro History W
+ eek\, which Carter G. Woodson and the Association for the Study of Negro L
+ ife and History announced in 1925 and first held in February 1926\, and be
+ came a full month in 1976\, the nation's bicentennial.\n\nhttps://todaycel
+ ebrates.com/holiday/black-history-month/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/black-history-month/
+CATEGORIES:Community
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:cervical-health-awareness-month-20270101@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270201
+SUMMARY:Cervical Health Awareness Month
+DESCRIPTION:January is Cervical Health Awareness Month\, designated by the 
+ United States Congress. The National Cervical Cancer Coalition and its loc
+ al chapters use the month to highlight issues related to cervical cancer.\
+ n\nhttps://todaycelebrates.com/holiday/cervical-health-awareness-month/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/cervical-health-awareness
+ -month/
+CATEGORIES:Health
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:cervical-health-awareness-month-20280101@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20280101
+DTEND;VALUE=DATE:20280201
+SUMMARY:Cervical Health Awareness Month
+DESCRIPTION:January is Cervical Health Awareness Month\, designated by the 
+ United States Congress. The National Cervical Cancer Coalition and its loc
+ al chapters use the month to highlight issues related to cervical cancer.\
+ n\nhttps://todaycelebrates.com/holiday/cervical-health-awareness-month/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/cervical-health-awareness
+ -month/
+CATEGORIES:Health
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:cervical-health-awareness-month-20290101@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20290101
+DTEND;VALUE=DATE:20290201
+SUMMARY:Cervical Health Awareness Month
+DESCRIPTION:January is Cervical Health Awareness Month\, designated by the 
+ United States Congress. The National Cervical Cancer Coalition and its loc
+ al chapters use the month to highlight issues related to cervical cancer.\
+ n\nhttps://todaycelebrates.com/holiday/cervical-health-awareness-month/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/cervical-health-awareness
+ -month/
+CATEGORIES:Health
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:cervical-health-awareness-month-20300101@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20300101
+DTEND;VALUE=DATE:20300201
+SUMMARY:Cervical Health Awareness Month
+DESCRIPTION:January is Cervical Health Awareness Month\, designated by the 
+ United States Congress. The National Cervical Cancer Coalition and its loc
+ al chapters use the month to highlight issues related to cervical cancer.\
+ n\nhttps://todaycelebrates.com/holiday/cervical-health-awareness-month/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/cervical-health-awareness
+ -month/
+CATEGORIES:Health
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:cervical-health-awareness-month-20310101@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20310101
+DTEND;VALUE=DATE:20310201
+SUMMARY:Cervical Health Awareness Month
+DESCRIPTION:January is Cervical Health Awareness Month\, designated by the 
+ United States Congress. The National Cervical Cancer Coalition and its loc
+ al chapters use the month to highlight issues related to cervical cancer.\
+ n\nhttps://todaycelebrates.com/holiday/cervical-health-awareness-month/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/cervical-health-awareness
+ -month/
+CATEGORIES:Health
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:cervical-health-awareness-month-20320101@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20320101
+DTEND;VALUE=DATE:20320201
+SUMMARY:Cervical Health Awareness Month
+DESCRIPTION:January is Cervical Health Awareness Month\, designated by the 
+ United States Congress. The National Cervical Cancer Coalition and its loc
+ al chapters use the month to highlight issues related to cervical cancer.\
+ n\nhttps://todaycelebrates.com/holiday/cervical-health-awareness-month/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/cervical-health-awareness
+ -month/
+CATEGORIES:Health
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:cervical-health-awareness-month-20330101@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20330101
+DTEND;VALUE=DATE:20330201
+SUMMARY:Cervical Health Awareness Month
+DESCRIPTION:January is Cervical Health Awareness Month\, designated by the 
+ United States Congress. The National Cervical Cancer Coalition and its loc
+ al chapters use the month to highlight issues related to cervical cancer.\
+ n\nhttps://todaycelebrates.com/holiday/cervical-health-awareness-month/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/cervical-health-awareness
+ -month/
+CATEGORIES:Health
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:cervical-health-awareness-month-20340101@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20340101
+DTEND;VALUE=DATE:20340201
+SUMMARY:Cervical Health Awareness Month
+DESCRIPTION:January is Cervical Health Awareness Month\, designated by the 
+ United States Congress. The National Cervical Cancer Coalition and its loc
+ al chapters use the month to highlight issues related to cervical cancer.\
+ n\nhttps://todaycelebrates.com/holiday/cervical-health-awareness-month/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/cervical-health-awareness
+ -month/
+CATEGORIES:Health
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:cervical-health-awareness-month-20350101@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20350101
+DTEND;VALUE=DATE:20350201
+SUMMARY:Cervical Health Awareness Month
+DESCRIPTION:January is Cervical Health Awareness Month\, designated by the 
+ United States Congress. The National Cervical Cancer Coalition and its loc
+ al chapters use the month to highlight issues related to cervical cancer.\
+ n\nhttps://todaycelebrates.com/holiday/cervical-health-awareness-month/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/cervical-health-awareness
+ -month/
+CATEGORIES:Health
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:dry-january-20270101@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270201
+SUMMARY:Dry January
+DESCRIPTION:Dry January is a challenge to go without alcohol for the whole 
+ of January. It is run by the British charity Alcohol Change UK\, and the f
+ irst challenge\, in 2013\, had 4\,000 participants.\n\nhttps://todaycelebr
+ ates.com/holiday/dry-january/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/dry-january/
+CATEGORIES:Health
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:dry-january-20280101@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20280101
+DTEND;VALUE=DATE:20280201
+SUMMARY:Dry January
+DESCRIPTION:Dry January is a challenge to go without alcohol for the whole 
+ of January. It is run by the British charity Alcohol Change UK\, and the f
+ irst challenge\, in 2013\, had 4\,000 participants.\n\nhttps://todaycelebr
+ ates.com/holiday/dry-january/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/dry-january/
+CATEGORIES:Health
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:dry-january-20290101@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20290101
+DTEND;VALUE=DATE:20290201
+SUMMARY:Dry January
+DESCRIPTION:Dry January is a challenge to go without alcohol for the whole 
+ of January. It is run by the British charity Alcohol Change UK\, and the f
+ irst challenge\, in 2013\, had 4\,000 participants.\n\nhttps://todaycelebr
+ ates.com/holiday/dry-january/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/dry-january/
+CATEGORIES:Health
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:dry-january-20300101@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20300101
+DTEND;VALUE=DATE:20300201
+SUMMARY:Dry January
+DESCRIPTION:Dry January is a challenge to go without alcohol for the whole 
+ of January. It is run by the British charity Alcohol Change UK\, and the f
+ irst challenge\, in 2013\, had 4\,000 participants.\n\nhttps://todaycelebr
+ ates.com/holiday/dry-january/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/dry-january/
+CATEGORIES:Health
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:dry-january-20310101@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20310101
+DTEND;VALUE=DATE:20310201
+SUMMARY:Dry January
+DESCRIPTION:Dry January is a challenge to go without alcohol for the whole 
+ of January. It is run by the British charity Alcohol Change UK\, and the f
+ irst challenge\, in 2013\, had 4\,000 participants.\n\nhttps://todaycelebr
+ ates.com/holiday/dry-january/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/dry-january/
+CATEGORIES:Health
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:dry-january-20320101@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20320101
+DTEND;VALUE=DATE:20320201
+SUMMARY:Dry January
+DESCRIPTION:Dry January is a challenge to go without alcohol for the whole 
+ of January. It is run by the British charity Alcohol Change UK\, and the f
+ irst challenge\, in 2013\, had 4\,000 participants.\n\nhttps://todaycelebr
+ ates.com/holiday/dry-january/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/dry-january/
+CATEGORIES:Health
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:dry-january-20330101@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20330101
+DTEND;VALUE=DATE:20330201
+SUMMARY:Dry January
+DESCRIPTION:Dry January is a challenge to go without alcohol for the whole 
+ of January. It is run by the British charity Alcohol Change UK\, and the f
+ irst challenge\, in 2013\, had 4\,000 participants.\n\nhttps://todaycelebr
+ ates.com/holiday/dry-january/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/dry-january/
+CATEGORIES:Health
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:dry-january-20340101@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20340101
+DTEND;VALUE=DATE:20340201
+SUMMARY:Dry January
+DESCRIPTION:Dry January is a challenge to go without alcohol for the whole 
+ of January. It is run by the British charity Alcohol Change UK\, and the f
+ irst challenge\, in 2013\, had 4\,000 participants.\n\nhttps://todaycelebr
+ ates.com/holiday/dry-january/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/dry-january/
+CATEGORIES:Health
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:dry-january-20350101@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20350101
+DTEND;VALUE=DATE:20350201
+SUMMARY:Dry January
+DESCRIPTION:Dry January is a challenge to go without alcohol for the whole 
+ of January. It is run by the British charity Alcohol Change UK\, and the f
+ irst challenge\, in 2013\, had 4\,000 participants.\n\nhttps://todaycelebr
+ ates.com/holiday/dry-january/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/dry-january/
+CATEGORIES:Health
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:kwanzaa-20261226@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20270102
+SUMMARY:Kwanzaa
+DESCRIPTION:Kwanzaa runs for seven days\, from December 26 through January 
+ 1\, and is an African American and Pan-African holiday organized around se
+ ven principles rather than a single event. Maulana Karenga created it in 1
+ 966\, which makes it unusual among holidays: its founder is living\, has p
+ ublished a book on it\, and maintains an authoritative account of what it 
+ is. One thing it is not\, on his own insistence\, is a substitute for Chri
+ stmas.\n\nhttps://todaycelebrates.com/holiday/kwanzaa/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/kwanzaa/
+CATEGORIES:Celebration
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:kwanzaa-20271226@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20271226
+DTEND;VALUE=DATE:20280102
+SUMMARY:Kwanzaa
+DESCRIPTION:Kwanzaa runs for seven days\, from December 26 through January 
+ 1\, and is an African American and Pan-African holiday organized around se
+ ven principles rather than a single event. Maulana Karenga created it in 1
+ 966\, which makes it unusual among holidays: its founder is living\, has p
+ ublished a book on it\, and maintains an authoritative account of what it 
+ is. One thing it is not\, on his own insistence\, is a substitute for Chri
+ stmas.\n\nhttps://todaycelebrates.com/holiday/kwanzaa/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/kwanzaa/
+CATEGORIES:Celebration
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:kwanzaa-20281226@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20281226
+DTEND;VALUE=DATE:20290102
+SUMMARY:Kwanzaa
+DESCRIPTION:Kwanzaa runs for seven days\, from December 26 through January 
+ 1\, and is an African American and Pan-African holiday organized around se
+ ven principles rather than a single event. Maulana Karenga created it in 1
+ 966\, which makes it unusual among holidays: its founder is living\, has p
+ ublished a book on it\, and maintains an authoritative account of what it 
+ is. One thing it is not\, on his own insistence\, is a substitute for Chri
+ stmas.\n\nhttps://todaycelebrates.com/holiday/kwanzaa/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/kwanzaa/
+CATEGORIES:Celebration
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:kwanzaa-20291226@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20291226
+DTEND;VALUE=DATE:20300102
+SUMMARY:Kwanzaa
+DESCRIPTION:Kwanzaa runs for seven days\, from December 26 through January 
+ 1\, and is an African American and Pan-African holiday organized around se
+ ven principles rather than a single event. Maulana Karenga created it in 1
+ 966\, which makes it unusual among holidays: its founder is living\, has p
+ ublished a book on it\, and maintains an authoritative account of what it 
+ is. One thing it is not\, on his own insistence\, is a substitute for Chri
+ stmas.\n\nhttps://todaycelebrates.com/holiday/kwanzaa/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/kwanzaa/
+CATEGORIES:Celebration
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:kwanzaa-20301226@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20301226
+DTEND;VALUE=DATE:20310102
+SUMMARY:Kwanzaa
+DESCRIPTION:Kwanzaa runs for seven days\, from December 26 through January 
+ 1\, and is an African American and Pan-African holiday organized around se
+ ven principles rather than a single event. Maulana Karenga created it in 1
+ 966\, which makes it unusual among holidays: its founder is living\, has p
+ ublished a book on it\, and maintains an authoritative account of what it 
+ is. One thing it is not\, on his own insistence\, is a substitute for Chri
+ stmas.\n\nhttps://todaycelebrates.com/holiday/kwanzaa/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/kwanzaa/
+CATEGORIES:Celebration
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:kwanzaa-20311226@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20311226
+DTEND;VALUE=DATE:20320102
+SUMMARY:Kwanzaa
+DESCRIPTION:Kwanzaa runs for seven days\, from December 26 through January 
+ 1\, and is an African American and Pan-African holiday organized around se
+ ven principles rather than a single event. Maulana Karenga created it in 1
+ 966\, which makes it unusual among holidays: its founder is living\, has p
+ ublished a book on it\, and maintains an authoritative account of what it 
+ is. One thing it is not\, on his own insistence\, is a substitute for Chri
+ stmas.\n\nhttps://todaycelebrates.com/holiday/kwanzaa/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/kwanzaa/
+CATEGORIES:Celebration
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:kwanzaa-20321226@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20321226
+DTEND;VALUE=DATE:20330102
+SUMMARY:Kwanzaa
+DESCRIPTION:Kwanzaa runs for seven days\, from December 26 through January 
+ 1\, and is an African American and Pan-African holiday organized around se
+ ven principles rather than a single event. Maulana Karenga created it in 1
+ 966\, which makes it unusual among holidays: its founder is living\, has p
+ ublished a book on it\, and maintains an authoritative account of what it 
+ is. One thing it is not\, on his own insistence\, is a substitute for Chri
+ stmas.\n\nhttps://todaycelebrates.com/holiday/kwanzaa/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/kwanzaa/
+CATEGORIES:Celebration
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:kwanzaa-20331226@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20331226
+DTEND;VALUE=DATE:20340102
+SUMMARY:Kwanzaa
+DESCRIPTION:Kwanzaa runs for seven days\, from December 26 through January 
+ 1\, and is an African American and Pan-African holiday organized around se
+ ven principles rather than a single event. Maulana Karenga created it in 1
+ 966\, which makes it unusual among holidays: its founder is living\, has p
+ ublished a book on it\, and maintains an authoritative account of what it 
+ is. One thing it is not\, on his own insistence\, is a substitute for Chri
+ stmas.\n\nhttps://todaycelebrates.com/holiday/kwanzaa/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/kwanzaa/
+CATEGORIES:Celebration
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:kwanzaa-20341226@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20341226
+DTEND;VALUE=DATE:20350102
+SUMMARY:Kwanzaa
+DESCRIPTION:Kwanzaa runs for seven days\, from December 26 through January 
+ 1\, and is an African American and Pan-African holiday organized around se
+ ven principles rather than a single event. Maulana Karenga created it in 1
+ 966\, which makes it unusual among holidays: its founder is living\, has p
+ ublished a book on it\, and maintains an authoritative account of what it 
+ is. One thing it is not\, on his own insistence\, is a substitute for Chri
+ stmas.\n\nhttps://todaycelebrates.com/holiday/kwanzaa/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/kwanzaa/
+CATEGORIES:Celebration
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:kwanzaa-20351226@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20351226
+DTEND;VALUE=DATE:20360102
+SUMMARY:Kwanzaa
+DESCRIPTION:Kwanzaa runs for seven days\, from December 26 through January 
+ 1\, and is an African American and Pan-African holiday organized around se
+ ven principles rather than a single event. Maulana Karenga created it in 1
+ 966\, which makes it unusual among holidays: its founder is living\, has p
+ ublished a book on it\, and maintains an authoritative account of what it 
+ is. One thing it is not\, on his own insistence\, is a substitute for Chri
+ stmas.\n\nhttps://todaycelebrates.com/holiday/kwanzaa/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/kwanzaa/
+CATEGORIES:Celebration
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:lent-20270210@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270326
+SUMMARY:Lent
+DESCRIPTION:Lent is a season of prayer\, fasting and almsgiving that prepar
+ es Christians for Easter. In the Catholic calendar it begins on Ash Wednes
+ day and ends at sundown on Holy Thursday.\n\nhttps://todaycelebrates.com/h
+ oliday/lent/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/lent/
+CATEGORIES:Community
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:lent-20280301@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20280301
+DTEND;VALUE=DATE:20280414
+SUMMARY:Lent
+DESCRIPTION:Lent is a season of prayer\, fasting and almsgiving that prepar
+ es Christians for Easter. In the Catholic calendar it begins on Ash Wednes
+ day and ends at sundown on Holy Thursday.\n\nhttps://todaycelebrates.com/h
+ oliday/lent/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/lent/
+CATEGORIES:Community
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:lent-20290214@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20290214
+DTEND;VALUE=DATE:20290330
+SUMMARY:Lent
+DESCRIPTION:Lent is a season of prayer\, fasting and almsgiving that prepar
+ es Christians for Easter. In the Catholic calendar it begins on Ash Wednes
+ day and ends at sundown on Holy Thursday.\n\nhttps://todaycelebrates.com/h
+ oliday/lent/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/lent/
+CATEGORIES:Community
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:lent-20300306@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20300306
+DTEND;VALUE=DATE:20300419
+SUMMARY:Lent
+DESCRIPTION:Lent is a season of prayer\, fasting and almsgiving that prepar
+ es Christians for Easter. In the Catholic calendar it begins on Ash Wednes
+ day and ends at sundown on Holy Thursday.\n\nhttps://todaycelebrates.com/h
+ oliday/lent/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/lent/
+CATEGORIES:Community
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:lent-20310226@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20310226
+DTEND;VALUE=DATE:20310411
+SUMMARY:Lent
+DESCRIPTION:Lent is a season of prayer\, fasting and almsgiving that prepar
+ es Christians for Easter. In the Catholic calendar it begins on Ash Wednes
+ day and ends at sundown on Holy Thursday.\n\nhttps://todaycelebrates.com/h
+ oliday/lent/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/lent/
+CATEGORIES:Community
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:lent-20320211@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20320211
+DTEND;VALUE=DATE:20320326
+SUMMARY:Lent
+DESCRIPTION:Lent is a season of prayer\, fasting and almsgiving that prepar
+ es Christians for Easter. In the Catholic calendar it begins on Ash Wednes
+ day and ends at sundown on Holy Thursday.\n\nhttps://todaycelebrates.com/h
+ oliday/lent/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/lent/
+CATEGORIES:Community
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:lent-20330302@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20330302
+DTEND;VALUE=DATE:20330415
+SUMMARY:Lent
+DESCRIPTION:Lent is a season of prayer\, fasting and almsgiving that prepar
+ es Christians for Easter. In the Catholic calendar it begins on Ash Wednes
+ day and ends at sundown on Holy Thursday.\n\nhttps://todaycelebrates.com/h
+ oliday/lent/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/lent/
+CATEGORIES:Community
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:lent-20340222@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20340222
+DTEND;VALUE=DATE:20340407
+SUMMARY:Lent
+DESCRIPTION:Lent is a season of prayer\, fasting and almsgiving that prepar
+ es Christians for Easter. In the Catholic calendar it begins on Ash Wednes
+ day and ends at sundown on Holy Thursday.\n\nhttps://todaycelebrates.com/h
+ oliday/lent/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/lent/
+CATEGORIES:Community
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:lent-20350207@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20350207
+DTEND;VALUE=DATE:20350323
+SUMMARY:Lent
+DESCRIPTION:Lent is a season of prayer\, fasting and almsgiving that prepar
+ es Christians for Easter. In the Catholic calendar it begins on Ash Wednes
+ day and ends at sundown on Holy Thursday.\n\nhttps://todaycelebrates.com/h
+ oliday/lent/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/lent/
+CATEGORIES:Community
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:national-blood-donor-month-20270101@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270201
+SUMMARY:National Blood Donor Month
+DESCRIPTION:January is National Blood Donor Month. President Richard Nixon 
+ proclaimed the first one\, for January 1970\, on December 31\, 1969\, to p
+ ay tribute to voluntary blood donors and encourage new donors to join.\n\n
+ https://todaycelebrates.com/holiday/national-blood-donor-month/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/national-blood-donor-mont
+ h/
+CATEGORIES:Health
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:national-blood-donor-month-20280101@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20280101
+DTEND;VALUE=DATE:20280201
+SUMMARY:National Blood Donor Month
+DESCRIPTION:January is National Blood Donor Month. President Richard Nixon 
+ proclaimed the first one\, for January 1970\, on December 31\, 1969\, to p
+ ay tribute to voluntary blood donors and encourage new donors to join.\n\n
+ https://todaycelebrates.com/holiday/national-blood-donor-month/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/national-blood-donor-mont
+ h/
+CATEGORIES:Health
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:national-blood-donor-month-20290101@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20290101
+DTEND;VALUE=DATE:20290201
+SUMMARY:National Blood Donor Month
+DESCRIPTION:January is National Blood Donor Month. President Richard Nixon 
+ proclaimed the first one\, for January 1970\, on December 31\, 1969\, to p
+ ay tribute to voluntary blood donors and encourage new donors to join.\n\n
+ https://todaycelebrates.com/holiday/national-blood-donor-month/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/national-blood-donor-mont
+ h/
+CATEGORIES:Health
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:national-blood-donor-month-20300101@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20300101
+DTEND;VALUE=DATE:20300201
+SUMMARY:National Blood Donor Month
+DESCRIPTION:January is National Blood Donor Month. President Richard Nixon 
+ proclaimed the first one\, for January 1970\, on December 31\, 1969\, to p
+ ay tribute to voluntary blood donors and encourage new donors to join.\n\n
+ https://todaycelebrates.com/holiday/national-blood-donor-month/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/national-blood-donor-mont
+ h/
+CATEGORIES:Health
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:national-blood-donor-month-20310101@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20310101
+DTEND;VALUE=DATE:20310201
+SUMMARY:National Blood Donor Month
+DESCRIPTION:January is National Blood Donor Month. President Richard Nixon 
+ proclaimed the first one\, for January 1970\, on December 31\, 1969\, to p
+ ay tribute to voluntary blood donors and encourage new donors to join.\n\n
+ https://todaycelebrates.com/holiday/national-blood-donor-month/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/national-blood-donor-mont
+ h/
+CATEGORIES:Health
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:national-blood-donor-month-20320101@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20320101
+DTEND;VALUE=DATE:20320201
+SUMMARY:National Blood Donor Month
+DESCRIPTION:January is National Blood Donor Month. President Richard Nixon 
+ proclaimed the first one\, for January 1970\, on December 31\, 1969\, to p
+ ay tribute to voluntary blood donors and encourage new donors to join.\n\n
+ https://todaycelebrates.com/holiday/national-blood-donor-month/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/national-blood-donor-mont
+ h/
+CATEGORIES:Health
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:national-blood-donor-month-20330101@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20330101
+DTEND;VALUE=DATE:20330201
+SUMMARY:National Blood Donor Month
+DESCRIPTION:January is National Blood Donor Month. President Richard Nixon 
+ proclaimed the first one\, for January 1970\, on December 31\, 1969\, to p
+ ay tribute to voluntary blood donors and encourage new donors to join.\n\n
+ https://todaycelebrates.com/holiday/national-blood-donor-month/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/national-blood-donor-mont
+ h/
+CATEGORIES:Health
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:national-blood-donor-month-20340101@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20340101
+DTEND;VALUE=DATE:20340201
+SUMMARY:National Blood Donor Month
+DESCRIPTION:January is National Blood Donor Month. President Richard Nixon 
+ proclaimed the first one\, for January 1970\, on December 31\, 1969\, to p
+ ay tribute to voluntary blood donors and encourage new donors to join.\n\n
+ https://todaycelebrates.com/holiday/national-blood-donor-month/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/national-blood-donor-mont
+ h/
+CATEGORIES:Health
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:national-blood-donor-month-20350101@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20350101
+DTEND;VALUE=DATE:20350201
+SUMMARY:National Blood Donor Month
+DESCRIPTION:January is National Blood Donor Month. President Richard Nixon 
+ proclaimed the first one\, for January 1970\, on December 31\, 1969\, to p
+ ay tribute to voluntary blood donors and encourage new donors to join.\n\n
+ https://todaycelebrates.com/holiday/national-blood-donor-month/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/national-blood-donor-mont
+ h/
+CATEGORIES:Health
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:national-impaired-driving-prevention-month-20261201@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20270101
+SUMMARY:National Impaired Driving Prevention Month
+DESCRIPTION:December is National Impaired Driving Prevention Month\, a nati
+ onal observance against driving under the influence of alcohol and drugs. 
+ The most recent presidential message recognizing it was issued on December
+  5\, 2025.\n\nhttps://todaycelebrates.com/holiday/national-impaired-drivin
+ g-prevention-month/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/national-impaired-driving
+ -prevention-month/
+CATEGORIES:Community
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:national-impaired-driving-prevention-month-20271201@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20280101
+SUMMARY:National Impaired Driving Prevention Month
+DESCRIPTION:December is National Impaired Driving Prevention Month\, a nati
+ onal observance against driving under the influence of alcohol and drugs. 
+ The most recent presidential message recognizing it was issued on December
+  5\, 2025.\n\nhttps://todaycelebrates.com/holiday/national-impaired-drivin
+ g-prevention-month/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/national-impaired-driving
+ -prevention-month/
+CATEGORIES:Community
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:national-impaired-driving-prevention-month-20281201@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20281201
+DTEND;VALUE=DATE:20290101
+SUMMARY:National Impaired Driving Prevention Month
+DESCRIPTION:December is National Impaired Driving Prevention Month\, a nati
+ onal observance against driving under the influence of alcohol and drugs. 
+ The most recent presidential message recognizing it was issued on December
+  5\, 2025.\n\nhttps://todaycelebrates.com/holiday/national-impaired-drivin
+ g-prevention-month/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/national-impaired-driving
+ -prevention-month/
+CATEGORIES:Community
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:national-impaired-driving-prevention-month-20291201@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20291201
+DTEND;VALUE=DATE:20300101
+SUMMARY:National Impaired Driving Prevention Month
+DESCRIPTION:December is National Impaired Driving Prevention Month\, a nati
+ onal observance against driving under the influence of alcohol and drugs. 
+ The most recent presidential message recognizing it was issued on December
+  5\, 2025.\n\nhttps://todaycelebrates.com/holiday/national-impaired-drivin
+ g-prevention-month/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/national-impaired-driving
+ -prevention-month/
+CATEGORIES:Community
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:national-impaired-driving-prevention-month-20301201@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20301201
+DTEND;VALUE=DATE:20310101
+SUMMARY:National Impaired Driving Prevention Month
+DESCRIPTION:December is National Impaired Driving Prevention Month\, a nati
+ onal observance against driving under the influence of alcohol and drugs. 
+ The most recent presidential message recognizing it was issued on December
+  5\, 2025.\n\nhttps://todaycelebrates.com/holiday/national-impaired-drivin
+ g-prevention-month/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/national-impaired-driving
+ -prevention-month/
+CATEGORIES:Community
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:national-impaired-driving-prevention-month-20311201@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20311201
+DTEND;VALUE=DATE:20320101
+SUMMARY:National Impaired Driving Prevention Month
+DESCRIPTION:December is National Impaired Driving Prevention Month\, a nati
+ onal observance against driving under the influence of alcohol and drugs. 
+ The most recent presidential message recognizing it was issued on December
+  5\, 2025.\n\nhttps://todaycelebrates.com/holiday/national-impaired-drivin
+ g-prevention-month/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/national-impaired-driving
+ -prevention-month/
+CATEGORIES:Community
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:national-impaired-driving-prevention-month-20321201@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20321201
+DTEND;VALUE=DATE:20330101
+SUMMARY:National Impaired Driving Prevention Month
+DESCRIPTION:December is National Impaired Driving Prevention Month\, a nati
+ onal observance against driving under the influence of alcohol and drugs. 
+ The most recent presidential message recognizing it was issued on December
+  5\, 2025.\n\nhttps://todaycelebrates.com/holiday/national-impaired-drivin
+ g-prevention-month/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/national-impaired-driving
+ -prevention-month/
+CATEGORIES:Community
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:national-impaired-driving-prevention-month-20331201@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20331201
+DTEND;VALUE=DATE:20340101
+SUMMARY:National Impaired Driving Prevention Month
+DESCRIPTION:December is National Impaired Driving Prevention Month\, a nati
+ onal observance against driving under the influence of alcohol and drugs. 
+ The most recent presidential message recognizing it was issued on December
+  5\, 2025.\n\nhttps://todaycelebrates.com/holiday/national-impaired-drivin
+ g-prevention-month/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/national-impaired-driving
+ -prevention-month/
+CATEGORIES:Community
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:national-impaired-driving-prevention-month-20341201@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20341201
+DTEND;VALUE=DATE:20350101
+SUMMARY:National Impaired Driving Prevention Month
+DESCRIPTION:December is National Impaired Driving Prevention Month\, a nati
+ onal observance against driving under the influence of alcohol and drugs. 
+ The most recent presidential message recognizing it was issued on December
+  5\, 2025.\n\nhttps://todaycelebrates.com/holiday/national-impaired-drivin
+ g-prevention-month/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/national-impaired-driving
+ -prevention-month/
+CATEGORIES:Community
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:national-impaired-driving-prevention-month-20351201@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20351201
+DTEND;VALUE=DATE:20360101
+SUMMARY:National Impaired Driving Prevention Month
+DESCRIPTION:December is National Impaired Driving Prevention Month\, a nati
+ onal observance against driving under the influence of alcohol and drugs. 
+ The most recent presidential message recognizing it was issued on December
+  5\, 2025.\n\nhttps://todaycelebrates.com/holiday/national-impaired-drivin
+ g-prevention-month/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/national-impaired-driving
+ -prevention-month/
+CATEGORIES:Community
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 SEQUENCE:0

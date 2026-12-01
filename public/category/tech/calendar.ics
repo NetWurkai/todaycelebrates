@@ -216,10 +216,13 @@ DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 SUMMARY:Computer Security Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:Computer Security Day\, observed on November 30\, celebrates a 
- piece of technology or digital culture that's become part of everyday life
-  across the United States.\n\nhttps://todaycelebrates.com/holiday/computer
- -security-day/
+DESCRIPTION:Computer Security Day falls on November 30 and has no documente
+ d founder. The story repeated everywhere — that a chapter of the Associa
+ tion for Computing Machinery started it in 1988 — appears only on daily-
+ holiday aggregators and in no ACM publication that can be found. The year 
+ at least makes sense: November 1988 is when computer security in the Unite
+ d States stopped being a specialist concern.\n\nhttps://todaycelebrates.co
+ m/holiday/computer-security-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/computer-security-day/
 CATEGORIES:Tech
 TRANSP:TRANSPARENT
@@ -519,13 +522,16 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fibonacci-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261123
-DTEND;VALUE=DATE:20261124
+DTSTART;VALUE=DATE:20271123
+DTEND;VALUE=DATE:20271124
 SUMMARY:Fibonacci Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:Fibonacci Day\, observed on November 23\, celebrates a piece of
-  technology or digital culture that's become part of everyday life across 
- the United States.\n\nhttps://todaycelebrates.com/holiday/fibonacci-day/
+DESCRIPTION:Fibonacci Day falls on November 23 because the American way of 
+ writing the date\, 11/23\, spells out 1\, 1\, 2\, 3 — the opening of the
+  Fibonacci sequence. No founding body or proclamation designates the day\,
+  and that arithmetic is the only explanation on offer. It suits a sequence
+  older than the man it is named for\, and a man whose name is disputed.\n\
+ nhttps://todaycelebrates.com/holiday/fibonacci-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/fibonacci-day/
 CATEGORIES:Tech
 TRANSP:TRANSPARENT
@@ -552,14 +558,18 @@ END:VEVENT
 BEGIN:VEVENT
 UID:geographic-information-systems-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261118
-DTEND;VALUE=DATE:20261119
+DTSTART;VALUE=DATE:20271118
+DTEND;VALUE=DATE:20271119
 SUMMARY:Geographic Information Systems Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:Geographic Information Systems Day\, observed on November 18\, 
- celebrates a piece of technology or digital culture that's become part of 
- everyday life across the United States.\n\nhttps://todaycelebrates.com/hol
- iday/geographic-information-systems-day/
+DESCRIPTION:Geographic Information Systems Day\, usually just GIS Day\, is 
+ the mapping world's open house: one day on which county GIS departments\, 
+ universities and utilities show the public what they do with spatial data.
+  Esri\, the software company that runs the day's website\, dates the first
+  formal GIS Day to 1999 and credits the consumer advocate Ralph Nader with
+  inspiring it. It falls on the third Wednesday of November\, inside Geogra
+ phy Awareness Week\, which puts it on November 18 in 2026.\n\nhttps://toda
+ ycelebrates.com/holiday/geographic-information-systems-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/geographic-information-sy
  stems-day/
 CATEGORIES:Tech
@@ -1015,8 +1025,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:name-your-pc-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261120
-DTEND;VALUE=DATE:20261121
+DTSTART;VALUE=DATE:20271120
+DTEND;VALUE=DATE:20271121
 SUMMARY:Name Your PC Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:Name Your PC Day\, observed on November 20\, celebrates a piece
@@ -1706,8 +1716,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:push-button-phone-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261118
-DTEND;VALUE=DATE:20261119
+DTSTART;VALUE=DATE:20271118
+DTEND;VALUE=DATE:20271119
 SUMMARY:Push-Button Phone Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:Push-Button Phone Day\, observed on November 18\, celebrates a 
@@ -1723,13 +1733,16 @@ END:VEVENT
 BEGIN:VEVENT
 UID:red-planet-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
+DTSTART;VALUE=DATE:20271128
+DTEND;VALUE=DATE:20271129
 SUMMARY:Red Planet Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:Red Planet Day\, observed on November 28\, celebrates a piece o
- f technology or digital culture that's become part of everyday life across
-  the United States.\n\nhttps://todaycelebrates.com/holiday/red-planet-day/
+DESCRIPTION:Red Planet Day falls on November 28\, the date in 1964 that NAS
+ A launched Mariner 4 — the spacecraft that returned the first close-up i
+ mages of another planet and found Mars to be a cratered\, nearly airless d
+ esert. No founder or first year can be traced for the observance itself. T
+ he anniversary it sits on is documented down to the second.\n\nhttps://tod
+ aycelebrates.com/holiday/red-planet-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/red-planet-day/
 CATEGORIES:Tech
 TRANSP:TRANSPARENT
@@ -2107,8 +2120,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:world-television-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261121
-DTEND;VALUE=DATE:20261122
+DTSTART;VALUE=DATE:20271121
+DTEND;VALUE=DATE:20271122
 SUMMARY:World Television Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:World Television Day\, observed on November 21\, celebrates a p

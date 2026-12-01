@@ -17,14 +17,18 @@ X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:national-chocolates-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
+DTSTART;VALUE=DATE:20271129
+DTEND;VALUE=DATE:20271130
 SUMMARY:National Chocolates Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:National Chocolates Day is a food-focused observance celebrated
-  across the United States on November 29\, giving fans of the dish or ingr
- edient an excuse to seek it out and share it with others.\n\nhttps://today
- celebrates.com/holiday/national-chocolates-day/
+DESCRIPTION:National Chocolates Day is marked on November 29\, in the plura
+ l\, and no company\, trade body or agency claims it. The calendar sites ca
+ rrying it do not even agree with one another — several of the same sites
+  also run a singular National Chocolate Day in late October. What is docum
+ ented\, and precisely\, is everything underneath the observance: the oldes
+ t known use of cacao\, about 5\,300 years ago in the upper Amazon\, and th
+ e federal rules that decide what may legally be sold here as chocolate.\n\
+ nhttps://todaycelebrates.com/holiday/national-chocolates-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-chocolates-day/
 CATEGORIES:Food
 TRANSP:TRANSPARENT

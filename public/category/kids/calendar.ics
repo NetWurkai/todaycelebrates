@@ -1035,13 +1035,18 @@ END:VEVENT
 BEGIN:VEVENT
 UID:mickey-mouse-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261118
-DTEND;VALUE=DATE:20261119
+DTSTART;VALUE=DATE:20271118
+DTEND;VALUE=DATE:20271119
 SUMMARY:Mickey Mouse Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:Mickey Mouse Day\, observed on November 18\, is a lighthearted\
- , family-friendly day celebrated across the United States.\n\nhttps://toda
- ycelebrates.com/holiday/mickey-mouse-day/
+DESCRIPTION:Mickey Mouse Day falls on November 18\, the date Disney itself 
+ treats as Mickey's birthday. It marks the 1928 opening of Steamboat Willie
+  at the Colony Theater in New York\, the short that put the character in f
+ ront of a paying audience with synchronized sound after two earlier Mickey
+  cartoons had failed to find a distributor. The date is younger than the m
+ ouse: for four decades the studio moved the birthday around the calendar b
+ efore an archivist settled it.\n\nhttps://todaycelebrates.com/holiday/mick
+ ey-mouse-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/mickey-mouse-day/
 CATEGORIES:Kids & Family
 TRANSP:TRANSPARENT
@@ -1067,13 +1072,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:mother-goose-parade-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261122
-DTEND;VALUE=DATE:20261123
+DTSTART;VALUE=DATE:20271122
+DTEND;VALUE=DATE:20271123
 SUMMARY:Mother Goose Parade Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:Mother Goose Parade Day\, observed on November 22\, is a lighth
- earted\, family-friendly day celebrated across the United States.\n\nhttps
- ://todaycelebrates.com/holiday/mother-goose-parade-day/
+DESCRIPTION:Mother Goose Parade Day marks one parade in one city: the Mothe
+ r Goose Parade\, first staged in El Cajon\, California in 1947 and traditi
+ onally held on the Sunday before Thanksgiving. It is an unusual entry on a
+ ny holiday calendar\, because the thing it commemorates may no longer exis
+ t. The parade has not marched live since 2019\, and the association that r
+ an it was described by El Cajon's city manager in 2023 as defunct.\n\nhttp
+ s://todaycelebrates.com/holiday/mother-goose-parade-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/mother-goose-parade-day/
 CATEGORIES:Kids & Family
 TRANSP:TRANSPARENT
@@ -1859,8 +1868,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-princess-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261118
-DTEND;VALUE=DATE:20261119
+DTSTART;VALUE=DATE:20271118
+DTEND;VALUE=DATE:20271119
 SUMMARY:National Princess Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:National Princess Day\, observed on November 18\, is a lighthea
@@ -2634,8 +2643,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:play-monopoly-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261119
-DTEND;VALUE=DATE:20261120
+DTSTART;VALUE=DATE:20271119
+DTEND;VALUE=DATE:20271120
 SUMMARY:Play Monopoly Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:Play Monopoly Day\, observed on November 19\, is a lighthearted
@@ -3183,8 +3192,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wolfenoot@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261123
-DTEND;VALUE=DATE:20261124
+DTSTART;VALUE=DATE:20271123
+DTEND;VALUE=DATE:20271124
 SUMMARY:Wolfenoot
 RRULE:FREQ=YEARLY
 DESCRIPTION:Wolfenoot\, observed on November 23\, is a lighthearted\, famil
@@ -3216,13 +3225,19 @@ END:VEVENT
 BEGIN:VEVENT
 UID:world-childrens-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261120
-DTEND;VALUE=DATE:20261121
+DTSTART;VALUE=DATE:20271120
+DTEND;VALUE=DATE:20271121
 SUMMARY:World Children's Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:World Children's Day\, observed on November 20\, is a lighthear
- ted\, family-friendly day celebrated across the United States.\n\nhttps://
- todaycelebrates.com/holiday/world-childrens-day/
+DESCRIPTION:World Children's Day falls on November 20\, the date the United
+  Nations General Assembly adopted the Declaration of the Rights of the Chi
+ ld in 1959 and\, thirty years later to the day\, the Convention on the Rig
+ hts of the Child. UNICEF runs it as a day of action for children and\, inc
+ reasingly\, by children: the signature event is a "kid takeover\," in whic
+ h young people step into adult roles in media\, politics\, business and sp
+ ort. The observance is older than its current name\, and the UN's own page
+ s for it no longer explain where it began.\n\nhttps://todaycelebrates.com/
+ holiday/world-childrens-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/world-childrens-day/
 CATEGORIES:Kids & Family
 TRANSP:TRANSPARENT

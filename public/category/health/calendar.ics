@@ -4,9 +4,9 @@ PRODID:-//Today Celebrates//Site Generator//EN
 CALSCALE:GREGORIAN
 NAME:Today Celebrates: Health
 X-WR-CALNAME:Today Celebrates: Health
-DESCRIPTION:114 health observances from https://todaycelebrates.com/categor
+DESCRIPTION:118 health observances from https://todaycelebrates.com/categor
  y/health/. Rebuilt daily.
-X-WR-CALDESC:114 health observances from https://todaycelebrates.com/catego
+X-WR-CALDESC:118 health observances from https://todaycelebrates.com/catego
  ry/health/. Rebuilt daily.
 URL;VALUE=URI:https://todaycelebrates.com/category/health/calendar.ics
 SOURCE;VALUE=URI:https://todaycelebrates.com/category/health/calendar.ics
@@ -350,14 +350,19 @@ END:VEVENT
 BEGIN:VEVENT
 UID:family-health-history-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261126
-DTEND;VALUE=DATE:20261127
+DTSTART;VALUE=DATE:20271126
+DTEND;VALUE=DATE:20271127
 SUMMARY:Family Health History Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:Family Health History Day is a health-awareness observance on N
- ovember 26\, marked across the United States to spotlight a wellness topic
-  worth a second look.\n\nhttps://todaycelebrates.com/holiday/family-health
- -history-day/
+DESCRIPTION:Family Health History Day is one of the rare observances on thi
+ s calendar with a documented founder\, a documented date and a stated purp
+ ose. In November 2004 the U.S. Surgeon General\, Richard H. Carmona\, decl
+ ared Thanksgiving Day the first annual National Family History Day\, on th
+ e reasoning that the one day a year when an extended family is in the same
+  room is the day to ask relatives what they have been diagnosed with and w
+ hat their parents died of. Because it is pinned to Thanksgiving rather tha
+ n to a fixed date\, it moves: in 2026 it falls on November 26.\n\nhttps://
+ todaycelebrates.com/holiday/family-health-history-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/family-health-history-day
  /
 CATEGORIES:Health
@@ -383,31 +388,18 @@ CLASS:PUBLIC
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
-UID:great-american-smokeout-20261119@todaycelebrates.com
-DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261119
-DTEND;VALUE=DATE:20261120
-SUMMARY:Great American Smokeout
-DESCRIPTION:Great American Smokeout is a health-awareness observance on Nov
- ember 19\, marked across the United States to spotlight a wellness topic w
- orth a second look.\n\nhttps://todaycelebrates.com/holiday/great-american-
- smokeout/
-URL;VALUE=URI:https://todaycelebrates.com/holiday/great-american-smokeout/
-CATEGORIES:Health
-TRANSP:TRANSPARENT
-CLASS:PUBLIC
-SEQUENCE:0
-END:VEVENT
-BEGIN:VEVENT
 UID:great-american-smokeout-20271118@todaycelebrates.com
 DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20271118
 DTEND;VALUE=DATE:20271119
 SUMMARY:Great American Smokeout
-DESCRIPTION:Great American Smokeout is a health-awareness observance on Nov
- ember 19\, marked across the United States to spotlight a wellness topic w
- orth a second look.\n\nhttps://todaycelebrates.com/holiday/great-american-
- smokeout/
+DESCRIPTION:The Great American Smokeout is the American Cancer Society's an
+ nual invitation to people who smoke to stop for one day\, on the premise t
+ hat a single fixed date is a plan someone can actually start on. It falls 
+ on the third Thursday of November\, which in 2026 is November 19. The Soci
+ ety has run it nationally since 1977\, a year after a California event per
+ suaded close to a million people to quit for the day.\n\nhttps://todaycele
+ brates.com/holiday/great-american-smokeout/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/great-american-smokeout/
 CATEGORIES:Health
 TRANSP:TRANSPARENT
@@ -420,10 +412,13 @@ DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20281116
 DTEND;VALUE=DATE:20281117
 SUMMARY:Great American Smokeout
-DESCRIPTION:Great American Smokeout is a health-awareness observance on Nov
- ember 19\, marked across the United States to spotlight a wellness topic w
- orth a second look.\n\nhttps://todaycelebrates.com/holiday/great-american-
- smokeout/
+DESCRIPTION:The Great American Smokeout is the American Cancer Society's an
+ nual invitation to people who smoke to stop for one day\, on the premise t
+ hat a single fixed date is a plan someone can actually start on. It falls 
+ on the third Thursday of November\, which in 2026 is November 19. The Soci
+ ety has run it nationally since 1977\, a year after a California event per
+ suaded close to a million people to quit for the day.\n\nhttps://todaycele
+ brates.com/holiday/great-american-smokeout/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/great-american-smokeout/
 CATEGORIES:Health
 TRANSP:TRANSPARENT
@@ -436,10 +431,13 @@ DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20291115
 DTEND;VALUE=DATE:20291116
 SUMMARY:Great American Smokeout
-DESCRIPTION:Great American Smokeout is a health-awareness observance on Nov
- ember 19\, marked across the United States to spotlight a wellness topic w
- orth a second look.\n\nhttps://todaycelebrates.com/holiday/great-american-
- smokeout/
+DESCRIPTION:The Great American Smokeout is the American Cancer Society's an
+ nual invitation to people who smoke to stop for one day\, on the premise t
+ hat a single fixed date is a plan someone can actually start on. It falls 
+ on the third Thursday of November\, which in 2026 is November 19. The Soci
+ ety has run it nationally since 1977\, a year after a California event per
+ suaded close to a million people to quit for the day.\n\nhttps://todaycele
+ brates.com/holiday/great-american-smokeout/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/great-american-smokeout/
 CATEGORIES:Health
 TRANSP:TRANSPARENT
@@ -452,10 +450,13 @@ DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20301121
 DTEND;VALUE=DATE:20301122
 SUMMARY:Great American Smokeout
-DESCRIPTION:Great American Smokeout is a health-awareness observance on Nov
- ember 19\, marked across the United States to spotlight a wellness topic w
- orth a second look.\n\nhttps://todaycelebrates.com/holiday/great-american-
- smokeout/
+DESCRIPTION:The Great American Smokeout is the American Cancer Society's an
+ nual invitation to people who smoke to stop for one day\, on the premise t
+ hat a single fixed date is a plan someone can actually start on. It falls 
+ on the third Thursday of November\, which in 2026 is November 19. The Soci
+ ety has run it nationally since 1977\, a year after a California event per
+ suaded close to a million people to quit for the day.\n\nhttps://todaycele
+ brates.com/holiday/great-american-smokeout/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/great-american-smokeout/
 CATEGORIES:Health
 TRANSP:TRANSPARENT
@@ -468,10 +469,13 @@ DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20311120
 DTEND;VALUE=DATE:20311121
 SUMMARY:Great American Smokeout
-DESCRIPTION:Great American Smokeout is a health-awareness observance on Nov
- ember 19\, marked across the United States to spotlight a wellness topic w
- orth a second look.\n\nhttps://todaycelebrates.com/holiday/great-american-
- smokeout/
+DESCRIPTION:The Great American Smokeout is the American Cancer Society's an
+ nual invitation to people who smoke to stop for one day\, on the premise t
+ hat a single fixed date is a plan someone can actually start on. It falls 
+ on the third Thursday of November\, which in 2026 is November 19. The Soci
+ ety has run it nationally since 1977\, a year after a California event per
+ suaded close to a million people to quit for the day.\n\nhttps://todaycele
+ brates.com/holiday/great-american-smokeout/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/great-american-smokeout/
 CATEGORIES:Health
 TRANSP:TRANSPARENT
@@ -484,10 +488,13 @@ DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20321118
 DTEND;VALUE=DATE:20321119
 SUMMARY:Great American Smokeout
-DESCRIPTION:Great American Smokeout is a health-awareness observance on Nov
- ember 19\, marked across the United States to spotlight a wellness topic w
- orth a second look.\n\nhttps://todaycelebrates.com/holiday/great-american-
- smokeout/
+DESCRIPTION:The Great American Smokeout is the American Cancer Society's an
+ nual invitation to people who smoke to stop for one day\, on the premise t
+ hat a single fixed date is a plan someone can actually start on. It falls 
+ on the third Thursday of November\, which in 2026 is November 19. The Soci
+ ety has run it nationally since 1977\, a year after a California event per
+ suaded close to a million people to quit for the day.\n\nhttps://todaycele
+ brates.com/holiday/great-american-smokeout/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/great-american-smokeout/
 CATEGORIES:Health
 TRANSP:TRANSPARENT
@@ -500,10 +507,13 @@ DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20331117
 DTEND;VALUE=DATE:20331118
 SUMMARY:Great American Smokeout
-DESCRIPTION:Great American Smokeout is a health-awareness observance on Nov
- ember 19\, marked across the United States to spotlight a wellness topic w
- orth a second look.\n\nhttps://todaycelebrates.com/holiday/great-american-
- smokeout/
+DESCRIPTION:The Great American Smokeout is the American Cancer Society's an
+ nual invitation to people who smoke to stop for one day\, on the premise t
+ hat a single fixed date is a plan someone can actually start on. It falls 
+ on the third Thursday of November\, which in 2026 is November 19. The Soci
+ ety has run it nationally since 1977\, a year after a California event per
+ suaded close to a million people to quit for the day.\n\nhttps://todaycele
+ brates.com/holiday/great-american-smokeout/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/great-american-smokeout/
 CATEGORIES:Health
 TRANSP:TRANSPARENT
@@ -516,10 +526,13 @@ DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20341116
 DTEND;VALUE=DATE:20341117
 SUMMARY:Great American Smokeout
-DESCRIPTION:Great American Smokeout is a health-awareness observance on Nov
- ember 19\, marked across the United States to spotlight a wellness topic w
- orth a second look.\n\nhttps://todaycelebrates.com/holiday/great-american-
- smokeout/
+DESCRIPTION:The Great American Smokeout is the American Cancer Society's an
+ nual invitation to people who smoke to stop for one day\, on the premise t
+ hat a single fixed date is a plan someone can actually start on. It falls 
+ on the third Thursday of November\, which in 2026 is November 19. The Soci
+ ety has run it nationally since 1977\, a year after a California event per
+ suaded close to a million people to quit for the day.\n\nhttps://todaycele
+ brates.com/holiday/great-american-smokeout/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/great-american-smokeout/
 CATEGORIES:Health
 TRANSP:TRANSPARENT
@@ -532,10 +545,13 @@ DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20351115
 DTEND;VALUE=DATE:20351116
 SUMMARY:Great American Smokeout
-DESCRIPTION:Great American Smokeout is a health-awareness observance on Nov
- ember 19\, marked across the United States to spotlight a wellness topic w
- orth a second look.\n\nhttps://todaycelebrates.com/holiday/great-american-
- smokeout/
+DESCRIPTION:The Great American Smokeout is the American Cancer Society's an
+ nual invitation to people who smoke to stop for one day\, on the premise t
+ hat a single fixed date is a plan someone can actually start on. It falls 
+ on the third Thursday of November\, which in 2026 is November 19. The Soci
+ ety has run it nationally since 1977\, a year after a California event per
+ suaded close to a million people to quit for the day.\n\nhttps://todaycele
+ brates.com/holiday/great-american-smokeout/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/great-american-smokeout/
 CATEGORIES:Health
 TRANSP:TRANSPARENT
@@ -699,14 +715,18 @@ END:VEVENT
 BEGIN:VEVENT
 UID:international-mens-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261119
-DTEND;VALUE=DATE:20261120
+DTSTART;VALUE=DATE:20271119
+DTEND;VALUE=DATE:20271120
 SUMMARY:International Men's Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:International Men's Day is a health-awareness observance on Nov
- ember 19\, marked across the United States to spotlight a wellness topic w
- orth a second look.\n\nhttps://todaycelebrates.com/holiday/international-m
- ens-day/
+DESCRIPTION:International Men's Day falls on November 19 and is marked most
+ ly by men's health organizations\, fatherhood charities and\, in some year
+ s\, by national parliaments. It was founded in 1999 by Dr Jerome Teelucksi
+ ngh\, a history lecturer at the University of the West Indies in Trinidad 
+ and Tobago. It carries no official status: it is not a United Nations obse
+ rvance\, and the day's own coordinating body still lists formal recognitio
+ n on the UN calendar among its goals for 2026.\n\nhttps://todaycelebrates.
+ com/holiday/international-mens-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/international-mens-day/
 CATEGORIES:Health
 TRANSP:TRANSPARENT
@@ -1039,14 +1059,18 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-flossing-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
+DTSTART;VALUE=DATE:20271127
+DTEND;VALUE=DATE:20271128
 SUMMARY:National Flossing Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:National Flossing Day is a health-awareness observance on Novem
- ber 27\, marked across the United States to spotlight a wellness topic wor
- th a second look.\n\nhttps://todaycelebrates.com/holiday/national-flossing
- -day/
+DESCRIPTION:National Flossing Day falls on November 27\, and nobody appears
+  to be claiming it: no dentist\, dental association\, manufacturer or agen
+ cy is documented as having started it\, and no source explains the date. T
+ he subject underneath is both well documented and genuinely contested. Flo
+ ssing is one of the most repeated pieces of health advice in the country\,
+  and the one the federal government quietly dropped from its dietary guide
+ lines in 2016.\n\nhttps://todaycelebrates.com/holiday/national-flossing-da
+ y/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-flossing-day/
 CATEGORIES:Health
 TRANSP:TRANSPARENT
@@ -2408,8 +2432,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:world-prematurity-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261117
-DTEND;VALUE=DATE:20261118
+DTSTART;VALUE=DATE:20271117
+DTEND;VALUE=DATE:20271118
 SUMMARY:World Prematurity Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:World Prematurity Day is a health-awareness observance on Novem
@@ -2585,6 +2609,600 @@ DESCRIPTION:World Teen Mental Wellness Day\, observed on March 2\, encourag
  tps://todaycelebrates.com/holiday/world-teen-mental-wellness-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/world-teen-mental-wellnes
  s-day/
+CATEGORIES:Health
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:american-heart-month-20270201@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270301
+SUMMARY:American Heart Month
+DESCRIPTION:February is American Heart Month. A joint resolution of Congres
+ s approved December 30\, 1963\, asks the president to proclaim it every ye
+ ar\, and Lyndon B. Johnson proclaimed the first\, for February 1964\, the 
+ same day.\n\nhttps://todaycelebrates.com/holiday/american-heart-month/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/american-heart-month/
+CATEGORIES:Health
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:american-heart-month-20280201@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20280201
+DTEND;VALUE=DATE:20280301
+SUMMARY:American Heart Month
+DESCRIPTION:February is American Heart Month. A joint resolution of Congres
+ s approved December 30\, 1963\, asks the president to proclaim it every ye
+ ar\, and Lyndon B. Johnson proclaimed the first\, for February 1964\, the 
+ same day.\n\nhttps://todaycelebrates.com/holiday/american-heart-month/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/american-heart-month/
+CATEGORIES:Health
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:american-heart-month-20290201@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20290201
+DTEND;VALUE=DATE:20290301
+SUMMARY:American Heart Month
+DESCRIPTION:February is American Heart Month. A joint resolution of Congres
+ s approved December 30\, 1963\, asks the president to proclaim it every ye
+ ar\, and Lyndon B. Johnson proclaimed the first\, for February 1964\, the 
+ same day.\n\nhttps://todaycelebrates.com/holiday/american-heart-month/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/american-heart-month/
+CATEGORIES:Health
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:american-heart-month-20300201@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20300201
+DTEND;VALUE=DATE:20300301
+SUMMARY:American Heart Month
+DESCRIPTION:February is American Heart Month. A joint resolution of Congres
+ s approved December 30\, 1963\, asks the president to proclaim it every ye
+ ar\, and Lyndon B. Johnson proclaimed the first\, for February 1964\, the 
+ same day.\n\nhttps://todaycelebrates.com/holiday/american-heart-month/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/american-heart-month/
+CATEGORIES:Health
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:american-heart-month-20310201@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20310201
+DTEND;VALUE=DATE:20310301
+SUMMARY:American Heart Month
+DESCRIPTION:February is American Heart Month. A joint resolution of Congres
+ s approved December 30\, 1963\, asks the president to proclaim it every ye
+ ar\, and Lyndon B. Johnson proclaimed the first\, for February 1964\, the 
+ same day.\n\nhttps://todaycelebrates.com/holiday/american-heart-month/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/american-heart-month/
+CATEGORIES:Health
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:american-heart-month-20320201@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20320201
+DTEND;VALUE=DATE:20320301
+SUMMARY:American Heart Month
+DESCRIPTION:February is American Heart Month. A joint resolution of Congres
+ s approved December 30\, 1963\, asks the president to proclaim it every ye
+ ar\, and Lyndon B. Johnson proclaimed the first\, for February 1964\, the 
+ same day.\n\nhttps://todaycelebrates.com/holiday/american-heart-month/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/american-heart-month/
+CATEGORIES:Health
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:american-heart-month-20330201@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20330201
+DTEND;VALUE=DATE:20330301
+SUMMARY:American Heart Month
+DESCRIPTION:February is American Heart Month. A joint resolution of Congres
+ s approved December 30\, 1963\, asks the president to proclaim it every ye
+ ar\, and Lyndon B. Johnson proclaimed the first\, for February 1964\, the 
+ same day.\n\nhttps://todaycelebrates.com/holiday/american-heart-month/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/american-heart-month/
+CATEGORIES:Health
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:american-heart-month-20340201@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20340201
+DTEND;VALUE=DATE:20340301
+SUMMARY:American Heart Month
+DESCRIPTION:February is American Heart Month. A joint resolution of Congres
+ s approved December 30\, 1963\, asks the president to proclaim it every ye
+ ar\, and Lyndon B. Johnson proclaimed the first\, for February 1964\, the 
+ same day.\n\nhttps://todaycelebrates.com/holiday/american-heart-month/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/american-heart-month/
+CATEGORIES:Health
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:american-heart-month-20350201@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20350201
+DTEND;VALUE=DATE:20350301
+SUMMARY:American Heart Month
+DESCRIPTION:February is American Heart Month. A joint resolution of Congres
+ s approved December 30\, 1963\, asks the president to proclaim it every ye
+ ar\, and Lyndon B. Johnson proclaimed the first\, for February 1964\, the 
+ same day.\n\nhttps://todaycelebrates.com/holiday/american-heart-month/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/american-heart-month/
+CATEGORIES:Health
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:cervical-health-awareness-month-20270101@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270201
+SUMMARY:Cervical Health Awareness Month
+DESCRIPTION:January is Cervical Health Awareness Month\, designated by the 
+ United States Congress. The National Cervical Cancer Coalition and its loc
+ al chapters use the month to highlight issues related to cervical cancer.\
+ n\nhttps://todaycelebrates.com/holiday/cervical-health-awareness-month/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/cervical-health-awareness
+ -month/
+CATEGORIES:Health
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:cervical-health-awareness-month-20280101@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20280101
+DTEND;VALUE=DATE:20280201
+SUMMARY:Cervical Health Awareness Month
+DESCRIPTION:January is Cervical Health Awareness Month\, designated by the 
+ United States Congress. The National Cervical Cancer Coalition and its loc
+ al chapters use the month to highlight issues related to cervical cancer.\
+ n\nhttps://todaycelebrates.com/holiday/cervical-health-awareness-month/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/cervical-health-awareness
+ -month/
+CATEGORIES:Health
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:cervical-health-awareness-month-20290101@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20290101
+DTEND;VALUE=DATE:20290201
+SUMMARY:Cervical Health Awareness Month
+DESCRIPTION:January is Cervical Health Awareness Month\, designated by the 
+ United States Congress. The National Cervical Cancer Coalition and its loc
+ al chapters use the month to highlight issues related to cervical cancer.\
+ n\nhttps://todaycelebrates.com/holiday/cervical-health-awareness-month/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/cervical-health-awareness
+ -month/
+CATEGORIES:Health
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:cervical-health-awareness-month-20300101@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20300101
+DTEND;VALUE=DATE:20300201
+SUMMARY:Cervical Health Awareness Month
+DESCRIPTION:January is Cervical Health Awareness Month\, designated by the 
+ United States Congress. The National Cervical Cancer Coalition and its loc
+ al chapters use the month to highlight issues related to cervical cancer.\
+ n\nhttps://todaycelebrates.com/holiday/cervical-health-awareness-month/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/cervical-health-awareness
+ -month/
+CATEGORIES:Health
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:cervical-health-awareness-month-20310101@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20310101
+DTEND;VALUE=DATE:20310201
+SUMMARY:Cervical Health Awareness Month
+DESCRIPTION:January is Cervical Health Awareness Month\, designated by the 
+ United States Congress. The National Cervical Cancer Coalition and its loc
+ al chapters use the month to highlight issues related to cervical cancer.\
+ n\nhttps://todaycelebrates.com/holiday/cervical-health-awareness-month/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/cervical-health-awareness
+ -month/
+CATEGORIES:Health
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:cervical-health-awareness-month-20320101@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20320101
+DTEND;VALUE=DATE:20320201
+SUMMARY:Cervical Health Awareness Month
+DESCRIPTION:January is Cervical Health Awareness Month\, designated by the 
+ United States Congress. The National Cervical Cancer Coalition and its loc
+ al chapters use the month to highlight issues related to cervical cancer.\
+ n\nhttps://todaycelebrates.com/holiday/cervical-health-awareness-month/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/cervical-health-awareness
+ -month/
+CATEGORIES:Health
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:cervical-health-awareness-month-20330101@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20330101
+DTEND;VALUE=DATE:20330201
+SUMMARY:Cervical Health Awareness Month
+DESCRIPTION:January is Cervical Health Awareness Month\, designated by the 
+ United States Congress. The National Cervical Cancer Coalition and its loc
+ al chapters use the month to highlight issues related to cervical cancer.\
+ n\nhttps://todaycelebrates.com/holiday/cervical-health-awareness-month/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/cervical-health-awareness
+ -month/
+CATEGORIES:Health
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:cervical-health-awareness-month-20340101@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20340101
+DTEND;VALUE=DATE:20340201
+SUMMARY:Cervical Health Awareness Month
+DESCRIPTION:January is Cervical Health Awareness Month\, designated by the 
+ United States Congress. The National Cervical Cancer Coalition and its loc
+ al chapters use the month to highlight issues related to cervical cancer.\
+ n\nhttps://todaycelebrates.com/holiday/cervical-health-awareness-month/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/cervical-health-awareness
+ -month/
+CATEGORIES:Health
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:cervical-health-awareness-month-20350101@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20350101
+DTEND;VALUE=DATE:20350201
+SUMMARY:Cervical Health Awareness Month
+DESCRIPTION:January is Cervical Health Awareness Month\, designated by the 
+ United States Congress. The National Cervical Cancer Coalition and its loc
+ al chapters use the month to highlight issues related to cervical cancer.\
+ n\nhttps://todaycelebrates.com/holiday/cervical-health-awareness-month/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/cervical-health-awareness
+ -month/
+CATEGORIES:Health
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:dry-january-20270101@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270201
+SUMMARY:Dry January
+DESCRIPTION:Dry January is a challenge to go without alcohol for the whole 
+ of January. It is run by the British charity Alcohol Change UK\, and the f
+ irst challenge\, in 2013\, had 4\,000 participants.\n\nhttps://todaycelebr
+ ates.com/holiday/dry-january/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/dry-january/
+CATEGORIES:Health
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:dry-january-20280101@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20280101
+DTEND;VALUE=DATE:20280201
+SUMMARY:Dry January
+DESCRIPTION:Dry January is a challenge to go without alcohol for the whole 
+ of January. It is run by the British charity Alcohol Change UK\, and the f
+ irst challenge\, in 2013\, had 4\,000 participants.\n\nhttps://todaycelebr
+ ates.com/holiday/dry-january/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/dry-january/
+CATEGORIES:Health
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:dry-january-20290101@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20290101
+DTEND;VALUE=DATE:20290201
+SUMMARY:Dry January
+DESCRIPTION:Dry January is a challenge to go without alcohol for the whole 
+ of January. It is run by the British charity Alcohol Change UK\, and the f
+ irst challenge\, in 2013\, had 4\,000 participants.\n\nhttps://todaycelebr
+ ates.com/holiday/dry-january/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/dry-january/
+CATEGORIES:Health
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:dry-january-20300101@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20300101
+DTEND;VALUE=DATE:20300201
+SUMMARY:Dry January
+DESCRIPTION:Dry January is a challenge to go without alcohol for the whole 
+ of January. It is run by the British charity Alcohol Change UK\, and the f
+ irst challenge\, in 2013\, had 4\,000 participants.\n\nhttps://todaycelebr
+ ates.com/holiday/dry-january/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/dry-january/
+CATEGORIES:Health
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:dry-january-20310101@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20310101
+DTEND;VALUE=DATE:20310201
+SUMMARY:Dry January
+DESCRIPTION:Dry January is a challenge to go without alcohol for the whole 
+ of January. It is run by the British charity Alcohol Change UK\, and the f
+ irst challenge\, in 2013\, had 4\,000 participants.\n\nhttps://todaycelebr
+ ates.com/holiday/dry-january/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/dry-january/
+CATEGORIES:Health
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:dry-january-20320101@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20320101
+DTEND;VALUE=DATE:20320201
+SUMMARY:Dry January
+DESCRIPTION:Dry January is a challenge to go without alcohol for the whole 
+ of January. It is run by the British charity Alcohol Change UK\, and the f
+ irst challenge\, in 2013\, had 4\,000 participants.\n\nhttps://todaycelebr
+ ates.com/holiday/dry-january/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/dry-january/
+CATEGORIES:Health
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:dry-january-20330101@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20330101
+DTEND;VALUE=DATE:20330201
+SUMMARY:Dry January
+DESCRIPTION:Dry January is a challenge to go without alcohol for the whole 
+ of January. It is run by the British charity Alcohol Change UK\, and the f
+ irst challenge\, in 2013\, had 4\,000 participants.\n\nhttps://todaycelebr
+ ates.com/holiday/dry-january/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/dry-january/
+CATEGORIES:Health
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:dry-january-20340101@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20340101
+DTEND;VALUE=DATE:20340201
+SUMMARY:Dry January
+DESCRIPTION:Dry January is a challenge to go without alcohol for the whole 
+ of January. It is run by the British charity Alcohol Change UK\, and the f
+ irst challenge\, in 2013\, had 4\,000 participants.\n\nhttps://todaycelebr
+ ates.com/holiday/dry-january/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/dry-january/
+CATEGORIES:Health
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:dry-january-20350101@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20350101
+DTEND;VALUE=DATE:20350201
+SUMMARY:Dry January
+DESCRIPTION:Dry January is a challenge to go without alcohol for the whole 
+ of January. It is run by the British charity Alcohol Change UK\, and the f
+ irst challenge\, in 2013\, had 4\,000 participants.\n\nhttps://todaycelebr
+ ates.com/holiday/dry-january/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/dry-january/
+CATEGORIES:Health
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:national-blood-donor-month-20270101@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270201
+SUMMARY:National Blood Donor Month
+DESCRIPTION:January is National Blood Donor Month. President Richard Nixon 
+ proclaimed the first one\, for January 1970\, on December 31\, 1969\, to p
+ ay tribute to voluntary blood donors and encourage new donors to join.\n\n
+ https://todaycelebrates.com/holiday/national-blood-donor-month/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/national-blood-donor-mont
+ h/
+CATEGORIES:Health
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:national-blood-donor-month-20280101@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20280101
+DTEND;VALUE=DATE:20280201
+SUMMARY:National Blood Donor Month
+DESCRIPTION:January is National Blood Donor Month. President Richard Nixon 
+ proclaimed the first one\, for January 1970\, on December 31\, 1969\, to p
+ ay tribute to voluntary blood donors and encourage new donors to join.\n\n
+ https://todaycelebrates.com/holiday/national-blood-donor-month/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/national-blood-donor-mont
+ h/
+CATEGORIES:Health
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:national-blood-donor-month-20290101@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20290101
+DTEND;VALUE=DATE:20290201
+SUMMARY:National Blood Donor Month
+DESCRIPTION:January is National Blood Donor Month. President Richard Nixon 
+ proclaimed the first one\, for January 1970\, on December 31\, 1969\, to p
+ ay tribute to voluntary blood donors and encourage new donors to join.\n\n
+ https://todaycelebrates.com/holiday/national-blood-donor-month/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/national-blood-donor-mont
+ h/
+CATEGORIES:Health
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:national-blood-donor-month-20300101@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20300101
+DTEND;VALUE=DATE:20300201
+SUMMARY:National Blood Donor Month
+DESCRIPTION:January is National Blood Donor Month. President Richard Nixon 
+ proclaimed the first one\, for January 1970\, on December 31\, 1969\, to p
+ ay tribute to voluntary blood donors and encourage new donors to join.\n\n
+ https://todaycelebrates.com/holiday/national-blood-donor-month/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/national-blood-donor-mont
+ h/
+CATEGORIES:Health
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:national-blood-donor-month-20310101@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20310101
+DTEND;VALUE=DATE:20310201
+SUMMARY:National Blood Donor Month
+DESCRIPTION:January is National Blood Donor Month. President Richard Nixon 
+ proclaimed the first one\, for January 1970\, on December 31\, 1969\, to p
+ ay tribute to voluntary blood donors and encourage new donors to join.\n\n
+ https://todaycelebrates.com/holiday/national-blood-donor-month/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/national-blood-donor-mont
+ h/
+CATEGORIES:Health
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:national-blood-donor-month-20320101@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20320101
+DTEND;VALUE=DATE:20320201
+SUMMARY:National Blood Donor Month
+DESCRIPTION:January is National Blood Donor Month. President Richard Nixon 
+ proclaimed the first one\, for January 1970\, on December 31\, 1969\, to p
+ ay tribute to voluntary blood donors and encourage new donors to join.\n\n
+ https://todaycelebrates.com/holiday/national-blood-donor-month/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/national-blood-donor-mont
+ h/
+CATEGORIES:Health
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:national-blood-donor-month-20330101@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20330101
+DTEND;VALUE=DATE:20330201
+SUMMARY:National Blood Donor Month
+DESCRIPTION:January is National Blood Donor Month. President Richard Nixon 
+ proclaimed the first one\, for January 1970\, on December 31\, 1969\, to p
+ ay tribute to voluntary blood donors and encourage new donors to join.\n\n
+ https://todaycelebrates.com/holiday/national-blood-donor-month/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/national-blood-donor-mont
+ h/
+CATEGORIES:Health
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:national-blood-donor-month-20340101@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20340101
+DTEND;VALUE=DATE:20340201
+SUMMARY:National Blood Donor Month
+DESCRIPTION:January is National Blood Donor Month. President Richard Nixon 
+ proclaimed the first one\, for January 1970\, on December 31\, 1969\, to p
+ ay tribute to voluntary blood donors and encourage new donors to join.\n\n
+ https://todaycelebrates.com/holiday/national-blood-donor-month/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/national-blood-donor-mont
+ h/
+CATEGORIES:Health
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:national-blood-donor-month-20350101@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20350101
+DTEND;VALUE=DATE:20350201
+SUMMARY:National Blood Donor Month
+DESCRIPTION:January is National Blood Donor Month. President Richard Nixon 
+ proclaimed the first one\, for January 1970\, on December 31\, 1969\, to p
+ ay tribute to voluntary blood donors and encourage new donors to join.\n\n
+ https://todaycelebrates.com/holiday/national-blood-donor-month/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/national-blood-donor-mont
+ h/
 CATEGORIES:Health
 TRANSP:TRANSPARENT
 CLASS:PUBLIC

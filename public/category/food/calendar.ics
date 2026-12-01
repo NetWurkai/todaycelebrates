@@ -344,8 +344,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:eat-a-cranberry-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261123
-DTEND;VALUE=DATE:20261124
+DTSTART;VALUE=DATE:20271123
+DTEND;VALUE=DATE:20271124
 SUMMARY:Eat a Cranberry Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:Eat a Cranberry Day is a food-focused observance celebrated acr
@@ -1181,8 +1181,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-apple-cider-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261118
-DTEND;VALUE=DATE:20261119
+DTSTART;VALUE=DATE:20271118
+DTEND;VALUE=DATE:20271119
 SUMMARY:National Apple Cider Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:National Apple Cider Day is a food-focused observance celebrate
@@ -1426,8 +1426,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-baklava-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261117
-DTEND;VALUE=DATE:20261118
+DTSTART;VALUE=DATE:20271117
+DTEND;VALUE=DATE:20271118
 SUMMARY:National Baklava Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:National Baklava Day is a food-focused observance celebrated ac
@@ -2137,14 +2137,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-cake-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261126
-DTEND;VALUE=DATE:20261127
+DTSTART;VALUE=DATE:20271126
+DTEND;VALUE=DATE:20271127
 SUMMARY:National Cake Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:National Cake Day is a food-focused observance celebrated acros
- s the United States on November 26\, giving fans of the dish or ingredient
-  an excuse to seek it out and share it with others.\n\nhttps://todaycelebr
- ates.com/holiday/national-cake-day/
+DESCRIPTION:National Cake Day falls on November 26\, and nobody appears to 
+ have asked for it: no bakery trade group\, manufacturer\, agency or news o
+ utlet claims the day\, and no source explains the date. The subject is stu
+ rdier than the observance. Cake as Americans now bake it — tall\, soft\,
+  sweet and reliably repeatable — depends on two pieces of industrial che
+ mistry that are younger than the country\, and both are well documented.\n
+ \nhttps://todaycelebrates.com/holiday/national-cake-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-cake-day/
 CATEGORIES:Food
 TRANSP:TRANSPARENT
@@ -2226,14 +2229,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-carmenere-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261124
-DTEND;VALUE=DATE:20261125
+DTSTART;VALUE=DATE:20271124
+DTEND;VALUE=DATE:20271125
 SUMMARY:National Carmenere Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:National Carmenere Day is a food-focused observance celebrated 
- across the United States on November 24\, giving fans of the dish or ingre
- dient an excuse to seek it out and share it with others.\n\nhttps://todayc
- elebrates.com/holiday/national-carmenere-day/
+DESCRIPTION:November 24 marks Carménère Day\, which commemorates a case o
+ f mistaken identity. For more than a century Chilean growers tended a Bord
+ eaux grape they believed was Merlot\; in 1994 a French ampelographer looke
+ d at the vines and said they were Carménère\, a variety phylloxera and p
+ oor fruit set had all but erased in France. The trade body Wines of Chile 
+ launched the day in 2014\, on the twentieth anniversary of that correction
+ .\n\nhttps://todaycelebrates.com/holiday/national-carmenere-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-carmenere-day/
 CATEGORIES:Food
 TRANSP:TRANSPARENT
@@ -2260,14 +2266,16 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-cashew-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261123
-DTEND;VALUE=DATE:20261124
+DTSTART;VALUE=DATE:20271123
+DTEND;VALUE=DATE:20271124
 SUMMARY:National Cashew Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:National Cashew Day is a food-focused observance celebrated acr
- oss the United States on November 23\, giving fans of the dish or ingredie
- nt an excuse to seek it out and share it with others.\n\nhttps://todaycele
- brates.com/holiday/national-cashew-day/
+DESCRIPTION:National Cashew Day falls on November 23. No founding body\, go
+ vernment page or news report designates it\; only calendar sites carry the
+  name. The plant is the more interesting half: a Brazilian tree whose nut 
+ is a seed\, whose apple is a swollen flower stalk\, and whose shell is cau
+ stic enough that nobody sells cashews in it.\n\nhttps://todaycelebrates.co
+ m/holiday/national-cashew-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-cashew-day/
 CATEGORIES:Food
 TRANSP:TRANSPARENT
@@ -3280,14 +3288,18 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-chocolates-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
+DTSTART;VALUE=DATE:20271129
+DTEND;VALUE=DATE:20271130
 SUMMARY:National Chocolates Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:National Chocolates Day is a food-focused observance celebrated
-  across the United States on November 29\, giving fans of the dish or ingr
- edient an excuse to seek it out and share it with others.\n\nhttps://today
- celebrates.com/holiday/national-chocolates-day/
+DESCRIPTION:National Chocolates Day is marked on November 29\, in the plura
+ l\, and no company\, trade body or agency claims it. The calendar sites ca
+ rrying it do not even agree with one another — several of the same sites
+  also run a singular National Chocolate Day in late October. What is docum
+ ented\, and precisely\, is everything underneath the observance: the oldes
+ t known use of cacao\, about 5\,300 years ago in the upper Amazon\, and th
+ e federal rules that decide what may legally be sold here as chocolate.\n\
+ nhttps://todaycelebrates.com/holiday/national-chocolates-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-chocolates-day/
 CATEGORIES:Food
 TRANSP:TRANSPARENT
@@ -3666,8 +3678,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-cranberry-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261121
-DTEND;VALUE=DATE:20261122
+DTSTART;VALUE=DATE:20271121
+DTEND;VALUE=DATE:20271122
 SUMMARY:National Cranberry Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:National Cranberry Day is a food-focused observance celebrated 
@@ -3683,8 +3695,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-cranberry-relish-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261122
-DTEND;VALUE=DATE:20261123
+DTSTART;VALUE=DATE:20271122
+DTEND;VALUE=DATE:20271123
 SUMMARY:National Cranberry Relish Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:National Cranberry Relish Day is a food-focused observance cele
@@ -4306,8 +4318,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-eat-with-a-friend-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261125
-DTEND;VALUE=DATE:20261126
+DTSTART;VALUE=DATE:20271125
+DTEND;VALUE=DATE:20271126
 SUMMARY:National Eat with a Friend Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:National Eat with a Friend Day is a food-focused observance cel
@@ -4784,14 +4796,16 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-french-toast-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
+DTSTART;VALUE=DATE:20271128
+DTEND;VALUE=DATE:20271129
 SUMMARY:National French Toast Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:National French Toast Day is a food-focused observance celebrat
- ed across the United States on November 28\, giving fans of the dish or in
- gredient an excuse to seek it out and share it with others.\n\nhttps://tod
- aycelebrates.com/holiday/national-french-toast-day/
+DESCRIPTION:National French Toast Day falls on November 28\, and no source 
+ explains either the day or the date. What is documented is the dish: a rec
+ ipe for soaking bread in milk and egg and frying it appears in a Roman coo
+ kbook\, and the English phrase "French toast" is older than the United Sta
+ tes. The observance is recent and unattributed\; the food is neither.\n\nh
+ ttps://todaycelebrates.com/holiday/national-french-toast-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-french-toast-day
  /
 CATEGORIES:Food
@@ -5015,14 +5029,16 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-gingerbread-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261121
-DTEND;VALUE=DATE:20261122
+DTSTART;VALUE=DATE:20271121
+DTEND;VALUE=DATE:20271122
 SUMMARY:National Gingerbread Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:National Gingerbread Day is a food-focused observance celebrate
- d across the United States on November 21\, giving fans of the dish or ing
- redient an excuse to seek it out and share it with others.\n\nhttps://toda
- ycelebrates.com/holiday/national-gingerbread-day/
+DESCRIPTION:National Gingerbread Day falls on November 21\, at the front ed
+ ge of the season when Americans actually bake gingerbread. No body designa
+ tes it\, and the aggregator pages carrying the date do not even agree on i
+ ts name. Gingerbread itself has a better record: older\, hedgier and more 
+ legally protected than it looks.\n\nhttps://todaycelebrates.com/holiday/na
+ tional-gingerbread-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-gingerbread-day/
 CATEGORIES:Food
 TRANSP:TRANSPARENT
@@ -5441,8 +5457,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-homemade-bread-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261117
-DTEND;VALUE=DATE:20261118
+DTSTART;VALUE=DATE:20271117
+DTEND;VALUE=DATE:20271118
 SUMMARY:National Homemade Bread Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:National Homemade Bread Day falls on November 17\, and no organ
@@ -6028,14 +6044,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-kimchi-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261122
-DTEND;VALUE=DATE:20261123
+DTSTART;VALUE=DATE:20271122
+DTEND;VALUE=DATE:20271123
 SUMMARY:National Kimchi Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:National Kimchi Day is a food-focused observance celebrated acr
- oss the United States on November 22\, giving fans of the dish or ingredie
- nt an excuse to seek it out and share it with others.\n\nhttps://todaycele
- brates.com/holiday/national-kimchi-day/
+DESCRIPTION:November 22 is Kimchi Day\, and unusually for a food observance
+ \, it exists because a national legislature wrote it into a statute. South
+  Korea amended its Kimchi Industry Promotion Act in February 2020 to add a
+ n article designating the date\, and since 2021 several U.S. state legisla
+ tures have adopted the same day by resolution. What none of those document
+ s explains is why November 22 in particular.\n\nhttps://todaycelebrates.co
+ m/holiday/national-kimchi-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-kimchi-day/
 CATEGORIES:Food
 TRANSP:TRANSPARENT
@@ -6107,22 +6126,6 @@ DESCRIPTION:National Lard Day is a food-focused observance celebrated acros
  an excuse to seek it out and share it with others.\n\nhttps://todaycelebra
  tes.com/holiday/national-lard-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-lard-day/
-CATEGORIES:Food
-TRANSP:TRANSPARENT
-CLASS:PUBLIC
-SEQUENCE:0
-END:VEVENT
-BEGIN:VEVENT
-UID:national-leftovers-day-20261127@todaycelebrates.com
-DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-SUMMARY:National Leftovers Day
-DESCRIPTION:National Leftovers Day is a food-focused observance celebrated 
- across the United States on November 27\, giving fans of the dish or ingre
- dient an excuse to seek it out and share it with others.\n\nhttps://todayc
- elebrates.com/holiday/national-leftovers-day/
-URL;VALUE=URI:https://todaycelebrates.com/holiday/national-leftovers-day/
 CATEGORIES:Food
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
@@ -6682,10 +6685,13 @@ DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 SUMMARY:National Mousse Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:National Mousse Day is a food-focused observance celebrated acr
- oss the United States on November 30\, giving fans of the dish or ingredie
- nt an excuse to seek it out and share it with others.\n\nhttps://todaycele
- brates.com/holiday/national-mousse-day/
+DESCRIPTION:National Mousse Day falls on November 30 and marks a dessert de
+ fined by what has been beaten into it rather than by any ingredient. "Mous
+ se" is French for froth\, and the food sense of the word is first recorded
+  in English in 1885. Who created the observance\, and why they put it on N
+ ovember 30\, is not documented — so this page is shorter than most\, and
+  sticks to what can be sourced.\n\nhttps://todaycelebrates.com/holiday/nat
+ ional-mousse-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-mousse-day/
 CATEGORIES:Food
 TRANSP:TRANSPARENT
@@ -6956,14 +6962,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-parfait-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261125
-DTEND;VALUE=DATE:20261126
+DTSTART;VALUE=DATE:20271125
+DTEND;VALUE=DATE:20271126
 SUMMARY:National Parfait Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:National Parfait Day is a food-focused observance celebrated ac
- ross the United States on November 25\, giving fans of the dish or ingredi
- ent an excuse to seek it out and share it with others.\n\nhttps://todaycel
- ebrates.com/holiday/national-parfait-day/
+DESCRIPTION:National Parfait Day is marked on November 25\, and nobody has 
+ ever claimed it: no dairy group\, ice cream company\, trade body or govern
+ ment page designates it\, and the date appears only on calendar sites that
+  name neither a founder nor a first year. The dessert's own history is doc
+ umented\, and confusing. It began as a custard frozen in a mold without ch
+ urning\, and in American soda fountains it became something else.\n\nhttps
+ ://todaycelebrates.com/holiday/national-parfait-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-parfait-day/
 CATEGORIES:Food
 TRANSP:TRANSPARENT
@@ -7149,14 +7158,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-peanut-butter-fudge-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261120
-DTEND;VALUE=DATE:20261121
+DTSTART;VALUE=DATE:20271120
+DTEND;VALUE=DATE:20271121
 SUMMARY:National Peanut Butter Fudge Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:National Peanut Butter Fudge Day is a food-focused observance c
- elebrated across the United States on November 20\, giving fans of the dis
- h or ingredient an excuse to seek it out and share it with others.\n\nhttp
- s://todaycelebrates.com/holiday/national-peanut-butter-fudge-day/
+DESCRIPTION:National Peanut Butter Fudge Day is marked on November 20\, and
+  no organization appears to claim it. What can be documented is the pair o
+ f things its name joins: a candy whose earliest recorded appearance is at 
+ an American women's college in the 1880s\, and a ground-peanut paste paten
+ ted in 1884 as an ingredient for candy. The observance is undocumented\; t
+ he confection is not.\n\nhttps://todaycelebrates.com/holiday/national-pean
+ ut-butter-fudge-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-peanut-butter-fu
  dge-day/
 CATEGORIES:Food
@@ -7805,8 +7817,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-pumpkin-pie-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261121
-DTEND;VALUE=DATE:20261122
+DTSTART;VALUE=DATE:20271121
+DTEND;VALUE=DATE:20271122
 SUMMARY:National Pumpkin Pie Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:National Pumpkin Pie Day is a food-focused observance celebrate
@@ -7944,8 +7956,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-rice-cake-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
+DTSTART;VALUE=DATE:20271129
+DTEND;VALUE=DATE:20271130
 SUMMARY:National Rice Cake Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:National Rice Cake Day is a food-focused observance celebrated 
@@ -8103,14 +8115,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-sardines-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261124
-DTEND;VALUE=DATE:20261125
+DTSTART;VALUE=DATE:20271124
+DTEND;VALUE=DATE:20271125
 SUMMARY:National Sardines Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:National Sardines Day is a food-focused observance celebrated a
- cross the United States on November 24\, giving fans of the dish or ingred
- ient an excuse to seek it out and share it with others.\n\nhttps://todayce
- lebrates.com/holiday/national-sardines-day/
+DESCRIPTION:National Sardines Day falls on November 24\, and no one appears
+  to claim it: no fishery agency\, processor or trade body designates the d
+ ate\, and nothing explains the choice of day. The fish is better documente
+ d than the holiday. A sardine is not one species but a label shared by mor
+ e than twenty\, and both American sardine industries — Maine's canneries
+  and the Pacific fishery — are now gone or closed.\n\nhttps://todayceleb
+ rates.com/holiday/national-sardines-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-sardines-day/
 CATEGORIES:Food
 TRANSP:TRANSPARENT
@@ -8648,14 +8663,16 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-stuffing-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261121
-DTEND;VALUE=DATE:20261122
+DTSTART;VALUE=DATE:20271121
+DTEND;VALUE=DATE:20271122
 SUMMARY:National Stuffing Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:National Stuffing Day is a food-focused observance celebrated a
- cross the United States on November 21\, giving fans of the dish or ingred
- ient an excuse to seek it out and share it with others.\n\nhttps://todayce
- lebrates.com/holiday/national-stuffing-day/
+DESCRIPTION:National Stuffing Day falls on November 21\, a few days before 
+ the one meal of the year at which most American households make stuffing a
+ t all. No organization claims to have created the observance. What is well
+  documented is the dish itself: its regional names\, its best-known indust
+ rial version\, and the federal food-safety guidance that governs it.\n\nht
+ tps://todaycelebrates.com/holiday/national-stuffing-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-stuffing-day/
 CATEGORIES:Food
 TRANSP:TRANSPARENT
@@ -9182,14 +9199,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-zinfandel-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261118
-DTEND;VALUE=DATE:20261119
+DTSTART;VALUE=DATE:20271118
+DTEND;VALUE=DATE:20271119
 SUMMARY:National Zinfandel Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:National Zinfandel Day is a food-focused observance celebrated 
- across the United States on November 18\, giving fans of the dish or ingre
- dient an excuse to seek it out and share it with others.\n\nhttps://todayc
- elebrates.com/holiday/national-zinfandel-day/
+DESCRIPTION:National Zinfandel Day celebrates the grape American wine spent
+  a century and a half treating as its own\, until DNA tests placed its ori
+ gin on the Croatian coast. The observance is held on the third Wednesday o
+ f November\, which in 2026 is November 18. Its own history is already mudd
+ led: the organization behind it announced a first Zinfandel Day for Novemb
+ er 19\, 2010\, then later wrote that it created National Zinfandel Day in 
+ 2012.\n\nhttps://todaycelebrates.com/holiday/national-zinfandel-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-zinfandel-day/
 CATEGORIES:Food
 TRANSP:TRANSPARENT
