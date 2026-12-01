@@ -184,6 +184,10 @@ table.obs[hidden]{display:none}
 .tg-observance{background:var(--mint)}
 .tg-season-clock{background:var(--mint)}
 .tg-fun{background:#fff}
+/* Awareness spans (E8c): the Week / Month / Season chip a multi-day
+   observance carries in a day's table. Same fixed-height chip as the
+   type tags above it, so no row moves. */
+.tg-span{background:var(--lilac)}
 /* "Major observances are visually dominant": one line, edit the selector to
    change where the line falls. */
 .obs tr.t-federal td.nm a,.obs tr.t-state td.nm a,.obs tr.t-religious td.nm a{font-size:17px}

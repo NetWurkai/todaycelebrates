@@ -84,6 +84,7 @@ found later, one at a time, and §7 of the plan asks for them here. Added
 | `international-tongue-twister-day` | Annual 11/8 | 2027-11-08 | **2nd Sunday of November.** Nov 8 is that Sunday in 2026 only (2024 Nov 10, 2025 Nov 9, 2027 Nov 14 — verified by calculation). The aggregators that promote the day publish it on Nov 8, Nov 10 **and** Nov 12 across different years, which is the rule leaking through a fixed-date field. | 2026-11-08 content run |
 | `ascension` | Annual 5/6 | 2027-05-06 | `easter_offset +39`. **Right for 2027 by coincidence** (Easter 2027 = Mar 28); Easter 2028 = Apr 16, so the true date is **2028-05-25** and the stored one is wrong from 2028 on. Typed `Religious` on 10-13. | 2026-10-13 E4 run |
 | `guinness-world-records-day` | Annual 11/12 | 2026-11-12 | **No rule — Guinness sets a date per edition and publishes it.** GWR's own GWR Day page states "GWR Day 2026 took place on Thursday, 19 November 2026" (the 3rd Thursday). Stored Nov 12 is the *2nd* Thursday, so the row is **a week early this year**, not from 2027 — the only row on this list that is already wrong on the live site. **Sourceable today** (the founding body publishes the date), but the fix is a design choice: a `Floating` lookup table of announced dates, like `super-bowl-sunday`, or an annual refresh. The published page states Guinness's Nov 19, so page and date field now contradict each other in front of readers. | 2026-11-12 content run |
+| `mother-goose-parade-day` | Annual 11/22 | 2027-11-22 | **Sunday before Thanksgiving.** Stated by an **acceptable** source — Times of San Diego, "The Sunday-before-Thanksgiving tradition since 1947" (https://timesofsandiego.com/arts/2023/11/16/el-cajons-mother-goose-parade-dead-city-manager-nobody-flocking-to-help/). Sundays before Thanksgiving: 2025 Nov 23, **2026 Nov 22**, 2027 Nov 21, 2028 Nov 19 — the stored Annual 11/22 matches 2026 only. **Not blocked on sourcing**, like `national-bison-day`; blocked only on the decision to run the audit. The published page states the rule, so from 2027 it contradicts its own Dates table in front of readers. **Separate problem:** the parade itself may be defunct — no live parade since 2019, El Cajon's city manager said in 2023 that organizers had announced the organization defunct, and mothergooseparade.org now redirects to unrelated commercial domains. A Thanksgiving 2026 revival was reported in Sept 2025 and could not be confirmed. | 2026-11-22 content run |
 
 **All three November rows are blocked on sourcing, not on effort.** The weekday rule is
 stated only by aggregators. `fountainpenday.org` — the observance's own former site,
@@ -100,6 +101,13 @@ one row on this page that could be corrected tonight if the audit were a queue i
 (Annual 11/6) as "untouched, unqueued". It is untouched, but it is **not unqueued** —
 it has been in the weekday-named table above since this file was opened on 2026-10-10.
 Nothing to add; the note was simply duplicating a known row.
+
+**This file is behind §7.** §7 of the plan records three further candidates from the 2026-11-17 and 2026-11-18
+content runs — `national-entrepreneurs-day` (Annual 11/17, third Tuesday of November, sourced to H.Res. 401,
+S.Res. 582, S.Res. 314 and Proclamation 10850), `national-zinfandel-day` and `geographic-information-systems-day`
+(both Annual 11/18, third Wednesday of November, sourced to ZAP and to Esri's ArcNews respectively) — each ending
+"Add to `docs/FIDELITY_AUDIT.md`". None of the three is in this file. Noted by the 2026-11-22 content run, which
+transcribed only its own candidate; the other three are an engineering-run job.
 
 ## Candidate outside the detector — weekday-ruled but not weekday-named
 

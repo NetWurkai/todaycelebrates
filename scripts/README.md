@@ -1379,10 +1379,10 @@ one-day event out of `data-d`, which is wrong for a month, and that script is
 shared chrome that must not change for every other page on the site. The
 downloadable `.ics` is correct and stays.
 
-**Two counts deliberately left alone.** `/about/` and `/categories/` still
-advertise the number of single-day observances, which is what their
-per-category lists add up to; spans join the category pages, and those totals,
-in E8c.
+**Two counts deliberately left alone until E8c.** `/about/` and `/categories/`
+advertised the number of single-day observances, which is what their
+per-category lists added up to. **E8c moves both**, because the per-category
+lists now include spans and a reader can add the category counts up.
 
 **Verified 2026-11-14**, generator run into throwaway directories, `public/`
 never written. With no span rows the new generator reproduces the committed
@@ -1402,6 +1402,74 @@ unfilled template marker, sitemap free of duplicates and of feed URLs,
 no span feed; `--today 2027-03-26` rolls Lent to 2028-03-01–2028-04-13 and
 Black History Month to a 29-day February.
 
-E8c–E8e (see `docs/EXECUTION_PLAN.md` §5) put spans on the day, home, perennial
-and category pages, add the month hubs, and migrate the remaining multi-day
-rows.
+E8d–E8e (see `docs/EXECUTION_PLAN.md` §5) add the month hubs and migrate the
+remaining multi-day rows.
+
+### E8c: spans on the dated, perennial and category pages
+
+E8b gave every span a page and a feed and nothing that linked to it: all eight
+span pages were reachable only from `search.json` and the sitemap. E8c puts
+them back on the pages readers browse. **The home-page strip and the
+`data/v2/YYYY-MM.json` month files are deliberately not in this half** — that
+bullet links to the `/<month>/` hub, which E8d builds; see the open question in
+`docs/REVIEW.md`.
+
+| Page | What a span does there |
+| --- | --- |
+| `/day/YYYY-MM-DD/` | **Starts** that day: a row of the main table, after the day rows, with a Week / Month / Season chip. **Continues** that day: the "This week & this month" side block, as "Day 12" |
+| `/<month>-<day>/` | **Fixed-date** span: the "Months & weeks" side block. **Rule-dated**: the existing "moves" note, with the years named |
+| `/category/<slug>/` | Its own group above the A-to-Z list, with the dates of the occurrence its page is showing |
+| `/about/`, `/categories/` | Counted in the totals, which now match what the category pages list |
+
+**One enumeration, four consumers.** `span_windows()` resolves a span's
+occurrences once, early in `generate()`, and the dated pages, the perennial
+pages and the calendar feeds all slice that one list. The feeds used to
+enumerate their own window; they no longer do, which is what stops a subscriber
+and a date page disagreeing about when a span runs.
+
+**A span is never a day's hero, by construction.** Span rows are appended after
+the day rows, so index 0 — the one that carries `hot` and the `Lead` label — is
+always a day row. `Order` cannot reach them. A date with only a span has no day
+page at all, because `day_index` is built from day rows alone.
+
+**A continuing span counts for nothing.** It is in the side block only: not in
+the table, not in the hero count, not in the title, not in the `ItemList`. A
+month is not one of the things that happen on the 12th (decision 3 of the E8
+plan). A span that *starts* that day is counted and is in the `ItemList`,
+because it is listed.
+
+**`span_obs_row()` is a sibling of `obs_row()`, not a branch inside it** —
+`obs_row()` also runs in the home page's inline script and its bytes must not
+move. The span row carries no `data-d` / `data-y` and no Add-to-calendar
+button: `/js/site.js` builds a one-day event out of those, which is wrong for a
+month. Same reasoning as the button E8b leaves off a span page.
+
+**Fixed vs rule-dated on a perennial page.** `span_is_fixed()` is the whole
+test: a whole month, or a range whose two ends are plain month/day pairs,
+covers the same dates in every year and belongs in the side block.
+`span_month_days()` walks it in a leap year so a February span covers Feb 29.
+Anything with a rule in either end covers the date only in some years — which
+is exactly what the "moves" note already says about rule-dated days, so it goes
+there, with the years spelled out.
+
+**Verified 2026-11-19**, generator run into throwaway directories, `public/`
+never written. With **no span rows** the new generator reproduces the committed
+generator across all 5,733 files with **0 differences**. With the 7 committed
+span rows exactly **266 files** differ and all are accounted for: 110 dated
+pages, 140 perennial pages, 14 category pages, `/categories/` and `/about/`.
+**No feed, no `.ics` file (2,472 compared), no `sitemap.xml`, no `search.json`,
+no `/holiday/` page, no `data/v2/` month file and not the home page changed** —
+E8c adds no URL and no feed event. Against a fixture carrying the live Notion
+state (8 spans, Kwanzaa converted, 5 `Part Of` relations): exit 0, **zero
+WARNINGs**, stderr 0 bytes, `span_problems` empty, **40,951 structural checks
+with 0 failures** — table rows == `ItemList` `numberOfItems` == title == hero ==
+intro on every dated page; the right spans in the table and only on their start
+day; no span in row one; no `data-d` / `data-y` / ics button on a span row; the
+right day number in every side block; no continuing span in a table or
+`ItemList`; the right fixed spans on all 366 perennial pages; category group,
+intro, description and sidebar counts tying out; 27,635 link checks, 0 dead.
+Two runs byte-identical. Rolled through `--today` 2026-12-01 / 12-26 /
+2027-01-01 / 02-10 / 03-26: a span moves from the table to the side block on
+the right day, and the year-crossing Kwanzaa range reads "Day 7" on Jan 1. CLS
+**0.0000, zero shifts, no horizontal overflow** at 1280px and 390px on a dated
+page with and without a side block, a perennial page and a category page.

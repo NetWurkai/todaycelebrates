@@ -860,6 +860,75 @@ def resolve_spans(spans, today, by_slug):
     return found, problems
 
 
+def span_windows(row, by_slug, memo, years):
+    """Every (start, end) this span resolves to, for the given start years.
+
+    One enumeration serves all of E8's consumers: the calendar feeds (E8b) and
+    the day, perennial and category pages (E8c). Keeping it in one place is
+    what stops a subscriber's feed and a date page disagreeing about when a
+    span runs. A year whose rule cannot be resolved is skipped, never
+    extrapolated -- the rule E5 already follows for lookup tables.
+    """
+    occs = []
+    for year in years:
+        try:
+            pair = span_for_year(row, year, by_slug=by_slug, memo=memo)
+        except (ValueError, RuntimeError, KeyError):
+            continue
+        if pair not in occs:
+            occs.append(pair)
+    return sorted(occs)
+
+
+def span_is_fixed(row):
+    """True when this span covers the same calendar dates in every year.
+
+    A whole month always does. A range or a week does when neither end is set
+    by a rule. This is the one test that decides where a span appears on a
+    perennial /<month>-<day>/ page: a fixed span belongs in the side block,
+    because it genuinely covers that date every year, and a rule-dated one
+    belongs in the existing "moves" note, which names the years.
+    """
+    s = row.get("span") or {}
+    if s.get("kind") == "month":
+        return True
+    for key in ("start", "end"):
+        spec = s.get(key)
+        if isinstance(spec, dict) and "rule" in spec:
+            return False
+    return True
+
+
+def span_month_days(row):
+    """The (month, day) keys a FIXED span covers, in any year.
+
+    Walked in a leap year so a span running through February covers Feb 29,
+    which has a perennial page like every other date. Returns [] rather than
+    raising if the span does not resolve or runs improbably long: a data
+    problem must not take a whole build down.
+    """
+    s = row.get("span") or {}
+    ref = 2028  # a leap year, so Feb 29 is inside a February span
+    try:
+        if s.get("kind") == "month":
+            m = s["month"]
+            start = datetime.date(ref, m, 1)
+            nxt = (datetime.date(ref + 1, 1, 1) if m == 12
+                   else datetime.date(ref, m + 1, 1))
+            end = nxt - datetime.timedelta(days=1)
+        else:
+            start, end = span_for_year(row, ref, by_slug=None, memo={})
+    except (ValueError, RuntimeError, KeyError):
+        return []
+    if (end - start).days > 366:
+        return []
+    out, d = [], start
+    while d <= end:
+        out.append((d.month, d.day))
+        d += datetime.timedelta(days=1)
+    return out
+
+
 # ---------------------------------------------------------------------------
 # Rendering
 # ---------------------------------------------------------------------------
@@ -2516,6 +2585,97 @@ def span_days_html(row, members):
             f'<ul class="list-side">{lis}</ul>')
 
 
+def span_day_tag(row):
+    """The Week / Month / Season chip a span carries in a day's table."""
+    return f'<span class="tg tg-span">{esc_text(span_label(row))}</span>'
+
+
+def span_obs_row(row, index):
+    """A span that STARTS on this date, as a row of that day's table (E8c).
+
+    A sibling of obs_row() rather than a branch inside it: obs_row() also runs
+    in the home page's inline script and its bytes must not move (see the note
+    at the top of templates/index.html).
+
+    No Add-to-calendar button, and no data-d / data-y for one to read:
+    /js/site.js builds a one-day event out of those, which is wrong for a
+    month -- the same reason E8b leaves the button off a span page. The
+    downloadable .ics on the span's own page is the correct one.
+
+    `index` is 0-based and continues the day rows' numbering. Span rows are
+    appended after them, so a span can never be row one -- which is how
+    "Order never makes a span the hero" holds by construction rather than by
+    assertion.
+    """
+    name, slug = row["name"], row["slug"]
+    actions = (
+        row_button("copy", f"Copy link to {name}", "link")
+        + row_button("share", f"Share {name}", "share", " sh")
+    )
+    return (
+        f'<tr class="span" data-u="/holiday/{slug}/" data-n="{esc_attr(name)}">'
+        f'<td class="n mono">{index + 1:02d}</td>'
+        f'<td class="nm"><a href="/holiday/{slug}/">{esc_attr(name)}</a>'
+        f'{span_day_tag(row)}</td>'
+        f'<td class="cat">{cat_pill(row["category"])}</td>'
+        f'<td class="act">{actions}</td></tr>'
+    )
+
+
+def span_side_html(date, running):
+    """The dated page's "This week & this month" block (E8c).
+
+    The spans that are running on this date but did not start on it. They are
+    deliberately not in the table and not in the hero count: a month is not
+    one of the things that happen on the 12th, but a reader on the 12th still
+    wants to know it is Day 12 of it. `running` is [(row, start, end), ...].
+    """
+    if not running:
+        return ""
+    out = []
+    for row, start, end in running:
+        day_n = (date - start).days + 1
+        out.append(
+            f'<a href="/holiday/{row["slug"]}/">'
+            f'<span class="d mono">Day {day_n}</span>'
+            f'<b>{esc_attr(row["name"])}</b></a>'
+        )
+    return ('<h2>This week &amp; this month</h2>'
+            f'<div class="wk">{"".join(out)}</div>')
+
+
+def perennial_spans_html(spans):
+    """The perennial page's side block: the fixed-date spans covering this
+    month-day in every year (E8c).
+
+    Only fixed spans reach here. A rule-dated span covers this date in some
+    years and not others, which is what perennial_moves_html() says, with the
+    years named. `spans` is a list of span rows.
+    """
+    if not spans:
+        return ""
+    out = "".join(
+        f'<a href="/holiday/{r["slug"]}/">'
+        f'<span class="d mono">{esc_text(span_label(r))}</span>'
+        f'<b>{esc_attr(r["name"])}</b></a>'
+        for r in spans
+    )
+    return f'<h2>Months &amp; weeks</h2><div class="wk">{out}</div>'
+
+
+def span_group_label(spans):
+    """"Awareness months", "Awareness months and weeks" -- names only the
+    kinds actually present, so a category page never advertises a shape it
+    does not list."""
+    words = (("Month", "months"), ("Week", "weeks"), ("Range", "seasons"))
+    present = [
+        word for key, word in words
+        if any(((r.get("span") or {}).get("label") or "Range") == key
+               for r in spans)
+    ]
+    return "Awareness " + join_names(present)
+
+
 def span_cal_links_html(row, occurrence_count):
     """The "Add to your calendar" line on a span page.
 
@@ -2834,7 +2994,7 @@ def people_block_html(people, month, day, limit, full_page=False):
 
 def render_day_page(date, items, prev_date, next_date, template, by_slug, memo,
                     chrome, day_index, published_days, people=None, occasions=(),
-                    card_url=None):
+                    card_url=None, spans_start=(), spans_running=()):
     """Render one permanent /day/YYYY-MM-DD/ page.
 
     `occasions` is any submitted paid listing claiming this date (E6). They
@@ -2844,8 +3004,18 @@ def render_day_page(date, items, prev_date, next_date, template, by_slug, memo,
 
     `card_url` is this date's share card (E7) when cards are being generated
     this run; without one the page keeps the lead observance's stock category
-    hero as its og:image, exactly as before."""
-    n = len(items)
+    hero as its og:image, exactly as before.
+
+    `spans_start` are the awareness spans beginning on this date and
+    `spans_running` (as [(row, start, end), ...]) the ones already under way
+    (E8c). A starting span is a row of the main table and counts as one of the
+    day's observances; a continuing one is in the side block only and counts
+    for nothing -- a month is not one of the things that happen on the 12th.
+    Span rows are appended after the day rows, so `Order` can never make a
+    span the hero. Both default to empty, which reproduces the pre-E8c page
+    byte for byte."""
+    listed = list(items) + list(spans_start)
+    n = len(listed)
     lead = items[0]
     hero_rel = f"/images/hero/{lead['category']}.jpg"
     path = day_path(date)
@@ -2853,6 +3023,7 @@ def render_day_page(date, items, prev_date, next_date, template, by_slug, memo,
     iso = date.isoformat()
 
     rows = [obs_row(h, i, iso) for i, h in enumerate(items)]
+    rows += [span_obs_row(r, len(items) + j) for j, r in enumerate(spans_start)]
 
     # A rectangle partway down a long list is the conventional (and
     # highest-viewability) in-content position for a list page. Split the
@@ -2870,7 +3041,7 @@ def render_day_page(date, items, prev_date, next_date, template, by_slug, memo,
     else:
         list_block = f'<table class="obs">{OBS_THEAD}<tbody>{"".join(rows)}</tbody></table>'
 
-    preview = join_names([h["name"] for h in items[:3]])
+    preview = join_names([h["name"] for h in listed[:3]])
     description = (
         f"{n} national and international {plural(n, 'holiday')} and observances "
         f"fall on {weekday_long_date(date)}, including {preview}."
@@ -2890,7 +3061,7 @@ def render_day_page(date, items, prev_date, next_date, template, by_slug, memo,
                 "name": h["name"],
                 "url": f"{SITE_BASE_URL}/holiday/{h['slug']}/",
             }
-            for i, h in enumerate(items)
+            for i, h in enumerate(listed)
         ],
     }
     ld_json = json.dumps(ld, ensure_ascii=False).replace("</", "<\\/")
@@ -2935,7 +3106,7 @@ def render_day_page(date, items, prev_date, next_date, template, by_slug, memo,
         # resolve a site-relative one.
         "HERO_IMAGE_ABS": card_url or f"{SITE_BASE_URL}{hero_rel}",
         "HEADLINE": esc_attr(share_title),
-        "HERO_META": hero_day_meta(items, n),
+        "HERO_META": hero_day_meta(listed, n),
         **hero_date_values(date),
         "INTRO": (
             f"{n} national, international, and world {plural(n, 'observance')} "
@@ -2957,6 +3128,7 @@ def render_day_page(date, items, prev_date, next_date, template, by_slug, memo,
         "SHARE_TEXT": esc_attr(share_text),
         "SHARE_LINKS": share_links(path, share_title),
         "WEEK_LIST": week_list_html(date, day_index, published_days),
+        "SPAN_SIDE": span_side_html(date, spans_running),
         # The dated page's two upward links, both derived from the date alone
         # so a past dated page still regenerates byte-identically: the
         # perennial page for this month-day, and the index of this year's
@@ -3053,7 +3225,7 @@ def perennial_nearby_html(key, month_days, perennial_index):
     return "".join(out)
 
 
-def perennial_moves_html(label, floating):
+def perennial_moves_html(label, floating, span_moves=()):
     """The "lands here in some years" note.
 
     Each entry names the years inside the window, which is the honest form: a
@@ -3061,18 +3233,30 @@ def perennial_moves_html(label, floating):
     on October 8 in 2026 and 2032. Naming the years is also what keeps this
     page from claiming something the dated pages contradict.
     """
-    if not floating:
-        return ""
-    lines = [
-        f"<p>These are set by a rule rather than a fixed date, so they only land "
-        f"on {esc_attr(label)} in some years.</p>"
-    ]
-    for h, years in floating:
+    lines = []
+    if floating:
+        lines.append(
+            f"<p>These are set by a rule rather than a fixed date, so they only land "
+            f"on {esc_attr(label)} in some years.</p>"
+        )
+        for h, years in floating:
+            yrs = join_names([str(y) for y in years])
+            lines.append(
+                f'<p><a href="/holiday/{h["slug"]}/">{esc_attr(h["name"])}</a> &mdash; '
+                f'{yrs}</p>'
+            )
+    # Rule-dated spans (E8c). A fixed span covers this date every year and is
+    # in the side block instead; one set by a rule covers it only in the years
+    # named here, which is the same honesty the paragraph above applies to
+    # rule-dated days.
+    for row, years in span_moves:
         yrs = join_names([str(y) for y in years])
         lines.append(
-            f'<p><a href="/holiday/{h["slug"]}/">{esc_attr(h["name"])}</a> &mdash; '
-            f'{yrs}</p>'
+            f'<p><a href="/holiday/{row["slug"]}/">{esc_attr(row["name"])}</a> '
+            f'&mdash; covers {esc_attr(label)} in {yrs}</p>'
         )
+    if not lines:
+        return ""
     return f'<div class="moveable-note">{"".join(lines)}</div>'
 
 
@@ -3288,7 +3472,7 @@ def year_index_html(year, dates, day_index, years, gaps):
 
 def render_perennial_page(key, bucket, prev_key, next_key, template, chrome,
                           month_days, perennial_index, dated, today, people=None,
-                          occasions=(), card_url=None):
+                          occasions=(), card_url=None, spans=(), span_moves=()):
     """Render one permanent /<month>-<day>/ page.
 
     `occasions` is the submitted paid listings that recur on this month-day
@@ -3296,7 +3480,15 @@ def render_perennial_page(key, bucket, prev_key, next_key, template, chrome,
     on the dated pages: own block, below everything, never in the table.
 
     `card_url` is this date's share card (E7) when cards are being generated
-    this run; without one the page keeps its stock category hero."""
+    this run; without one the page keeps its stock category hero.
+
+    `spans` are the fixed-date awareness spans that cover this month-day in
+    every year and `span_moves` the rule-dated ones that cover it only in
+    some, as [(row, [years]), ...] (E8c). The first go in the side block, the
+    second into the existing "moves" note beside the rule-dated days. Neither
+    enters the table, the hero count or the ItemList: this page answers what
+    falls on a date, and a month is not on a date. Both default to empty,
+    which reproduces the pre-E8c page byte for byte."""
     month, day = key
     label = month_day_label(month, day)
     path = perennial_path(month, day)
@@ -3440,7 +3632,7 @@ def render_perennial_page(key, bucket, prev_key, next_key, template, chrome,
         "HERO_DAY": str(day),
         "INTRO": intro,
         "LIST_BLOCK": list_block,
-        "MOVES_NOTE": perennial_moves_html(label, floating),
+        "MOVES_NOTE": perennial_moves_html(label, floating, span_moves),
         "PEOPLE_BLOCK": people_block_html(
             people, month, day, PEOPLE_PERENNIAL_LIMIT, full_page=True
         ),
@@ -3454,6 +3646,7 @@ def render_perennial_page(key, bucket, prev_key, next_key, template, chrome,
         "SHARE_TEXT": esc_attr(share_text),
         "SHARE_LINKS": share_links(path, share_title),
         "NEARBY": perennial_nearby_html(key, month_days, perennial_index),
+        "SPAN_SIDE": perennial_spans_html(spans),
         **chrome,
     })
 
@@ -3681,6 +3874,81 @@ def generate(holidays, today, site_dir, dry_run=False, templates_dir=None,
     day_dates = [d for d in sorted(day_index) if d >= DAY_ARCHIVE_START]
     published_days = set(day_dates)
 
+    # ---- spans on the pages readers browse (E8c) ----
+    #
+    # Worked out here, before a single page is written, because four page
+    # types read it and the calendar feeds read the same enumeration further
+    # down. E8b gave every span a page of its own and nothing that linked to
+    # it; this index is what puts spans back on the dated, perennial and
+    # category pages. Span rows still never enter `holidays`, `by_slug`,
+    # `occurrences` or `day_index`, so with no span rows in holidays.json
+    # every structure below is empty and every file this script writes is
+    # byte-identical to a build from before E8.
+    span_memo = {}       # kept apart from `memo`: no span date reaches a day
+    span_all = {}        # slug -> [(start, end), ...], the widest window used
+    span_starts = {}     # date -> [span row, ...]        starts that day
+    span_running = {}    # date -> [(row, start, end), ...] continues that day
+    span_md_fixed = {}   # (month, day) -> [span row, ...]   covers it always
+    span_md_moves = {}   # (month, day) -> [(row, [years]), ...] some years
+    span_order = []      # span slugs, by name: the order they render in
+    spans_in_category = {}  # category -> [span row, ...]
+    if SPANS_RENDER and span_occurrences:
+        span_order = sorted(
+            span_occurrences,
+            key=lambda s: (spans_by_slug[s]["name"].lower(), s),
+        )
+        # One year back so a span that began last year and still runs into the
+        # archive is found, and PERENNIAL_YEARS forward so the feeds and the
+        # perennial pages cover the same ground. Two years back because the
+        # dated archive can open before today.
+        years = range(today.year - 2, today.year + PERENNIAL_YEARS)
+        for slug in span_order:
+            span_all[slug] = span_windows(
+                spans_by_slug[slug], by_slug, span_memo, years)
+
+        # Dated pages. A span is listed in the main table on its start day
+        # only, and in the side block on every other day it runs -- decision 3
+        # of the E8 plan, so a month is never one of thirty days' observances.
+        lo, hi = min(DAY_ARCHIVE_START, today), day_end
+        for slug in span_order:
+            row = spans_by_slug[slug]
+            for start, end in span_all[slug]:
+                if end < lo or start > hi:
+                    continue
+                d = max(start, lo)
+                last = min(end, hi)
+                while d <= last:
+                    if d == start:
+                        span_starts.setdefault(d, []).append(row)
+                    else:
+                        span_running.setdefault(d, []).append((row, start, end))
+                    d += datetime.timedelta(days=1)
+
+        # Perennial pages. A fixed span covers the same month-days in every
+        # year, so it goes in the side block; a rule-dated one covers them
+        # only in the years named in the existing "moves" note.
+        for slug in span_order:
+            row = spans_by_slug[slug]
+            if span_is_fixed(row):
+                for md in span_month_days(row):
+                    span_md_fixed.setdefault(md, []).append(row)
+                continue
+            by_md = {}
+            for start, end in span_all[slug]:
+                d = start
+                while d <= end:
+                    if today.year <= d.year < today.year + PERENNIAL_YEARS:
+                        by_md.setdefault((d.month, d.day), set()).add(d.year)
+                    d += datetime.timedelta(days=1)
+            for md, yrs in by_md.items():
+                span_md_moves.setdefault(md, []).append((row, sorted(yrs)))
+
+        # Category pages: spans in their own group at the top of the one
+        # category they belong to.
+        for slug in span_order:
+            row = spans_by_slug[slug]
+            spans_in_category.setdefault(row["category"], []).append(row)
+
     versions = asset_versions(site_dir)
     chromes = {k: chrome_for(templates_dir, k, versions) for k in (None,) + NAV_KEYS}
 
@@ -3756,13 +4024,14 @@ def generate(holidays, today, site_dir, dry_run=False, templates_dir=None,
         )
 
     search_rows = [h for h in holidays if has_page(h)]
-    # The count /about/ and /categories/ advertise stays the number of
-    # single-day observances, which is what their per-category lists add up
-    # to. Spans get pages and search entries now; they join the category
-    # pages, and these totals, in E8c.
+    # The count /about/ and /categories/ advertise is every observance with a
+    # page, spans included (E8c). It has to be, now that the per-category
+    # lists below include them: a reader can add the category counts up on
+    # /categories/ and see the total they make.
     day_page_total = len(search_rows)
     if SPANS_RENDER:
         search_rows += [spans_by_slug[s] for s in span_occurrences]
+    page_total = len(search_rows)
     search_index = [[h["name"], h["slug"]]
                     for h in sorted(search_rows, key=lambda h: h["slug"])]
     search_changed, _ = write_if_changed(
@@ -3814,6 +4083,8 @@ def generate(holidays, today, site_dir, dry_run=False, templates_dir=None,
             chromes["CALENDAR"], day_index, published_days, people=people,
             occasions=occ_by_date.get(d, ()),
             card_url=f"{SITE_BASE_URL}{day_card}" if card_on else None,
+            spans_start=span_starts.get(d, ()),
+            spans_running=span_running.get(d, ()),
         )
         page_dir = os.path.join(site_dir, "day", d.isoformat())
         page_path = os.path.join(page_dir, "index.html")
@@ -3869,7 +4140,9 @@ def generate(holidays, today, site_dir, dry_run=False, templates_dir=None,
     for i, key in enumerate(perennial_mds):
         bucket = perennial_index[key]
         path = perennial_path(*key)
-        if not bucket["annual"] and not bucket["floating"] and not PERENNIAL_EMPTY_PAGES:
+        if (not bucket["annual"] and not bucket["floating"]
+                and not span_md_fixed.get(key) and not span_md_moves.get(key)
+                and not PERENNIAL_EMPTY_PAGES):
             perennial_diffs["skipped"].append(path)
             continue
         prev_key = perennial_mds[(i - 1) % len(perennial_mds)]
@@ -3880,6 +4153,8 @@ def generate(holidays, today, site_dir, dry_run=False, templates_dir=None,
             people=people, occasions=occ_by_md.get(key, ()),
             card_url=(f"{SITE_BASE_URL}{card_rel_for(path)}"
                       if card_on else None),
+            spans=span_md_fixed.get(key, ()),
+            span_moves=span_md_moves.get(key, ()),
         )
         changed, created = write_if_changed(
             os.path.join(site_dir, path.strip("/"), "index.html"), html, dry_run
@@ -3953,7 +4228,6 @@ def generate(holidays, today, site_dir, dry_run=False, templates_dir=None,
     span_diffs = {"created": [], "changed": [], "unchanged": [], "skipped": []}
     span_feed = {}     # slug -> [(start, end), ...] inside the feed window
     span_members = {}  # span slug -> [(day row, its next date), ...]
-    span_memo = {}     # kept apart from `memo`: no span date may reach a day
     if SPANS_RENDER and span_occurrences:
         for h in holidays:
             for parent in h.get("part_of") or ():
@@ -3979,17 +4253,14 @@ def generate(holidays, today, site_dir, dry_run=False, templates_dir=None,
         # subscriber and a date page can never disagree. A span whose rule
         # runs out part way through contributes fewer occurrences rather than
         # an extrapolated one -- the rule E5 already follows for lookup tables.
+        # Sliced out of the single enumeration built above (E8c) rather than
+        # re-derived here, which is what keeps the feeds and the date pages
+        # reading off one set of dates.
         for slug in sorted(span_occurrences):
-            row = spans_by_slug[slug]
-            occs = []
-            for year in range(today.year - 1, today.year + PERENNIAL_YEARS):
-                try:
-                    pair = span_for_year(row, year, by_slug, span_memo)
-                except (ValueError, RuntimeError, KeyError):
-                    continue
-                if pair[1] >= today and pair not in occs:
-                    occs.append(pair)
-            span_feed[slug] = sorted(occs)
+            span_feed[slug] = [
+                pair for pair in span_all.get(slug, ())
+                if pair[1] >= today and pair[0].year >= today.year - 1
+            ]
 
         for slug in sorted(span_occurrences):
             row = spans_by_slug[slug]
@@ -4037,7 +4308,13 @@ def generate(holidays, today, site_dir, dry_run=False, templates_dir=None,
     for h in holidays:
         if has_page(h):
             by_category.setdefault(h["category"], []).append(h)
-    category_counts = {c: len(v) for c, v in by_category.items()}
+    # A category's count is what its page lists, which from E8c includes its
+    # spans. A span whose category has no day rows has no page to join; the
+    # feed block below already reports that as a span problem.
+    category_counts = {
+        c: len(v) + len(spans_in_category.get(c, ()))
+        for c, v in by_category.items()
+    }
     simple_pages = {}  # site path -> html
 
     # ---- /holidays/<year>/ year indexes (E3, fourth bullet) ----
@@ -4105,7 +4382,7 @@ def generate(holidays, today, site_dir, dry_run=False, templates_dir=None,
             "world holidays and observances, with a page for every one."
         ),
         path="/about/", headline="About Today Celebrates",
-        body=render_about_body(day_page_total, len(category_counts)),
+        body=render_about_body(page_total, len(category_counts)),
         side=category_side_html(category_counts),
         crumbs=crumbs_html(("About", None)),
     )
@@ -4119,7 +4396,7 @@ def generate(holidays, today, site_dir, dry_run=False, templates_dir=None,
         page_template, chromes["CATEGORIES"],
         title="Holiday Categories | Today Celebrates",
         description=(
-            f"Browse {day_page_total:,} holidays and observances by category: "
+            f"Browse {page_total:,} holidays and observances by category: "
             f"food, community, nature, health, music and more."
         ),
         path="/categories/", headline="Browse by category",
@@ -4142,19 +4419,52 @@ def generate(holidays, today, site_dir, dry_run=False, templates_dir=None,
                 f"{when}</a></li>"
             )
         title = cat_title(c)
+        # Spans in their own group above the A-to-Z list (E8c), each with the
+        # dates of the occurrence its own page is showing. Interleaving them
+        # would put a month between two days and tell the reader they are the
+        # same kind of thing. With no spans in this category the body, intro
+        # and description below are byte-identical to the pre-E8c page.
+        cat_spans = list(spans_in_category.get(c, ()))
+        total = len(members) + len(cat_spans)
+        if cat_spans:
+            span_lis = "".join(
+                f'<li><a href="/holiday/{r["slug"]}/">'
+                f'<span>{esc_attr(r["name"])}</span>'
+                f'<span class="mono">'
+                f'{esc_text(span_date_line(r, *span_occurrences[r["slug"]]))}'
+                f'</span></a></li>'
+                for r in cat_spans
+            )
+            group = (
+                f'<h2>{esc_text(span_group_label(cat_spans))}</h2>'
+                f'<ul class="cat-list">{span_lis}</ul>'
+                f'<h2>Single-day observances</h2>'
+            )
+            intro = (
+                f'<p class="intro">{total} observances in this category: '
+                f'{len(cat_spans)} that {plural(len(cat_spans), "runs", "run")} '
+                f'for more than a day, then {len(members)} single-day '
+                f'observances A to Z, with the date each one next falls on.</p>'
+            )
+        else:
+            group = ""
+            intro = (
+                f'<p class="intro">{len(members)} observances in this category, A to Z, '
+                f"with the date each one next falls on.</p>"
+            )
         simple_pages[f"/category/{c}/"] = render_simple_page(
             page_template, chromes["CATEGORIES"],
             title=f"{title} Holidays and Observances | Today Celebrates",
             description=(
-                f"{len(members)} {title.lower()} holidays and observances, with the "
+                f"{total} {title.lower()} holidays and observances, with the "
                 f"date each one next falls on."
             ),
             path=f"/category/{c}/", headline=f"{title} holidays and observances",
             body=(
-                f'<p class="intro">{len(members)} observances in this category, A to Z, '
-                f"with the date each one next falls on.</p>"
+                intro
                 + cal_feed_links_html(f"{title.lower()} observances",
-                                      f"/category/{c}/calendar.ics", len(members))
+                                      f"/category/{c}/calendar.ics", total)
+                + group
                 + f'<ul class="cat-list">{"".join(lis)}</ul>'
             ),
             side=category_side_html(category_counts, current=c),
@@ -4468,6 +4778,11 @@ def generate(holidays, today, site_dir, dry_run=False, templates_dir=None,
         "span_problems": span_problems,
         "span_pages": span_diffs,
         "span_feed_events": sum(len(v) for v in span_events.values()),
+        "span_day_starts": sum(len(v) for v in span_starts.values()),
+        "span_day_running": sum(len(v) for v in span_running.values()),
+        "span_perennial_fixed": sum(len(v) for v in span_md_fixed.values()),
+        "span_perennial_moves": sum(len(v) for v in span_md_moves.values()),
+        "span_categories": {c: len(v) for c, v in sorted(spans_in_category.items())},
         "occurrences": {slug: d.isoformat() for slug, d in occurrences.items()},
     }
 
