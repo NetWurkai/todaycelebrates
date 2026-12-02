@@ -6681,8 +6681,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-mousse-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261201
+DTSTART;VALUE=DATE:20271130
+DTEND;VALUE=DATE:20271201
 SUMMARY:National Mousse Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:National Mousse Day falls on November 30 and marks a dessert de
@@ -7390,14 +7390,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-peppermint-bark-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
 SUMMARY:National Peppermint Bark Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:National Peppermint Bark Day is a food-focused observance celeb
- rated across the United States on December 1\, giving fans of the dish or 
- ingredient an excuse to seek it out and share it with others.\n\nhttps://t
- odaycelebrates.com/holiday/national-peppermint-bark-day/
+DESCRIPTION:National Peppermint Bark Day is marked on December 1. The confe
+ ction has a firmly documented commercial origin: Williams Sonoma's test ki
+ tchen settled on the recipe in 1998\, after twenty rounds of trials. The d
+ ay does not. The company that calls itself the originator of the peppermin
+ t bark trend celebrates the occasion annually without anywhere claiming to
+  have created it\, and no other organization claims it either.\n\nhttps://
+ todaycelebrates.com/holiday/national-peppermint-bark-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-peppermint-bark-
  day/
 CATEGORIES:Food
@@ -7464,8 +7467,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-pie-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
 SUMMARY:National Pie Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:National Pie Day is a food-focused observance celebrated across

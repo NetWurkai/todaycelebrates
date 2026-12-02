@@ -8448,13 +8448,18 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-christmas-lights-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
 SUMMARY:National Christmas Lights Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:National Christmas Lights Day\, observed on December 1\, is a l
- ighthearted holiday celebrated across the United States.\n\nhttps://todayc
- elebrates.com/holiday/national-christmas-lights-day/
+DESCRIPTION:National Christmas Lights Day falls on December 1 and works in 
+ practice as an unofficial starting gun for the season's displays. Who name
+ d it\, and when\, is not documented by any source this site accepts: it ap
+ pears only on holiday-listing sites\, with no founding organization\, proc
+ lamation or agency behind it. What is documented is the technology underne
+ ath it\, which begins with one of Thomas Edison's associates hand-wiring e
+ ighty bulbs onto a tree in a Manhattan townhouse.\n\nhttps://todaycelebrat
+ es.com/holiday/national-christmas-lights-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-christmas-lights
  -day/
 CATEGORIES:Celebration
@@ -10082,8 +10087,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-mason-jar-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261201
+DTSTART;VALUE=DATE:20271130
+DTEND;VALUE=DATE:20271201
 SUMMARY:National Mason Jar Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:National Mason Jar Day falls on November 30\, the date embossed
@@ -10726,8 +10731,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-personal-space-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261201
+DTSTART;VALUE=DATE:20271130
+DTEND;VALUE=DATE:20271201
 SUMMARY:National Personal Space Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:National Personal Space Day\, observed on November 30\, is a li
@@ -12865,8 +12870,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:perpetual-youth-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261201
+DTSTART;VALUE=DATE:20271130
+DTEND;VALUE=DATE:20271201
 SUMMARY:Perpetual Youth Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:Perpetual Youth Day\, observed on November 30\, is a lightheart
@@ -13439,8 +13444,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rosa-parks-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
 SUMMARY:Rosa Parks Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:Rosa Parks Day\, observed on December 1\, is a lighthearted hol

@@ -212,8 +212,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:computer-security-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261201
+DTSTART;VALUE=DATE:20271130
+DTEND;VALUE=DATE:20271201
 SUMMARY:Computer Security Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:Computer Security Day falls on November 30 and has no documente
@@ -241,25 +241,6 @@ DESCRIPTION:Crowdfunding Day\, observed on March 14\, celebrates a piece of
  the United States.\n\nhttps://todaycelebrates.com/holiday/crowdfunding-day
  /
 URL;VALUE=URI:https://todaycelebrates.com/holiday/crowdfunding-day/
-CATEGORIES:Tech
-TRANSP:TRANSPARENT
-CLASS:PUBLIC
-SEQUENCE:0
-END:VEVENT
-BEGIN:VEVENT
-UID:cyber-monday-20261130@todaycelebrates.com
-DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261201
-SUMMARY:Cyber Monday
-DESCRIPTION:Cyber Monday is the Monday after Thanksgiving\, and unlike most
-  days on this calendar it has a documented birth date and a traceable moti
- ve. It was invented in November 2005 by Shop.org\, the online-retail arm o
- f the National Retail Federation\, to give internet stores their own answe
- r to Black Friday. Shop.org's own executive director conceded at the time 
- that it was not actually the biggest online shopping day of the year.\n\nh
- ttps://todaycelebrates.com/holiday/cyber-monday/
-URL;VALUE=URI:https://todaycelebrates.com/holiday/cyber-monday/
 CATEGORIES:Tech
 TRANSP:TRANSPARENT
 CLASS:PUBLIC

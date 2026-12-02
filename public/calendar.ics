@@ -6263,8 +6263,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:computer-security-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261201
+DTSTART;VALUE=DATE:20271130
+DTEND;VALUE=DATE:20271201
 SUMMARY:Computer Security Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:Computer Security Day falls on November 30 and has no documente
@@ -6635,25 +6635,6 @@ DESCRIPTION:Customer Service Day\, observed on January 17\, encourages peop
  /
 URL;VALUE=URI:https://todaycelebrates.com/holiday/customer-service-day/
 CATEGORIES:Community
-TRANSP:TRANSPARENT
-CLASS:PUBLIC
-SEQUENCE:0
-END:VEVENT
-BEGIN:VEVENT
-UID:cyber-monday-20261130@todaycelebrates.com
-DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261201
-SUMMARY:Cyber Monday
-DESCRIPTION:Cyber Monday is the Monday after Thanksgiving\, and unlike most
-  days on this calendar it has a documented birth date and a traceable moti
- ve. It was invented in November 2005 by Shop.org\, the online-retail arm o
- f the National Retail Federation\, to give internet stores their own answe
- r to Black Friday. Shop.org's own executive director conceded at the time 
- that it was not actually the biggest online shopping day of the year.\n\nh
- ttps://todaycelebrates.com/holiday/cyber-monday/
-URL;VALUE=URI:https://todaycelebrates.com/holiday/cyber-monday/
-CATEGORIES:Tech
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 SEQUENCE:0
@@ -10880,29 +10861,18 @@ CLASS:PUBLIC
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
-UID:givingtuesday-20261201@todaycelebrates.com
-DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:GivingTuesday
-DESCRIPTION:GivingTuesday\, observed on December 1\, encourages people acro
- ss the United States to pause and recognize the people and causes behind t
- he day.\n\nhttps://todaycelebrates.com/holiday/givingtuesday/
-URL;VALUE=URI:https://todaycelebrates.com/holiday/givingtuesday/
-CATEGORIES:Community
-TRANSP:TRANSPARENT
-CLASS:PUBLIC
-SEQUENCE:0
-END:VEVENT
-BEGIN:VEVENT
 UID:givingtuesday-20271130@todaycelebrates.com
 DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20271130
 DTEND;VALUE=DATE:20271201
 SUMMARY:GivingTuesday
-DESCRIPTION:GivingTuesday\, observed on December 1\, encourages people acro
- ss the United States to pause and recognize the people and causes behind t
- he day.\n\nhttps://todaycelebrates.com/holiday/givingtuesday/
+DESCRIPTION:GivingTuesday falls on the Tuesday after Thanksgiving\, which i
+ n 2026 is December 1. It was built in 2012 by a small team at a New York c
+ ultural institution who wanted to know what would happen if the branding d
+ iscipline behind Black Friday were pointed at charitable giving instead. T
+ he answer turned out to be large enough that the project outgrew its paren
+ t organization and became an independent nonprofit seven years later.\n\nh
+ ttps://todaycelebrates.com/holiday/givingtuesday/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/givingtuesday/
 CATEGORIES:Community
 TRANSP:TRANSPARENT
@@ -10915,9 +10885,13 @@ DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20281128
 DTEND;VALUE=DATE:20281129
 SUMMARY:GivingTuesday
-DESCRIPTION:GivingTuesday\, observed on December 1\, encourages people acro
- ss the United States to pause and recognize the people and causes behind t
- he day.\n\nhttps://todaycelebrates.com/holiday/givingtuesday/
+DESCRIPTION:GivingTuesday falls on the Tuesday after Thanksgiving\, which i
+ n 2026 is December 1. It was built in 2012 by a small team at a New York c
+ ultural institution who wanted to know what would happen if the branding d
+ iscipline behind Black Friday were pointed at charitable giving instead. T
+ he answer turned out to be large enough that the project outgrew its paren
+ t organization and became an independent nonprofit seven years later.\n\nh
+ ttps://todaycelebrates.com/holiday/givingtuesday/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/givingtuesday/
 CATEGORIES:Community
 TRANSP:TRANSPARENT
@@ -10930,9 +10904,13 @@ DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20291127
 DTEND;VALUE=DATE:20291128
 SUMMARY:GivingTuesday
-DESCRIPTION:GivingTuesday\, observed on December 1\, encourages people acro
- ss the United States to pause and recognize the people and causes behind t
- he day.\n\nhttps://todaycelebrates.com/holiday/givingtuesday/
+DESCRIPTION:GivingTuesday falls on the Tuesday after Thanksgiving\, which i
+ n 2026 is December 1. It was built in 2012 by a small team at a New York c
+ ultural institution who wanted to know what would happen if the branding d
+ iscipline behind Black Friday were pointed at charitable giving instead. T
+ he answer turned out to be large enough that the project outgrew its paren
+ t organization and became an independent nonprofit seven years later.\n\nh
+ ttps://todaycelebrates.com/holiday/givingtuesday/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/givingtuesday/
 CATEGORIES:Community
 TRANSP:TRANSPARENT
@@ -10945,9 +10923,13 @@ DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20301203
 DTEND;VALUE=DATE:20301204
 SUMMARY:GivingTuesday
-DESCRIPTION:GivingTuesday\, observed on December 1\, encourages people acro
- ss the United States to pause and recognize the people and causes behind t
- he day.\n\nhttps://todaycelebrates.com/holiday/givingtuesday/
+DESCRIPTION:GivingTuesday falls on the Tuesday after Thanksgiving\, which i
+ n 2026 is December 1. It was built in 2012 by a small team at a New York c
+ ultural institution who wanted to know what would happen if the branding d
+ iscipline behind Black Friday were pointed at charitable giving instead. T
+ he answer turned out to be large enough that the project outgrew its paren
+ t organization and became an independent nonprofit seven years later.\n\nh
+ ttps://todaycelebrates.com/holiday/givingtuesday/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/givingtuesday/
 CATEGORIES:Community
 TRANSP:TRANSPARENT
@@ -10960,9 +10942,13 @@ DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20311202
 DTEND;VALUE=DATE:20311203
 SUMMARY:GivingTuesday
-DESCRIPTION:GivingTuesday\, observed on December 1\, encourages people acro
- ss the United States to pause and recognize the people and causes behind t
- he day.\n\nhttps://todaycelebrates.com/holiday/givingtuesday/
+DESCRIPTION:GivingTuesday falls on the Tuesday after Thanksgiving\, which i
+ n 2026 is December 1. It was built in 2012 by a small team at a New York c
+ ultural institution who wanted to know what would happen if the branding d
+ iscipline behind Black Friday were pointed at charitable giving instead. T
+ he answer turned out to be large enough that the project outgrew its paren
+ t organization and became an independent nonprofit seven years later.\n\nh
+ ttps://todaycelebrates.com/holiday/givingtuesday/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/givingtuesday/
 CATEGORIES:Community
 TRANSP:TRANSPARENT
@@ -10975,9 +10961,13 @@ DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20321130
 DTEND;VALUE=DATE:20321201
 SUMMARY:GivingTuesday
-DESCRIPTION:GivingTuesday\, observed on December 1\, encourages people acro
- ss the United States to pause and recognize the people and causes behind t
- he day.\n\nhttps://todaycelebrates.com/holiday/givingtuesday/
+DESCRIPTION:GivingTuesday falls on the Tuesday after Thanksgiving\, which i
+ n 2026 is December 1. It was built in 2012 by a small team at a New York c
+ ultural institution who wanted to know what would happen if the branding d
+ iscipline behind Black Friday were pointed at charitable giving instead. T
+ he answer turned out to be large enough that the project outgrew its paren
+ t organization and became an independent nonprofit seven years later.\n\nh
+ ttps://todaycelebrates.com/holiday/givingtuesday/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/givingtuesday/
 CATEGORIES:Community
 TRANSP:TRANSPARENT
@@ -10990,9 +10980,13 @@ DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20331129
 DTEND;VALUE=DATE:20331130
 SUMMARY:GivingTuesday
-DESCRIPTION:GivingTuesday\, observed on December 1\, encourages people acro
- ss the United States to pause and recognize the people and causes behind t
- he day.\n\nhttps://todaycelebrates.com/holiday/givingtuesday/
+DESCRIPTION:GivingTuesday falls on the Tuesday after Thanksgiving\, which i
+ n 2026 is December 1. It was built in 2012 by a small team at a New York c
+ ultural institution who wanted to know what would happen if the branding d
+ iscipline behind Black Friday were pointed at charitable giving instead. T
+ he answer turned out to be large enough that the project outgrew its paren
+ t organization and became an independent nonprofit seven years later.\n\nh
+ ttps://todaycelebrates.com/holiday/givingtuesday/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/givingtuesday/
 CATEGORIES:Community
 TRANSP:TRANSPARENT
@@ -11005,9 +10999,13 @@ DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20341128
 DTEND;VALUE=DATE:20341129
 SUMMARY:GivingTuesday
-DESCRIPTION:GivingTuesday\, observed on December 1\, encourages people acro
- ss the United States to pause and recognize the people and causes behind t
- he day.\n\nhttps://todaycelebrates.com/holiday/givingtuesday/
+DESCRIPTION:GivingTuesday falls on the Tuesday after Thanksgiving\, which i
+ n 2026 is December 1. It was built in 2012 by a small team at a New York c
+ ultural institution who wanted to know what would happen if the branding d
+ iscipline behind Black Friday were pointed at charitable giving instead. T
+ he answer turned out to be large enough that the project outgrew its paren
+ t organization and became an independent nonprofit seven years later.\n\nh
+ ttps://todaycelebrates.com/holiday/givingtuesday/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/givingtuesday/
 CATEGORIES:Community
 TRANSP:TRANSPARENT
@@ -11020,9 +11018,13 @@ DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20351127
 DTEND;VALUE=DATE:20351128
 SUMMARY:GivingTuesday
-DESCRIPTION:GivingTuesday\, observed on December 1\, encourages people acro
- ss the United States to pause and recognize the people and causes behind t
- he day.\n\nhttps://todaycelebrates.com/holiday/givingtuesday/
+DESCRIPTION:GivingTuesday falls on the Tuesday after Thanksgiving\, which i
+ n 2026 is December 1. It was built in 2012 by a small team at a New York c
+ ultural institution who wanted to know what would happen if the branding d
+ iscipline behind Black Friday were pointed at charitable giving instead. T
+ he answer turned out to be large enough that the project outgrew its paren
+ t organization and became an independent nonprofit seven years later.\n\nh
+ ttps://todaycelebrates.com/holiday/givingtuesday/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/givingtuesday/
 CATEGORIES:Community
 TRANSP:TRANSPARENT
@@ -25457,13 +25459,18 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-christmas-lights-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
 SUMMARY:National Christmas Lights Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:National Christmas Lights Day\, observed on December 1\, is a l
- ighthearted holiday celebrated across the United States.\n\nhttps://todayc
- elebrates.com/holiday/national-christmas-lights-day/
+DESCRIPTION:National Christmas Lights Day falls on December 1 and works in 
+ practice as an unofficial starting gun for the season's displays. Who name
+ d it\, and when\, is not documented by any source this site accepts: it ap
+ pears only on holiday-listing sites\, with no founding organization\, proc
+ lamation or agency behind it. What is documented is the technology underne
+ ath it\, which begins with one of Thomas Edison's associates hand-wiring e
+ ighty bulbs onto a tree in a Manhattan townhouse.\n\nhttps://todaycelebrat
+ es.com/holiday/national-christmas-lights-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-christmas-lights
  -day/
 CATEGORIES:Celebration
@@ -33192,8 +33199,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-mason-jar-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261201
+DTSTART;VALUE=DATE:20271130
+DTEND;VALUE=DATE:20271201
 SUMMARY:National Mason Jar Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:National Mason Jar Day falls on November 30\, the date embossed
@@ -33878,8 +33885,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-mousse-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261201
+DTSTART;VALUE=DATE:20271130
+DTEND;VALUE=DATE:20271201
 SUMMARY:National Mousse Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:National Mousse Day falls on November 30 and marks a dessert de
@@ -35551,14 +35558,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-peppermint-bark-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
 SUMMARY:National Peppermint Bark Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:National Peppermint Bark Day is a food-focused observance celeb
- rated across the United States on December 1\, giving fans of the dish or 
- ingredient an excuse to seek it out and share it with others.\n\nhttps://t
- odaycelebrates.com/holiday/national-peppermint-bark-day/
+DESCRIPTION:National Peppermint Bark Day is marked on December 1. The confe
+ ction has a firmly documented commercial origin: Williams Sonoma's test ki
+ tchen settled on the recipe in 1998\, after twenty rounds of trials. The d
+ ay does not. The company that calls itself the originator of the peppermin
+ t bark trend celebrates the occasion annually without anywhere claiming to
+  have created it\, and no other organization claims it either.\n\nhttps://
+ todaycelebrates.com/holiday/national-peppermint-bark-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-peppermint-bark-
  day/
 CATEGORIES:Food
@@ -35623,8 +35633,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-personal-space-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261201
+DTSTART;VALUE=DATE:20271130
+DTEND;VALUE=DATE:20271201
 SUMMARY:National Personal Space Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:National Personal Space Day\, observed on November 30\, is a li
@@ -35833,8 +35843,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-pie-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
 SUMMARY:National Pie Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:National Pie Day is a food-focused observance celebrated across
@@ -43795,8 +43805,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:perpetual-youth-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261201
+DTSTART;VALUE=DATE:20271130
+DTEND;VALUE=DATE:20271201
 SUMMARY:Perpetual Youth Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:Perpetual Youth Day\, observed on November 30\, is a lightheart
@@ -45643,8 +45653,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rosa-parks-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
 SUMMARY:Rosa Parks Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:Rosa Parks Day\, observed on December 1\, is a lighthearted hol
@@ -51884,8 +51894,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:world-aids-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
 SUMMARY:World AIDS Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:World AIDS Day is a health-awareness observance on December 1\,
@@ -54775,8 +54785,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:world-trick-shot-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
 SUMMARY:World Trick Shot Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:World Trick Shot Day\, observed on December 1\, is celebrated b
