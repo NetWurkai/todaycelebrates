@@ -4388,14 +4388,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:business-of-popping-corn-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261202
-DTEND;VALUE=DATE:20261203
+DTSTART;VALUE=DATE:20271202
+DTEND;VALUE=DATE:20271203
 SUMMARY:Business of Popping Corn Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:Business of Popping Corn Day is a food-focused observance celeb
- rated across the United States on December 2\, giving fans of the dish or 
- ingredient an excuse to seek it out and share it with others.\n\nhttps://t
- odaycelebrates.com/holiday/business-of-popping-corn-day/
+DESCRIPTION:Business of Popping Corn Day falls on December 2 and\, unusuall
+ y for a food observance\, points at the trade rather than the snack. No co
+ mpany\, trade group\, or federal agency claims to have created it\, and no
+ thing explains the date. The business it names\, though\, is well document
+ ed: a machine built in 1885\, a Depression-era theater economy\, and a fed
+ eral statute signed in 1996.\n\nhttps://todaycelebrates.com/holiday/busine
+ ss-of-popping-corn-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/business-of-popping-corn-
  day/
 CATEGORIES:Food
@@ -14823,14 +14826,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:international-day-for-the-abolition-of-slavery@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261202
-DTEND;VALUE=DATE:20261203
+DTSTART;VALUE=DATE:20271202
+DTEND;VALUE=DATE:20271203
 SUMMARY:International Day for the Abolition of Slavery
 RRULE:FREQ=YEARLY
-DESCRIPTION:International Day for the Abolition of Slavery\, observed on De
- cember 2\, encourages people across the United States to pause and recogni
- ze the people and causes behind the day.\n\nhttps://todaycelebrates.com/ho
- liday/international-day-for-the-abolition-of-slavery/
+DESCRIPTION:The International Day for the Abolition of Slavery falls on Dec
+ ember 2 and marks a legal anniversary rather than an emancipation. The Uni
+ ted Nations sets it on the day the General Assembly adopted the 1949 conve
+ ntion against trafficking in persons. Its subject is not slavery in the pa
+ st tense: on the most recent joint international estimate\, about 50 milli
+ on people were living in modern slavery in 2021.\n\nhttps://todaycelebrate
+ s.com/holiday/international-day-for-the-abolition-of-slavery/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/international-day-for-the
  -abolition-of-slavery/
 CATEGORIES:Community
@@ -15331,10 +15337,14 @@ DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:International Day of Persons with Disabilities
 RRULE:FREQ=YEARLY
-DESCRIPTION:International Day of Persons with Disabilities\, observed on De
- cember 3\, encourages people across the United States to pause and recogni
- ze the people and causes behind the day.\n\nhttps://todaycelebrates.com/ho
- liday/international-day-of-persons-with-disabilities/
+DESCRIPTION:The International Day of Persons with Disabilities falls on Dec
+ ember 3\, and unlike most of the calendar it rests on an instrument you ca
+ n look up: the United Nations General Assembly proclaimed it in 1992. In 2
+ 026 the UN marks it under the theme "The CRPD at 20: Building on Progress\
+ , Advancing the Future\," twenty years after the General Assembly adopted 
+ the Convention on the Rights of Persons with Disabilities. The United Stat
+ es signed that treaty and has never ratified it.\n\nhttps://todaycelebrate
+ s.com/holiday/international-day-of-persons-with-disabilities/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/international-day-of-pers
  ons-with-disabilities/
 CATEGORIES:Community
@@ -18728,9 +18738,13 @@ DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:Let's Hug Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:Let's Hug Day\, observed on December 3\, is a lighthearted holi
- day celebrated across the United States.\n\nhttps://todaycelebrates.com/ho
- liday/lets-hug-day/
+DESCRIPTION:Let's Hug Day falls on December 3. No organization\, agency or 
+ news outlet appears to have created it: the name circulates on daily-holid
+ ay calendars\, and not one of them names a founder\, a first year\, or a r
+ eason for the date. What can be said with a source is narrower\, and more 
+ interesting than the usual origin story — hugging has actually been meas
+ ured\, by researchers who were studying the common cold.\n\nhttps://todayc
+ elebrates.com/holiday/lets-hug-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/lets-hug-day/
 CATEGORIES:Celebration
 TRANSP:TRANSPARENT
@@ -21488,10 +21502,13 @@ DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:National Apple Pie Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:National Apple Pie Day is a food-focused observance celebrated 
- across the United States on December 3\, giving fans of the dish or ingred
- ient an excuse to seek it out and share it with others.\n\nhttps://todayce
- lebrates.com/holiday/national-apple-pie-day/
+DESCRIPTION:National Apple Pie Day sits on December 3 here\, and that is wo
+ rth saying plainly at the top: most daily-holiday calendars run it on May 
+ 13 instead\, and neither date has a source behind it. No organization clai
+ ms the observance at all. The pie has a far better documented history than
+  the day does\, and most of it is an argument about what Americans ought t
+ o be eating.\n\nhttps://todaycelebrates.com/holiday/national-apple-pie-day
+ /
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-apple-pie-day/
 CATEGORIES:Food
 TRANSP:TRANSPARENT
@@ -29104,14 +29121,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-fritters-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261202
-DTEND;VALUE=DATE:20261203
+DTSTART;VALUE=DATE:20271202
+DTEND;VALUE=DATE:20271203
 SUMMARY:National Fritters Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:National Fritters Day is a food-focused observance celebrated a
- cross the United States on December 2\, giving fans of the dish or ingredi
- ent an excuse to seek it out and share it with others.\n\nhttps://todaycel
- ebrates.com/holiday/national-fritters-day/
+DESCRIPTION:National Fritters Day falls on December 2 and has no documented
+  origin: no trade group\, manufacturer\, agency\, or publication claims to
+  have established it\, and nothing accounts for the date. The fritter itse
+ lf is far better attested. The word has been in English since the fourteen
+ th century\, and fried batter recipes appear in the oldest surviving Engli
+ sh cookery manuscript.\n\nhttps://todaycelebrates.com/holiday/national-fri
+ tters-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-fritters-day/
 CATEGORIES:Food
 TRANSP:TRANSPARENT
@@ -34054,8 +34074,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-mutt-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261202
-DTEND;VALUE=DATE:20261203
+DTSTART;VALUE=DATE:20271202
+DTEND;VALUE=DATE:20271203
 SUMMARY:National Mutt Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:National Mutt Day\, observed on December 2\, is celebrated by d
@@ -34858,8 +34878,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-package-protection-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261202
-DTEND;VALUE=DATE:20261203
+DTSTART;VALUE=DATE:20271202
+DTEND;VALUE=DATE:20271203
 SUMMARY:National Package Protection Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:National Package Protection Day\, observed on December 2\, is a
@@ -44087,8 +44107,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:play-basketball-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261202
-DTEND;VALUE=DATE:20261203
+DTSTART;VALUE=DATE:20271202
+DTEND;VALUE=DATE:20271203
 SUMMARY:Play Basketball Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:Play Basketball Day\, observed on December 2\, is celebrated by
@@ -47217,8 +47237,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:special-education-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261202
-DTEND;VALUE=DATE:20261203
+DTSTART;VALUE=DATE:20271202
+DTEND;VALUE=DATE:20271203
 SUMMARY:Special Education Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:Special Education Day\, observed on December 2\, is a lighthear

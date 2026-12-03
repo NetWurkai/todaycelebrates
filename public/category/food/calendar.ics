@@ -152,14 +152,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:business-of-popping-corn-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261202
-DTEND;VALUE=DATE:20261203
+DTSTART;VALUE=DATE:20271202
+DTEND;VALUE=DATE:20271203
 SUMMARY:Business of Popping Corn Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:Business of Popping Corn Day is a food-focused observance celeb
- rated across the United States on December 2\, giving fans of the dish or 
- ingredient an excuse to seek it out and share it with others.\n\nhttps://t
- odaycelebrates.com/holiday/business-of-popping-corn-day/
+DESCRIPTION:Business of Popping Corn Day falls on December 2 and\, unusuall
+ y for a food observance\, points at the trade rather than the snack. No co
+ mpany\, trade group\, or federal agency claims to have created it\, and no
+ thing explains the date. The business it names\, though\, is well document
+ ed: a machine built in 1885\, a Depression-era theater economy\, and a fed
+ eral statute signed in 1996.\n\nhttps://todaycelebrates.com/holiday/busine
+ ss-of-popping-corn-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/business-of-popping-corn-
  day/
 CATEGORIES:Food
@@ -1220,10 +1223,13 @@ DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:National Apple Pie Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:National Apple Pie Day is a food-focused observance celebrated 
- across the United States on December 3\, giving fans of the dish or ingred
- ient an excuse to seek it out and share it with others.\n\nhttps://todayce
- lebrates.com/holiday/national-apple-pie-day/
+DESCRIPTION:National Apple Pie Day sits on December 3 here\, and that is wo
+ rth saying plainly at the top: most daily-holiday calendars run it on May 
+ 13 instead\, and neither date has a source behind it. No organization clai
+ ms the observance at all. The pie has a far better documented history than
+  the day does\, and most of it is an argument about what Americans ought t
+ o be eating.\n\nhttps://todaycelebrates.com/holiday/national-apple-pie-day
+ /
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-apple-pie-day/
 CATEGORIES:Food
 TRANSP:TRANSPARENT
@@ -4891,14 +4897,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-fritters-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261202
-DTEND;VALUE=DATE:20261203
+DTSTART;VALUE=DATE:20271202
+DTEND;VALUE=DATE:20271203
 SUMMARY:National Fritters Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:National Fritters Day is a food-focused observance celebrated a
- cross the United States on December 2\, giving fans of the dish or ingredi
- ent an excuse to seek it out and share it with others.\n\nhttps://todaycel
- ebrates.com/holiday/national-fritters-day/
+DESCRIPTION:National Fritters Day falls on December 2 and has no documented
+  origin: no trade group\, manufacturer\, agency\, or publication claims to
+  have established it\, and nothing accounts for the date. The fritter itse
+ lf is far better attested. The word has been in English since the fourteen
+ th century\, and fried batter recipes appear in the oldest surviving Engli
+ sh cookery manuscript.\n\nhttps://todaycelebrates.com/holiday/national-fri
+ tters-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-fritters-day/
 CATEGORIES:Food
 TRANSP:TRANSPARENT

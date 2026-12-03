@@ -17,14 +17,17 @@ X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:national-fritters-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261202
-DTEND;VALUE=DATE:20261203
+DTSTART;VALUE=DATE:20271202
+DTEND;VALUE=DATE:20271203
 SUMMARY:National Fritters Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:National Fritters Day is a food-focused observance celebrated a
- cross the United States on December 2\, giving fans of the dish or ingredi
- ent an excuse to seek it out and share it with others.\n\nhttps://todaycel
- ebrates.com/holiday/national-fritters-day/
+DESCRIPTION:National Fritters Day falls on December 2 and has no documented
+  origin: no trade group\, manufacturer\, agency\, or publication claims to
+  have established it\, and nothing accounts for the date. The fritter itse
+ lf is far better attested. The word has been in English since the fourteen
+ th century\, and fried batter recipes appear in the oldest surviving Engli
+ sh cookery manuscript.\n\nhttps://todaycelebrates.com/holiday/national-fri
+ tters-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-fritters-day/
 CATEGORIES:Food
 TRANSP:TRANSPARENT
