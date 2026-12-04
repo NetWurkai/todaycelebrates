@@ -17,8 +17,8 @@ X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:international-day-of-persons-with-disabilities@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261204
+DTSTART;VALUE=DATE:20271203
+DTEND;VALUE=DATE:20271204
 SUMMARY:International Day of Persons with Disabilities
 RRULE:FREQ=YEARLY
 DESCRIPTION:The International Day of Persons with Disabilities falls on Dec
