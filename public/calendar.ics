@@ -2682,8 +2682,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bathtub-party-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
+DTSTART;VALUE=DATE:20271205
+DTEND;VALUE=DATE:20271206
 SUMMARY:Bathtub Party Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:Bathtub Party Day\, observed on December 5\, is a lighthearted 
@@ -6965,8 +6965,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:day-of-the-ninja@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
+DTSTART;VALUE=DATE:20271205
+DTEND;VALUE=DATE:20271206
 SUMMARY:Day of the Ninja
 RRULE:FREQ=YEARLY
 DESCRIPTION:Day of the Ninja\, observed on December 5\, is a lighthearted\,
@@ -17582,8 +17582,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:international-volunteer-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
+DTSTART;VALUE=DATE:20271205
+DTEND;VALUE=DATE:20271206
 SUMMARY:International Volunteer Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:International Volunteer Day falls on December 5 and is one of t
@@ -22605,8 +22605,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-blue-jeans-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
+DTSTART;VALUE=DATE:20271205
+DTEND;VALUE=DATE:20271206
 SUMMARY:National Blue Jeans Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:National Blue Jeans Day is listed on December 5\, and nothing d
@@ -25969,8 +25969,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-comfort-food-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
+DTSTART;VALUE=DATE:20271205
+DTEND;VALUE=DATE:20271206
 SUMMARY:National Comfort Food Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:National Comfort Food Day is listed on December 5\, and like mo
@@ -29325,10 +29325,13 @@ DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:National Gazpacho Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:National Gazpacho Day is a food-focused observance celebrated a
- cross the United States on December 6\, giving fans of the dish or ingredi
- ent an excuse to seek it out and share it with others.\n\nhttps://todaycel
- ebrates.com/holiday/national-gazpacho-day/
+DESCRIPTION:National Gazpacho Day falls on December 6\, which is a strange 
+ date for a cold soup that Spain drinks overwhelmingly in July. The origin 
+ of this observance is not well documented: no Spanish ministry\, trade bod
+ y\, producer or news outlet claims it\, and the calendar sites that carry 
+ it name no founder\, no first year and no reason for the date. The dish ha
+ s a far better documented history than the day does.\n\nhttps://todayceleb
+ rates.com/holiday/national-gazpacho-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-gazpacho-day/
 CATEGORIES:Food
 TRANSP:TRANSPARENT
@@ -33590,10 +33593,14 @@ DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:National Microwave Oven Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:National Microwave Oven Day\, observed on December 6\, celebrat
- es a piece of technology or digital culture that's become part of everyday
-  life across the United States.\n\nhttps://todaycelebrates.com/holiday/nat
- ional-microwave-oven-day/
+DESCRIPTION:National Microwave Oven Day falls on December 6 and marks an ap
+ pliance now in about 126 million American homes. The origin of the observa
+ nce is not well documented: no manufacturer\, trade body\, agency or news 
+ outlet claims it\, and nothing explains the date — the dates that actual
+ ly matter in this history are October 8\, 1945 and January 24\, 1950. Unus
+ ually for a "national day\," the invention underneath it is documented dow
+ n to the patent.\n\nhttps://todaycelebrates.com/holiday/national-microwave
+ -oven-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-microwave-oven-d
  ay/
 CATEGORIES:Tech
@@ -47382,9 +47389,14 @@ DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:St. Nicholas Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:St. Nicholas Day\, observed on December 6\, is a lighthearted h
- oliday celebrated across the United States.\n\nhttps://todaycelebrates.com
- /holiday/st-nicholas-day/
+DESCRIPTION:St. Nicholas Day falls on December 6 and honors a fourth-centur
+ y bishop of Myra\, on the southern coast of what is now Turkey\, whose rep
+ utation for secret gift-giving eventually became Santa Claus. In much of n
+ orthern Europe it is still the main children's gift day of the season\, ke
+ pt on the evening of the 5th or the morning of the 6th. In the United Stat
+ es it survives mostly in German\, Dutch and Polish families — and\, less
+  visibly\, in the figure it produced.\n\nhttps://todaycelebrates.com/holid
+ ay/st-nicholas-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/st-nicholas-day/
 CATEGORIES:Celebration
 TRANSP:TRANSPARENT
@@ -54527,8 +54539,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:world-soil-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
+DTSTART;VALUE=DATE:20271205
+DTEND;VALUE=DATE:20271206
 SUMMARY:World Soil Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:World Soil Day is a nature-focused observance on December 5\, c
