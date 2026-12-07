@@ -704,10 +704,13 @@ DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:International Civil Aviation Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:International Civil Aviation Day\, observed on December 7\, cel
- ebrates a piece of technology or digital culture that's become part of eve
- ryday life across the United States.\n\nhttps://todaycelebrates.com/holida
- y/international-civil-aviation-day/
+DESCRIPTION:International Civil Aviation Day falls on December 7\, the date
+  in 1944 on which delegates meeting in Chicago signed the Convention on In
+ ternational Civil Aviation\, the treaty that created the organization now 
+ known as ICAO. ICAO's Assembly set the date in 1992 and timed the first ob
+ servance to 1994\, the Convention's fiftieth anniversary. The United Natio
+ ns General Assembly proclaimed it a UN day in 1996.\n\nhttps://todaycelebr
+ ates.com/holiday/international-civil-aviation-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/international-civil-aviat
  ion-day/
 CATEGORIES:Tech
@@ -1366,8 +1369,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-microwave-oven-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
+DTSTART;VALUE=DATE:20271206
+DTEND;VALUE=DATE:20271207
 SUMMARY:National Microwave Oven Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:National Microwave Oven Day falls on December 6 and marks an ap

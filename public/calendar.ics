@@ -14560,10 +14560,13 @@ DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:International Civil Aviation Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:International Civil Aviation Day\, observed on December 7\, cel
- ebrates a piece of technology or digital culture that's become part of eve
- ryday life across the United States.\n\nhttps://todaycelebrates.com/holida
- y/international-civil-aviation-day/
+DESCRIPTION:International Civil Aviation Day falls on December 7\, the date
+  in 1944 on which delegates meeting in Chicago signed the Convention on In
+ ternational Civil Aviation\, the treaty that created the organization now 
+ known as ICAO. ICAO's Assembly set the date in 1992 and timed the first ob
+ servance to 1994\, the Convention's fiftieth anniversary. The United Natio
+ ns General Assembly proclaimed it a UN day in 1996.\n\nhttps://todaycelebr
+ ates.com/holiday/international-civil-aviation-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/international-civil-aviat
  ion-day/
 CATEGORIES:Tech
@@ -18791,9 +18794,14 @@ DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Letter Writing Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:Letter Writing Day is a reading- and writing-focused observance
-  on December 7\, celebrated by book lovers across the United States.\n\nht
- tps://todaycelebrates.com/holiday/letter-writing-day/
+DESCRIPTION:Letter Writing Day is marked on December 7\, and nobody claims 
+ it. The Smithsonian's National Museum of American History and the Academy 
+ of American Poets both publish pages for the day on that date\, and neithe
+ r says where it came from\; no postal service\, stationery or greeting-car
+ d body\, library association\, literacy group or government page designate
+ s it. The thing the day points at is documented in enormous detail. The da
+ y itself is not.\n\nhttps://todaycelebrates.com/holiday/letter-writing-day
+ /
 URL;VALUE=URI:https://todaycelebrates.com/holiday/letter-writing-day/
 CATEGORIES:Books
 TRANSP:TRANSPARENT
@@ -20254,8 +20262,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:miners-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
+DTSTART;VALUE=DATE:20271206
+DTEND;VALUE=DATE:20271207
 SUMMARY:Miners' Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:Miners' Day\, observed on December 6\, is a lighthearted holida
@@ -20286,8 +20294,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:mitten-tree-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
+DTSTART;VALUE=DATE:20271206
+DTEND;VALUE=DATE:20271207
 SUMMARY:Mitten Tree Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:Mitten Tree Day\, observed on December 6\, encourages people ac
@@ -26094,8 +26102,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-cook-for-christmas-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
+DTSTART;VALUE=DATE:20271206
+DTEND;VALUE=DATE:20271207
 SUMMARY:National Cook for Christmas Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:National Cook for Christmas Day is a food-focused observance ce
@@ -29321,8 +29329,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-gazpacho-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
+DTSTART;VALUE=DATE:20271206
+DTEND;VALUE=DATE:20271207
 SUMMARY:National Gazpacho Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:National Gazpacho Day falls on December 6\, which is a strange 
@@ -33589,8 +33597,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-microwave-oven-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
+DTSTART;VALUE=DATE:20271206
+DTEND;VALUE=DATE:20271207
 SUMMARY:National Microwave Oven Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:National Microwave Oven Day falls on December 6 and marks an ap
@@ -35422,9 +35430,13 @@ DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:National Pearl Harbor Remembrance Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:National Pearl Harbor Remembrance Day\, observed on December 7\
- , is a lighthearted holiday celebrated across the United States.\n\nhttps:
- //todaycelebrates.com/holiday/national-pearl-harbor-remembrance-day/
+DESCRIPTION:National Pearl Harbor Remembrance Day falls on December 7\, the
+  anniversary of the 1941 Japanese attack on the United States Pacific Flee
+ t at Pearl Harbor\, Hawaii. Congress designated the day in 1994\, and the 
+ law asks the President to issue a proclamation each year calling for cerem
+ onies and for the American flag to be flown at half-staff. December 7\, 20
+ 26 is the attack's 85th anniversary.\n\nhttps://todaycelebrates.com/holida
+ y/national-pearl-harbor-remembrance-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-pearl-harbor-rem
  embrance-day/
 CATEGORIES:Celebration
@@ -45158,8 +45170,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:put-on-your-own-shoes-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
+DTSTART;VALUE=DATE:20271206
+DTEND;VALUE=DATE:20271207
 SUMMARY:Put on Your Own Shoes Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:Put on Your Own Shoes Day\, observed on December 6\, is a light
@@ -47385,8 +47397,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:st-nicholas-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
+DTSTART;VALUE=DATE:20271206
+DTEND;VALUE=DATE:20271207
 SUMMARY:St. Nicholas Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:St. Nicholas Day falls on December 6 and honors a fourth-centur
