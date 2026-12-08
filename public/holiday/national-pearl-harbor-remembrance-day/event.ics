@@ -17,8 +17,8 @@ X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:national-pearl-harbor-remembrance-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261207
-DTEND;VALUE=DATE:20261208
+DTSTART;VALUE=DATE:20271207
+DTEND;VALUE=DATE:20271208
 SUMMARY:National Pearl Harbor Remembrance Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:National Pearl Harbor Remembrance Day falls on December 7\, the

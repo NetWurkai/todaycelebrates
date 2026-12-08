@@ -1993,10 +1993,12 @@ DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:National Brownie Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:National Brownie Day is a food-focused observance celebrated ac
- ross the United States on December 8\, giving fans of the dish or ingredie
- nt an excuse to seek it out and share it with others.\n\nhttps://todaycele
- brates.com/holiday/national-brownie-day/
+DESCRIPTION:National Brownie Day falls on December 8\, and its own origin i
+ s undocumented: no founder\, no proclamation\, no stated reason for the da
+ te. The brownie's origin is better evidenced but still unsettled. A Chicag
+ o hotel claims it\, and the most influential American cookbook of the peri
+ od used the word "brownies" for something else entirely.\n\nhttps://todayc
+ elebrates.com/holiday/national-brownie-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-brownie-day/
 CATEGORIES:Food
 TRANSP:TRANSPARENT
@@ -3603,8 +3605,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-cotton-candy-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261207
-DTEND;VALUE=DATE:20261208
+DTSTART;VALUE=DATE:20271207
+DTEND;VALUE=DATE:20271208
 SUMMARY:National Cotton Candy Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:National Cotton Candy Day is a food-focused observance celebrat

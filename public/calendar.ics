@@ -14556,8 +14556,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:international-civil-aviation-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261207
-DTEND;VALUE=DATE:20261208
+DTSTART;VALUE=DATE:20271207
+DTEND;VALUE=DATE:20271208
 SUMMARY:International Civil Aviation Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:International Civil Aviation Day falls on December 7\, the date
@@ -18790,8 +18790,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:letter-writing-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261207
-DTEND;VALUE=DATE:20261208
+DTSTART;VALUE=DATE:20271207
+DTEND;VALUE=DATE:20271208
 SUMMARY:Letter Writing Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:Letter Writing Day is marked on December 7\, and nobody claims 
@@ -23155,10 +23155,12 @@ DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:National Brownie Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:National Brownie Day is a food-focused observance celebrated ac
- ross the United States on December 8\, giving fans of the dish or ingredie
- nt an excuse to seek it out and share it with others.\n\nhttps://todaycele
- brates.com/holiday/national-brownie-day/
+DESCRIPTION:National Brownie Day falls on December 8\, and its own origin i
+ s undocumented: no founder\, no proclamation\, no stated reason for the da
+ te. The brownie's origin is better evidenced but still unsettled. A Chicag
+ o hotel claims it\, and the most influential American cookbook of the peri
+ od used the word "brownies" for something else entirely.\n\nhttps://todayc
+ elebrates.com/holiday/national-brownie-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-brownie-day/
 CATEGORIES:Food
 TRANSP:TRANSPARENT
@@ -25549,9 +25551,12 @@ DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:National Christmas Tree Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:National Christmas Tree Day\, observed on December 8\, is a lig
- hthearted holiday celebrated across the United States.\n\nhttps://todaycel
- ebrates.com/holiday/national-christmas-tree-day/
+DESCRIPTION:National Christmas Tree Day falls on December 8. Its origin is 
+ not documented: there is no proclamation\, no founding organization\, and 
+ no record of who chose the date or why. The tree itself has a far better-k
+ ept history\, most of it traceable through the White House and\, since 192
+ 3\, through the National Christmas Tree on the Ellipse in Washington.\n\nh
+ ttps://todaycelebrates.com/holiday/national-christmas-tree-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-christmas-tree-d
  ay/
 CATEGORIES:Celebration
@@ -26226,8 +26231,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-cotton-candy-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261207
-DTEND;VALUE=DATE:20261208
+DTSTART;VALUE=DATE:20271207
+DTEND;VALUE=DATE:20271208
 SUMMARY:National Cotton Candy Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:National Cotton Candy Day is a food-focused observance celebrat
@@ -26556,10 +26561,13 @@ DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:National Crossword Solvers Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:National Crossword Solvers Day is a reading- and writing-focuse
- d observance on December 8\, celebrated by book lovers across the United S
- tates.\n\nhttps://todaycelebrates.com/holiday/national-crossword-solvers-d
- ay/
+DESCRIPTION:National Crossword Solvers Day falls on December 8 and is aimed
+  at the people who fill the grids in rather than the people who build them
+ . Its own origin is thin: one San Diego television station credits a cross
+ word writer with starting it\, and nothing found explains the date. The cr
+ ossword's documented anniversary is December 21\, which is the day the fir
+ st one ran.\n\nhttps://todaycelebrates.com/holiday/national-crossword-solv
+ ers-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-crossword-solver
  s-day/
 CATEGORIES:Books
@@ -35426,8 +35434,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-pearl-harbor-remembrance-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261207
-DTEND;VALUE=DATE:20261208
+DTSTART;VALUE=DATE:20271207
+DTEND;VALUE=DATE:20271208
 SUMMARY:National Pearl Harbor Remembrance Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:National Pearl Harbor Remembrance Day falls on December 7\, the
@@ -51466,8 +51474,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:walt-disney-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261207
-DTEND;VALUE=DATE:20261208
+DTSTART;VALUE=DATE:20271207
+DTEND;VALUE=DATE:20271208
 SUMMARY:Walt Disney Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:Walt Disney Day\, observed on December 7\, is a lighthearted\, 

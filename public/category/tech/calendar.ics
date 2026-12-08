@@ -700,8 +700,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:international-civil-aviation-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261207
-DTEND;VALUE=DATE:20261208
+DTSTART;VALUE=DATE:20271207
+DTEND;VALUE=DATE:20271208
 SUMMARY:International Civil Aviation Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:International Civil Aviation Day falls on December 7\, the date

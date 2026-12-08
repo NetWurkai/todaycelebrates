@@ -8500,9 +8500,12 @@ DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:National Christmas Tree Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:National Christmas Tree Day\, observed on December 8\, is a lig
- hthearted holiday celebrated across the United States.\n\nhttps://todaycel
- ebrates.com/holiday/national-christmas-tree-day/
+DESCRIPTION:National Christmas Tree Day falls on December 8. Its origin is 
+ not documented: there is no proclamation\, no founding organization\, and 
+ no record of who chose the date or why. The tree itself has a far better-k
+ ept history\, most of it traceable through the White House and\, since 192
+ 3\, through the National Christmas Tree on the Ellipse in Washington.\n\nh
+ ttps://todaycelebrates.com/holiday/national-christmas-tree-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-christmas-tree-d
  ay/
 CATEGORIES:Celebration
@@ -10723,8 +10726,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-pearl-harbor-remembrance-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261207
-DTEND;VALUE=DATE:20261208
+DTSTART;VALUE=DATE:20271207
+DTEND;VALUE=DATE:20271208
 SUMMARY:National Pearl Harbor Remembrance Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:National Pearl Harbor Remembrance Day falls on December 7\, the
