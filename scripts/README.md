@@ -86,6 +86,8 @@ queries:
 | `/holiday/<slug>/` | **One observance.** Always shows its *next* occurrence. | Evergreen; one URL forever |
 | `/dates/` | **The hub for the 366.** Every date of the year grouped by month, with each date's fixed-date count. Linked from the header nav and the footer on every page. | Evergreen |
 | `/holidays/<year>/` | **One year of the dated archive** (`/holidays/2027/`). Every date that year has a `/day/` page for, grouped by month, with each date's weekday and observance count. The index of the archive, not a page that competes for a query. | Evergreen; the current year's grows daily |
+| `/<month>/` | **One calendar month** (`/november/`). The awareness months, weeks and seasons that run through it, each with the dates of its next occurrence, followed by every date in the month. The page for "what awareness month is it". | Evergreen; refreshed as spans roll |
+| `/awareness/` | **The hub for the twelve month hubs.** Every awareness month, week and season on the calendar, grouped by the month it runs in. Linked from `/dates/` and from all twelve hubs. | Evergreen |
 | `/category/<slug>/`, `/categories/`, `/about/` | Browse-by-theme lists and the About page. | Evergreen |
 | `/occasions/<slug>/`, `/occasions/` | **Submitted occasions (E6).** Paid listings people buy a place for, each reviewed by a person before publication. Not observances, never under `/holiday/`, never in Event structured data, never in a calendar feed. | As long as the listing is approved |
 
@@ -1473,3 +1475,104 @@ Two runs byte-identical. Rolled through `--today` 2026-12-01 / 12-26 /
 the right day, and the year-crossing Kwanzaa range reads "Day 7" on Jan 1. CLS
 **0.0000, zero shifts, no horizontal overflow** at 1280px and 390px on a dated
 page with and without a side block, a perennial page and a category page.
+
+### E8d: month hubs and the awareness index
+
+E8c put spans back on the pages readers browse but left one question
+unanswered: by decision 3 of the E8 plan an awareness month is listed in the
+main table of exactly **one** dated page, the day it starts. So the only way
+to find what runs through November was to land on November 1. "What awareness
+month is it" is a real query and a month is the unit it is asked in, so it
+needed a page of its own.
+
+**`/<month>/` — twelve hubs, one per calendar month.** Top level, like the
+perennial date pages, decided in the E8 plan. `month_hub_path()` builds it;
+there is no collision with `/november-12/` (that needs a hyphen after the
+month name) or with `/holiday/<slug>/` (a segment deeper). Each hub carries,
+in this order:
+
+1. **Awareness months**, then **awareness weeks** in date order, then
+   **seasons and longer observances** — `span_hub_groups()`, which emits a
+   heading only for a group that has members, the rule `span_group_label()`
+   already follows on the category pages.
+2. **Every date in the month** as a link grid to the perennial pages. The
+   per-date markup moved out of `dates_hub_html()` into
+   `perennial_date_li()`, which both pages now call, so `/dates/` and a hub
+   can never describe the same date differently.
+3. `ItemList` JSON-LD of the spans — in the page **body**, not the head,
+   because `page.html` deliberately has no JSON-LD slot (E6: the template the
+   paid occasion pages render from must have no way to emit structured data).
+   `span_item_list_ld()` is built from span rows and emits `ListItem` members
+   only, so nothing on this path can produce an `"@type": "Event"`.
+4. A rail of all twelve months with their span counts, the current one marked
+   `aria-current="page"`.
+
+**A span appears on every month its current occurrence touches**, so Kwanzaa
+(Dec 26 – Jan 1) is on both `/december/` and `/january/`, and Lent 2027
+(Feb 10 – Mar 25) is on `/february/` and `/march/`. The dates a hub prints are
+the dates the span's own page prints — both read `span_date_line()` off
+`span_occurrences`.
+
+**A month with no spans yet is a real page, not a placeholder.** It still
+answers the date question, and it says plainly that nothing is on record for
+the month as a whole rather than rendering an empty heading. Eight of the
+twelve are in that state today; Tier S of the content queue is still seeding
+span rows and they fill in with no code change.
+
+**`/awareness/`** lists all twelve months, one block each, including the empty
+ones — a reader scanning the year for "is there an awareness month for this"
+is owed the whole year. Group headings are left off here because a whole-month
+span reads "All of February 2027" in its own date line, but the order is still
+`span_hub_groups()`', so the index and the hubs rank spans the same way.
+
+**Breadcrumbs.** The perennial pages gained the month hub as the parent they
+now have: `Today / Calendar / November / November 12`. One hierarchy, the one
+E3 settled on, with one crumb inserted.
+
+**No new CSS, verified not asserted.** The hubs reuse `.plain`, `.cat-list`,
+`.list-side` and `.note`. All 34 classes the 13 new pages use are already
+defined in `site.css` / `ads.css`, and the only one `/dates/` does not already
+use is `.note`, which the year indexes use.
+
+**Everything is behind `SPANS_RENDER`** — the hubs, the perennial month crumb
+and the `/awareness/` paragraph on `/dates/`. Gated on the switch and *not* on
+whether any span row exists, because the twelve hubs are a permanent part of
+the URL model from here. With the switch off the build is byte-identical to a
+pre-E8 one.
+
+**Not in this half: the `/awareness/` link in the main nav**, which E8d's
+second bullet asks for. A fifth header tab was rejected on 2026-10-11 because
+the tab row is already tight at 760px, and the header and footer are partials
+on every page, so either change rewrites the whole site. It is a visual
+decision on a live site — see `docs/REVIEW.md`. `/awareness/` is reachable
+meanwhile from `/dates/` (which *is* in the main nav), from all twelve hubs,
+and the hubs from all 366 perennial breadcrumbs.
+
+**Verified** (`--today 2026-12-02`, both generators into throwaway dirs):
+exit 0, zero stdout WARNINGs, stderr byte-identical to the committed
+generator; **5,791 → 5,804 files, +13, 0 removed**; **exactly 368 files
+differ** — the 366 perennial pages, `/dates/` and `sitemap.xml`, and nothing
+else: 0 of 2,457 `/holiday/` pages, 0 of 2,472 `.ics`, 0 of 30 `data/`
+files, the home page, `/day/**`, `/holidays/**`, `/categories/` and `/about/`
+all byte-identical. Each of the 366 perennial pages differs by **exactly** the
+one inserted month crumb (checked by applying the expected single-string
+substitution to the committed output and comparing byte for byte, all 366
+pass); `/dates/` by exactly the one added paragraph. Sitemap +13 locs, 0
+removed, no duplicates. With `SPANS_RENDER = False` on both generators:
+**0 differences across all 5,791 files**. Idempotent (0 of 5,804 hashes
+changed on a second run). **5,081 structural checks, 0 failures** — canonical,
+og:url, one `<h1>`, no unfilled template marker, every date in every month
+linked exactly once, no dead internal link, every span on the right hub
+against an independently recomputed month set, `ItemList` parsing with correct
+`numberOfItems` and positions 1..n, no `"@type": "Event"` on any hub, all 366
+perennial crumbs, and every sitemap `<loc>` resolving to a file. Rolled
+through `--today` 2026-12-27 / 2027-03-26 / 2027-07-01: `span_problems` empty
+each time, and at 2027-03-26 Lent rolls to 2028-03-01 – 04-13, so `/february/`
+drops 3 → 2 and `/april/` gains its first span.
+
+**Not measured: CLS and phone width on the new pages.** Nothing is deployed
+and there is no browser on this machine. The classes are the ones already
+measured at 1280px and 390px on `/dates/` and the year indexes (2026-10-27,
+CLS 0.0000, zero shifts, no overflow) and no stylesheet changed this run, so
+the result should carry over by construction — but that is an inference, not a
+measurement. Worth a look on the live site.

@@ -3288,7 +3288,8 @@ def perennial_years_html(label, dated):
     return f'<div class="note">{"".join(parts)}</div>'
 
 
-def dates_hub_html(perennial_index, month_days, published, year_links=""):
+def dates_hub_html(perennial_index, month_days, published, year_links="",
+                   awareness_link=""):
     """/dates/ -- the hub for the 366 perennial pages. Returns (body, side).
 
     Why this page exists: 366 pages reachable only from each other and from the
@@ -3302,6 +3303,12 @@ def dates_hub_html(perennial_index, month_days, published, year_links=""):
     that with `PERENNIAL_EMPTY_PAGES` off the hub still shows the whole
     calendar but renders the eight blank dates as plain text rather than as
     links to pages that were never written.
+
+    `awareness_link` is E8d's paragraph pointing at /awareness/, passed in
+    rather than written here so that with `SPANS_RENDER` off this page stays
+    byte-identical to its pre-E8 self -- the hubs do not exist in that build
+    and a link to one would 404. The per-date markup moved to
+    perennial_date_li(), which the month hubs also use.
     """
     months = []
     side = []
@@ -3310,23 +3317,8 @@ def dates_hub_html(perennial_index, month_days, published, year_links=""):
         items = []
         total = 0
         for key in days:
-            n = len(perennial_index[key]["annual"])
-            total += n
-            count = f"{n} {plural(n, 'observance')}" if n else "moveable dates only"
-            if not n and not perennial_index[key]["floating"]:
-                count = "nothing on record"
-            label = esc_attr(month_day_label(*key))
-            if key in published:
-                items.append(
-                    f'<li><a href="{perennial_path(*key)}">'
-                    f'<span>{label}</span>'
-                    f'<span class="mono">{count}</span></a></li>'
-                )
-            else:
-                items.append(
-                    f'<li><span class="cat-list-off"><span>{label}</span>'
-                    f'<span class="mono">{count}</span></span></li>'
-                )
+            total += len(perennial_index[key]["annual"])
+            items.append(perennial_date_li(key, perennial_index, published))
         months.append(
             f'<h2 id="{MONTH_NAMES[m].lower()}">{MONTH_NAMES[m]}</h2>'
             f'<ul class="cat-list">{"".join(items)}</ul>'
@@ -3347,6 +3339,7 @@ def dates_hub_html(perennial_index, month_days, published, year_links=""):
         + (f", and the archive has a year at a time: {year_links}" if year_links else "")
         + '. Or <a href="/#calendar">pick a '
         'date on the calendar</a> on the home page.</p>'
+        + awareness_link
         + "".join(months)
         + "</div>"
     )
@@ -3467,6 +3460,301 @@ def year_index_html(year, dates, day_index, years, gaps):
     side = (
         f'<h2>{year}</h2><ul class="list-side">{"".join(side_months)}</ul>'
     )
+    return body, side
+
+
+def month_hub_path(month):
+    """/november/ -- the awareness hub for one calendar month (E8d).
+
+    Top level, like the perennial date pages, and decided for the same reason
+    in the E8 plan: it is the URL a person types. No collision with
+    /november-12/ (that pattern needs a hyphen after the month name), none
+    with the month data files under /data/, and none with /holiday/<slug>/,
+    which is a segment deeper.
+    """
+    return f"/{MONTH_NAMES[month].lower()}/"
+
+
+def perennial_date_li(key, perennial_index, published):
+    """One <li> for a calendar date in a two-column date list.
+
+    Shared by /dates/ and the month hubs (E8d) so the two pages can never
+    describe the same date differently. `published` is the set of (month, day)
+    keys that actually got a page: with PERENNIAL_EMPTY_PAGES off, a date with
+    nothing on record is still listed, as plain text rather than as a link to
+    a page that was never written.
+    """
+    n = len(perennial_index[key]["annual"])
+    count = f"{n} {plural(n, 'observance')}" if n else "moveable dates only"
+    if not n and not perennial_index[key]["floating"]:
+        count = "nothing on record"
+    label = esc_attr(month_day_label(*key))
+    if key in published:
+        return (
+            f'<li><a href="{perennial_path(*key)}">'
+            f'<span>{label}</span>'
+            f'<span class="mono">{count}</span></a></li>'
+        )
+    return (
+        f'<li><span class="cat-list-off"><span>{label}</span>'
+        f'<span class="mono">{count}</span></span></li>'
+    )
+
+
+# ---- awareness hubs (E8d) ----
+#
+# The group order is E8d's: "months first, then weeks in date order", with the
+# ranges (seasons) after them. A heading is emitted only for a group that has
+# members, the same rule span_group_label() follows on the category pages: a
+# page must not advertise a shape it does not list.
+SPAN_HUB_GROUPS = (
+    ("Month", "Awareness months"),
+    ("Week", "Awareness weeks"),
+    ("Range", "Seasons and longer observances"),
+)
+
+
+def span_hub_entry(row, occ):
+    """One <li> for a span on a month hub or on /awareness/: its name and the
+    dates of its next occurrence, with the year (E8d)."""
+    start, end = occ
+    return (
+        f'<li><a href="/holiday/{row["slug"]}/">'
+        f'<span>{esc_attr(row["name"])}</span>'
+        f'<span class="mono">{esc_text(span_date_line(row, start, end))}</span>'
+        f"</a></li>"
+    )
+
+
+def span_hub_groups(rows, span_occurrences):
+    """[(heading, [row, ...]), ...] -- months, then weeks, then seasons.
+
+    Inside a group, by the start date of the occurrence being shown and then
+    by name, so two weeks in the same month read in the order they happen.
+    """
+    out = []
+    for key, heading in SPAN_HUB_GROUPS:
+        group = [
+            r for r in rows
+            if ((r.get("span") or {}).get("label") or "Range") == key
+        ]
+        if not group:
+            continue
+        group.sort(key=lambda r: (span_occurrences[r["slug"]][0],
+                                  r["name"].lower()))
+        out.append((heading, group))
+    return out
+
+
+def span_item_list_ld(name, url, rows):
+    """ItemList JSON-LD for a list of span rows, or "" for an empty list.
+
+    Returned as a <script> element for the page BODY rather than the <head>,
+    because page.html deliberately has no JSON-LD slot (E6: the template the
+    paid occasion pages render from must have no way to emit structured data).
+    A hub's ItemList is built from span rows only and carries ListItem
+    members, so nothing on this path can produce an "@type": "Event" -- the
+    property E6's own guard greps for.
+    """
+    if not rows:
+        return ""
+    ld = {
+        "@context": "https://schema.org",
+        "@type": "ItemList",
+        "name": name,
+        "numberOfItems": len(rows),
+        "itemListOrder": "https://schema.org/ItemListOrderAscending",
+        "url": url,
+        "itemListElement": [
+            {
+                "@type": "ListItem",
+                "position": i + 1,
+                "name": r["name"],
+                "url": f"{SITE_BASE_URL}/holiday/{r['slug']}/",
+            }
+            for i, r in enumerate(rows)
+        ],
+    }
+    payload = json.dumps(ld, ensure_ascii=False).replace("</", "<\\/")
+    return f'<script type="application/ld+json">{payload}</script>'
+
+
+def month_hub_side(current, month_counts):
+    """The hub rail: all twelve months with their span counts (E8d)."""
+    items = []
+    for m in range(1, 13):
+        n = month_counts.get(m, 0)
+        cur = ' aria-current="page"' if m == current else ""
+        items.append(
+            f'<li><a href="{month_hub_path(m)}"{cur}>'
+            f'<span>{MONTH_NAMES[m]}</span>'
+            f'<span class="mono">{n}</span></a></li>'
+        )
+    return f'<h2>By month</h2><ul class="list-side">{"".join(items)}</ul>'
+
+
+def month_hub_html(month, rows, span_occurrences, perennial_index, month_days,
+                   published, month_counts):
+    """/<month>/ -- E8d's hub for one calendar month. Returns (body, side).
+
+    Why this page exists: by decision 3 of the E8 plan an awareness month is
+    listed in the main table of exactly one dated page -- the day it starts --
+    so before this hub the only way to find what runs through November was to
+    land on November 1. "What awareness month is it" is the query, and a month
+    is the unit it is asked in.
+
+    Three blocks in E8d's order (months, then weeks by date, then the seasons
+    and other ranges), then the whole month as a link grid to the perennial
+    date pages. A span appears on every month its current occurrence touches,
+    so Kwanzaa is on both /december/ and /january/. The date grid comes from
+    perennial_date_li(), which /dates/ also uses, so the two pages cannot
+    disagree about a date.
+
+    A month with no spans yet is a real page, not a placeholder: it still
+    answers the date question, and it says plainly that nothing is on record
+    for the month as a whole rather than rendering an empty heading. Tier S of
+    the content queue is still seeding span rows, so most months are in that
+    state today and will fill in with no code change.
+
+    Reuses the /dates/ markup exactly -- .plain, .cat-list, .list-side,
+    .note -- so this page type needs no CSS of its own.
+    """
+    name = MONTH_NAMES[month]
+    groups = span_hub_groups(rows, span_occurrences)
+    ordered = [r for _, g in groups for r in g]
+    n_spans = len(ordered)
+
+    if n_spans:
+        intro = (
+            f'<p class="intro">{n_spans} '
+            f'{plural(n_spans, "observance")} on the calendar '
+            f'{plural(n_spans, "runs", "run")} through {name}, or through part '
+            f"of it, rather than falling on a single day. Each one below shows "
+            f"the dates of its next occurrence; its own page always shows the "
+            f"current ones.</p>"
+        )
+    else:
+        intro = (
+            f'<p class="intro">Nothing on record yet runs for the whole of '
+            f"{name}, or for a week or a season inside it. Every date in "
+            f"{name} has a page of its own, listed below.</p>"
+        )
+
+    blocks = []
+    for heading, group in groups:
+        items = "".join(
+            span_hub_entry(r, span_occurrences[r["slug"]]) for r in group
+        )
+        blocks.append(f"<h2>{heading}</h2>"
+                      f'<ul class="cat-list">{items}</ul>')
+
+    grid = "".join(
+        perennial_date_li(k, perennial_index, published)
+        for k in month_days if k[0] == month
+    )
+    dates_block = (f"<h2>Every date in {name}</h2>"
+                   f'<ul class="cat-list">{grid}</ul>')
+
+    note = (
+        '<div class="note">'
+        "<p>The same thing for the rest of the year: "
+        '<a href="/awareness/">awareness months and weeks, month by month</a>.</p>'
+        "<p>For one particular calendar date in any year, see "
+        '<a href="/dates/">every date of the year</a>.</p>'
+        "</div>"
+    )
+
+    body = (
+        '<div class="plain">'
+        + intro
+        + "".join(blocks)
+        + dates_block
+        + note
+        + "</div>"
+        + span_item_list_ld(
+            f"Awareness months and weeks in {name}",
+            f"{SITE_BASE_URL}{month_hub_path(month)}",
+            ordered,
+        )
+    )
+    return body, month_hub_side(month, month_counts)
+
+
+def awareness_index_html(by_month, span_occurrences):
+    """/awareness/ -- E8d's index of all twelve month hubs. Returns (body, side).
+
+    One block per month, every month, including the ones with nothing on
+    record: a reader scanning the year for "is there an awareness month for
+    this" is owed the whole year, and a month listed as empty today is the one
+    a Tier S row fills in tomorrow.
+
+    The per-month group headings are left off here -- a whole-month span reads
+    "All of February 2027" in its own date line, which says what it is -- but
+    the order is still months, then weeks, then seasons, from
+    span_hub_groups(), so this page and the month hubs rank them the same way.
+    """
+    total = sum(len(v) for v in by_month.values())
+    if total:
+        lead = (
+            f"Some observances run for a whole month, a week or a season "
+            f"rather than falling on a single day: {total} of them are on the "
+            f"calendar. Here they are by month, each showing the dates of its "
+            f"next occurrence."
+        )
+    else:
+        lead = (
+            "Some observances run for a whole month, a week or a season "
+            "rather than falling on a single day. None is on the calendar "
+            "yet. Every month still has a page of its own listing that "
+            "month&rsquo;s dates."
+        )
+
+    blocks, side_items = [], []
+    for m in range(1, 13):
+        name = MONTH_NAMES[m]
+        anchor = name.lower()
+        rows = by_month.get(m, [])
+        ordered = [r for _, g in span_hub_groups(rows, span_occurrences)
+                   for r in g]
+        if ordered:
+            items = "".join(
+                span_hub_entry(r, span_occurrences[r["slug"]]) for r in ordered
+            )
+            inner = (
+                f'<ul class="cat-list">{items}</ul>'
+                f'<p><a href="{month_hub_path(m)}">{name} in full</a> '
+                f"&mdash; these and every date in the month.</p>"
+            )
+        else:
+            inner = (
+                f"<p>Nothing on record yet runs through {name} or a week "
+                f'inside it. <a href="{month_hub_path(m)}">Every date in '
+                f"{name}</a> still has a page.</p>"
+            )
+        blocks.append(
+            f'<h2 id="{anchor}"><a href="{month_hub_path(m)}">{name}</a></h2>'
+            + inner
+        )
+        side_items.append(
+            f'<li><a href="#{anchor}"><span>{name}</span>'
+            f'<span class="mono">{len(rows)}</span></a></li>'
+        )
+
+    body = (
+        '<div class="plain">'
+        f'<p class="intro">{lead}</p>'
+        '<p class="intro">A month or a week is listed in the main table of the '
+        "day it starts and nowhere else, so this is the page that answers what "
+        "is running now. Every month also has a hub of its own, with that "
+        "month&rsquo;s dates alongside its awareness months.</p>"
+        + "".join(blocks)
+        + '<div class="note">'
+        "<p>For one particular calendar date in any year, see "
+        '<a href="/dates/">every date of the year</a>.</p>'
+        "</div>"
+        "</div>"
+    )
+    side = f'<h2>Months</h2><ul class="list-side">{"".join(side_items)}</ul>'
     return body, side
 
 
@@ -3604,6 +3892,15 @@ def render_perennial_page(key, bucket, prev_key, next_key, template, chrome,
             f'\n<script type="application/ld+json">{ld_json}</script>'
         )
 
+    # E8d bullet 3: Today / Calendar / November / November 12. One
+    # hierarchy, the one E3 settled on, with the month hub inserted as the
+    # parent it now has. Gated on SPANS_RENDER because that is what decides
+    # whether /november/ exists at all.
+    crumb_trail = [("Calendar", "/dates/")]
+    if SPANS_RENDER:
+        crumb_trail.append((MONTH_NAMES[month], month_hub_path(month)))
+    crumb_trail.append((label, None))
+
     prev_label = month_day_label(*prev_key)
     next_label = month_day_label(*next_key)
     stepper = (
@@ -3624,7 +3921,7 @@ def render_perennial_page(key, bucket, prev_key, next_key, template, chrome,
         "URL": url,
         "PATH": path,
         "HERO_IMAGE_ABS": card_url or f"{SITE_BASE_URL}{hero_rel}",
-        "CRUMBS": crumbs_html(("Calendar", "/dates/"), (label, None)),
+        "CRUMBS": crumbs_html(*crumb_trail),
         "HEADLINE": esc_attr(share_title),
         "HERO_LABEL": esc_attr(label),
         "HERO_META": hero_day_meta(annual, n, floating=nf),
@@ -4329,9 +4626,38 @@ def generate(holidays, today, site_dir, dry_run=False, templates_dir=None,
         f'<a href="{year_index_path(y)}">{y}</a>' for y in archive_years
     )
 
+    # ---- awareness month hubs and /awareness/ (E8d) ----
+    # A span is placed on every month its CURRENT occurrence touches, so
+    # Kwanzaa (Dec 26 - Jan 1) is on both /december/ and /january/, and the
+    # dates a hub prints are the dates its spans' own pages print. Gated on
+    # SPANS_RENDER, not on whether any span row exists: the twelve hubs are a
+    # permanent part of the URL model from here, and a month with nothing on
+    # record says so rather than vanishing. With SPANS_RENDER off, no hub is
+    # written, the perennial breadcrumb loses its month crumb and /dates/
+    # loses its awareness paragraph -- the build is byte-identical to pre-E8.
+    month_hub_spans = {m: [] for m in range(1, 13)}
+    if SPANS_RENDER:
+        for slug in span_order:
+            row = spans_by_slug[slug]
+            start, end = span_occurrences[slug]
+            months_touched, d = [], start
+            while d <= end:
+                if d.month not in months_touched:
+                    months_touched.append(d.month)
+                d += datetime.timedelta(days=1)
+            for m in sorted(months_touched):
+                month_hub_spans[m].append(row)
+    month_hub_counts = {m: len(v) for m, v in month_hub_spans.items()}
+
     dates_body, dates_side = dates_hub_html(
         perennial_index, perennial_mds, perennial_published,
         year_links=year_links_html,
+        awareness_link=(
+            '<p class="intro">Some observances run for a whole month, a week '
+            "or a season rather than a single day. Those are gathered by "
+            'month: <a href="/awareness/">awareness months and weeks</a>.</p>'
+            if SPANS_RENDER else ""
+        ),
     )
     simple_pages["/dates/"] = render_simple_page(
         page_template, chromes["CALENDAR"],
@@ -4373,6 +4699,50 @@ def generate(holidays, today, site_dir, dry_run=False, templates_dir=None,
         if card_on:
             write_card(card_rel_for(year_index_path(y)),
                        year_card_png_bytes(y, card_loader), "year")
+
+    if SPANS_RENDER:
+        for m in range(1, 13):
+            mname = MONTH_NAMES[m]
+            hub_body, hub_side = month_hub_html(
+                m, month_hub_spans[m], span_occurrences, perennial_index,
+                perennial_mds, perennial_published, month_hub_counts,
+            )
+            nspan = month_hub_counts[m]
+            simple_pages[month_hub_path(m)] = render_simple_page(
+                page_template, chromes["CALENDAR"],
+                title=(f"{mname} Awareness Months and Weeks, and Every "
+                       f"{mname} Date | Today Celebrates"),
+                description=(
+                    f"The awareness months, weeks and seasons observed in "
+                    f"{mname}, with the dates each one runs, and every date "
+                    f"in {mname} with a page of its own."
+                    if nspan else
+                    f"Every date in {mname} with holidays and observances on "
+                    f"the calendar, and the awareness months and weeks that "
+                    f"run through the month."
+                ),
+                path=month_hub_path(m),
+                headline=f"{mname} awareness months and weeks",
+                body=hub_body,
+                side=hub_side,
+                crumbs=crumbs_html(("Calendar", "/dates/"), (mname, None)),
+            )
+
+        aware_body, aware_side = awareness_index_html(
+            month_hub_spans, span_occurrences)
+        simple_pages["/awareness/"] = render_simple_page(
+            page_template, chromes["CALENDAR"],
+            title="Awareness Months and Weeks, Month by Month | Today Celebrates",
+            description=(
+                "Every awareness month, awareness week and season on the "
+                "calendar, grouped by the month it runs in, with the dates "
+                "of its next occurrence."
+            ),
+            path="/awareness/", headline="Awareness months and weeks",
+            body=aware_body,
+            side=aware_side,
+            crumbs=crumbs_html(("Calendar", "/dates/"), ("Awareness", None)),
+        )
 
     simple_pages["/about/"] = render_simple_page(
         page_template, chromes["ABOUT"],
@@ -4783,6 +5153,13 @@ def generate(holidays, today, site_dir, dry_run=False, templates_dir=None,
         "span_perennial_fixed": sum(len(v) for v in span_md_fixed.values()),
         "span_perennial_moves": sum(len(v) for v in span_md_moves.values()),
         "span_categories": {c: len(v) for c, v in sorted(spans_in_category.items())},
+        "month_hubs": sorted(
+            p for p in simple_pages
+            if p in {month_hub_path(m) for m in range(1, 13)}
+        ),
+        "awareness_index": "/awareness/" in simple_pages,
+        "span_months": {MONTH_NAMES[m]: n
+                        for m, n in sorted(month_hub_counts.items()) if n},
         "occurrences": {slug: d.isoformat() for slug, d in occurrences.items()},
     }
 

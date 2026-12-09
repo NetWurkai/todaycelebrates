@@ -48,6 +48,51 @@
 /december-*
   Cache-Control: public, max-age=3600, stale-while-revalidate=86400
 
+# Awareness month hubs (/november/) and their index (E8d). One rule per
+# month again, for the same reason as the perennial pages above: these
+# live at the top level. These patterns and the /<month>-* ones above do
+# not overlap -- /november-* needs a hyphen after the month name and
+# /november/* a slash -- so no page is matched by both and the
+# header-concatenation problem noted further down does not arise here.
+/january/*
+  Cache-Control: public, max-age=3600, stale-while-revalidate=86400
+
+/february/*
+  Cache-Control: public, max-age=3600, stale-while-revalidate=86400
+
+/march/*
+  Cache-Control: public, max-age=3600, stale-while-revalidate=86400
+
+/april/*
+  Cache-Control: public, max-age=3600, stale-while-revalidate=86400
+
+/may/*
+  Cache-Control: public, max-age=3600, stale-while-revalidate=86400
+
+/june/*
+  Cache-Control: public, max-age=3600, stale-while-revalidate=86400
+
+/july/*
+  Cache-Control: public, max-age=3600, stale-while-revalidate=86400
+
+/august/*
+  Cache-Control: public, max-age=3600, stale-while-revalidate=86400
+
+/september/*
+  Cache-Control: public, max-age=3600, stale-while-revalidate=86400
+
+/october/*
+  Cache-Control: public, max-age=3600, stale-while-revalidate=86400
+
+/november/*
+  Cache-Control: public, max-age=3600, stale-while-revalidate=86400
+
+/december/*
+  Cache-Control: public, max-age=3600, stale-while-revalidate=86400
+
+/awareness/*
+  Cache-Control: public, max-age=3600, stale-while-revalidate=86400
+
 /category/*
   Cache-Control: public, max-age=3600, stale-while-revalidate=86400
 
