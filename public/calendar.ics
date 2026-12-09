@@ -5552,9 +5552,13 @@ DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:Christmas Card Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:Christmas Card Day\, observed on December 9\, is a lighthearted
-  holiday celebrated across the United States.\n\nhttps://todaycelebrates.c
- om/holiday/christmas-card-day/
+DESCRIPTION:Christmas Card Day is marked on December 9\, and no organizatio
+ n\, government body or news record accounts for the date. What is well doc
+ umented is the object itself: the first Christmas card was commissioned in
+  London in 1843\, printed in an edition of a thousand\, and judged a comme
+ rcial failure. The custom it started took another forty years and a Boston
+  lithographer to become an industry.\n\nhttps://todaycelebrates.com/holida
+ y/christmas-card-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/christmas-card-day/
 CATEGORIES:Celebration
 TRANSP:TRANSPARENT
@@ -13899,10 +13903,14 @@ DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:International Anti-Corruption Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:International Anti-Corruption Day\, observed on December 9\, en
- courages people across the United States to pause and recognize the people
-  and causes behind the day.\n\nhttps://todaycelebrates.com/holiday/interna
- tional-anti-corruption-day/
+DESCRIPTION:International Anti-Corruption Day falls on December 9 and is on
+ e of the few observances on the calendar with a treaty behind it. The Unit
+ ed Nations General Assembly created the day in the same 2003 resolution th
+ at adopted the United Nations Convention against Corruption\, which UNODC 
+ describes as the only legally binding universal anti-corruption instrument
+ . December 9 is also the day that treaty opened for signature in Merida\, 
+ Mexico.\n\nhttps://todaycelebrates.com/holiday/international-anti-corrupti
+ on-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/international-anti-corrup
  tion-day/
 CATEGORIES:Community
@@ -23151,8 +23159,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-brownie-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261209
+DTSTART;VALUE=DATE:20271208
+DTEND;VALUE=DATE:20271209
 SUMMARY:National Brownie Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:National Brownie Day falls on December 8\, and its own origin i
@@ -25547,8 +25555,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-christmas-tree-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261209
+DTSTART;VALUE=DATE:20271208
+DTEND;VALUE=DATE:20271209
 SUMMARY:National Christmas Tree Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:National Christmas Tree Day falls on December 8. Its origin is 
@@ -26557,8 +26565,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-crossword-solvers-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261209
+DTSTART;VALUE=DATE:20271208
+DTEND;VALUE=DATE:20271209
 SUMMARY:National Crossword Solvers Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:National Crossword Solvers Day falls on December 8 and is aimed
@@ -32301,8 +32309,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-lard-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261209
+DTSTART;VALUE=DATE:20271208
+DTEND;VALUE=DATE:20271209
 SUMMARY:National Lard Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:National Lard Day is a food-focused observance celebrated acros
@@ -32822,10 +32830,13 @@ DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:National Llama Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:National Llama Day is a nature-focused observance on December 9
- \, celebrated across the United States to draw attention to the plant\, an
- imal\, or landscape at its center.\n\nhttps://todaycelebrates.com/holiday/
- national-llama-day/
+DESCRIPTION:National Llama Day is marked on December 9\, and the observance
+  has no documented origin: no founder\, no first year\, no organization be
+ hind it and nothing on record explaining the date. The animal is far bette
+ r documented than the holiday. The American part of its story has taken a 
+ turn worth knowing\, because there are now about a quarter fewer llamas on
+  US farms than there were five years earlier.\n\nhttps://todaycelebrates.c
+ om/holiday/national-llama-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-llama-day/
 CATEGORIES:Nature
 TRANSP:TRANSPARENT
@@ -44759,8 +44770,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:pretend-to-be-a-time-traveler-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261209
+DTSTART;VALUE=DATE:20271208
+DTEND;VALUE=DATE:20271209
 SUMMARY:Pretend To Be a Time Traveler Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:Pretend To Be a Time Traveler Day\, observed on December 8\, is

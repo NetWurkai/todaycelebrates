@@ -2064,9 +2064,13 @@ DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:Christmas Card Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:Christmas Card Day\, observed on December 9\, is a lighthearted
-  holiday celebrated across the United States.\n\nhttps://todaycelebrates.c
- om/holiday/christmas-card-day/
+DESCRIPTION:Christmas Card Day is marked on December 9\, and no organizatio
+ n\, government body or news record accounts for the date. What is well doc
+ umented is the object itself: the first Christmas card was commissioned in
+  London in 1843\, printed in an edition of a thousand\, and judged a comme
+ rcial failure. The custom it started took another forty years and a Boston
+  lithographer to become an industry.\n\nhttps://todaycelebrates.com/holida
+ y/christmas-card-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/christmas-card-day/
 CATEGORIES:Celebration
 TRANSP:TRANSPARENT
@@ -8496,8 +8500,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-christmas-tree-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261209
+DTSTART;VALUE=DATE:20271208
+DTEND;VALUE=DATE:20271209
 SUMMARY:National Christmas Tree Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:National Christmas Tree Day falls on December 8. Its origin is 
@@ -13133,8 +13137,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:pretend-to-be-a-time-traveler-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261209
+DTSTART;VALUE=DATE:20271208
+DTEND;VALUE=DATE:20271209
 SUMMARY:Pretend To Be a Time Traveler Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:Pretend To Be a Time Traveler Day\, observed on December 8\, is
