@@ -152,14 +152,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:business-of-popping-corn-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261202
-DTEND;VALUE=DATE:20261203
+DTSTART;VALUE=DATE:20271202
+DTEND;VALUE=DATE:20271203
 SUMMARY:Business of Popping Corn Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:Business of Popping Corn Day is a food-focused observance celeb
- rated across the United States on December 2\, giving fans of the dish or 
- ingredient an excuse to seek it out and share it with others.\n\nhttps://t
- odaycelebrates.com/holiday/business-of-popping-corn-day/
+DESCRIPTION:Business of Popping Corn Day falls on December 2 and\, unusuall
+ y for a food observance\, points at the trade rather than the snack. No co
+ mpany\, trade group\, or federal agency claims to have created it\, and no
+ thing explains the date. The business it names\, though\, is well document
+ ed: a machine built in 1885\, a Depression-era theater economy\, and a fed
+ eral statute signed in 1996.\n\nhttps://todaycelebrates.com/holiday/busine
+ ss-of-popping-corn-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/business-of-popping-corn-
  day/
 CATEGORIES:Food
@@ -187,14 +190,18 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cabernet-franc-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
+DTSTART;VALUE=DATE:20271204
+DTEND;VALUE=DATE:20271205
 SUMMARY:Cabernet Franc Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:Cabernet Franc Day is a food-focused observance celebrated acro
- ss the United States on December 4\, giving fans of the dish or ingredient
-  an excuse to seek it out and share it with others.\n\nhttps://todaycelebr
- ates.com/holiday/cabernet-franc-day/
+DESCRIPTION:Cabernet Franc Day falls on December 4 and is one of the few ob
+ servances on this calendar whose creation is documented by the person who 
+ created it. Lori Budd of Dracaena Wines in Paso Robles\, California\, star
+ ted it as a social-media tasting that drew its first real crowd in 2015\, 
+ fixing the date on the anniversary of Cardinal Richelieu's death. The grap
+ e has the sturdier claim on attention: DNA work in California and France e
+ stablished Cabernet Franc as a parent of both Cabernet Sauvignon and Merlo
+ t.\n\nhttps://todaycelebrates.com/holiday/cabernet-franc-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/cabernet-franc-day/
 CATEGORIES:Food
 TRANSP:TRANSPARENT
@@ -1216,14 +1223,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-apple-pie-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261204
+DTSTART;VALUE=DATE:20271203
+DTEND;VALUE=DATE:20271204
 SUMMARY:National Apple Pie Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:National Apple Pie Day is a food-focused observance celebrated 
- across the United States on December 3\, giving fans of the dish or ingred
- ient an excuse to seek it out and share it with others.\n\nhttps://todayce
- lebrates.com/holiday/national-apple-pie-day/
+DESCRIPTION:National Apple Pie Day sits on December 3 here\, and that is wo
+ rth saying plainly at the top: most daily-holiday calendars run it on May 
+ 13 instead\, and neither date has a source behind it. No organization clai
+ ms the observance at all. The pie has a far better documented history than
+  the day does\, and most of it is an argument about what Americans ought t
+ o be eating.\n\nhttps://todaycelebrates.com/holiday/national-apple-pie-day
+ /
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-apple-pie-day/
 CATEGORIES:Food
 TRANSP:TRANSPARENT
@@ -1983,10 +1993,12 @@ DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:National Brownie Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:National Brownie Day is a food-focused observance celebrated ac
- ross the United States on December 8\, giving fans of the dish or ingredie
- nt an excuse to seek it out and share it with others.\n\nhttps://todaycele
- brates.com/holiday/national-brownie-day/
+DESCRIPTION:National Brownie Day falls on December 8\, and its own origin i
+ s undocumented: no founder\, no proclamation\, no stated reason for the da
+ te. The brownie's origin is better evidenced but still unsettled. A Chicag
+ o hotel claims it\, and the most influential American cookbook of the peri
+ od used the word "brownies" for something else entirely.\n\nhttps://todayc
+ elebrates.com/holiday/national-brownie-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-brownie-day/
 CATEGORIES:Food
 TRANSP:TRANSPARENT
@@ -3448,14 +3460,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-comfort-food-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
+DTSTART;VALUE=DATE:20271205
+DTEND;VALUE=DATE:20271206
 SUMMARY:National Comfort Food Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:National Comfort Food Day is a food-focused observance celebrat
- ed across the United States on December 5\, giving fans of the dish or ing
- redient an excuse to seek it out and share it with others.\n\nhttps://toda
- ycelebrates.com/holiday/national-comfort-food-day/
+DESCRIPTION:National Comfort Food Day is listed on December 5\, and like mo
+ st food days on this calendar it has no documented author. What it does ha
+ ve is an unusually well-studied subject: psychologists have spent two deca
+ des testing whether comfort food actually comforts anyone\, and the most r
+ ecent answer is less flattering than the phrase suggests. The term itself 
+ is also younger than the dishes it describes.\n\nhttps://todaycelebrates.c
+ om/holiday/national-comfort-food-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-comfort-food-day
  /
 CATEGORIES:Food
@@ -3466,8 +3481,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-cook-for-christmas-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
+DTSTART;VALUE=DATE:20271206
+DTEND;VALUE=DATE:20271207
 SUMMARY:National Cook for Christmas Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:National Cook for Christmas Day is a food-focused observance ce
@@ -3484,8 +3499,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-cookie-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
+DTSTART;VALUE=DATE:20271204
+DTEND;VALUE=DATE:20271205
 SUMMARY:National Cookie Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:National Cookie Day is a food-focused observance celebrated acr
@@ -3590,8 +3605,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-cotton-candy-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261207
-DTEND;VALUE=DATE:20261208
+DTSTART;VALUE=DATE:20271207
+DTEND;VALUE=DATE:20271208
 SUMMARY:National Cotton Candy Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:National Cotton Candy Day is a food-focused observance celebrat
@@ -4891,14 +4906,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-fritters-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261202
-DTEND;VALUE=DATE:20261203
+DTSTART;VALUE=DATE:20271202
+DTEND;VALUE=DATE:20271203
 SUMMARY:National Fritters Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:National Fritters Day is a food-focused observance celebrated a
- cross the United States on December 2\, giving fans of the dish or ingredi
- ent an excuse to seek it out and share it with others.\n\nhttps://todaycel
- ebrates.com/holiday/national-fritters-day/
+DESCRIPTION:National Fritters Day falls on December 2 and has no documented
+  origin: no trade group\, manufacturer\, agency\, or publication claims to
+  have established it\, and nothing accounts for the date. The fritter itse
+ lf is far better attested. The word has been in English since the fourteen
+ th century\, and fried batter recipes appear in the oldest surviving Engli
+ sh cookery manuscript.\n\nhttps://todaycelebrates.com/holiday/national-fri
+ tters-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-fritters-day/
 CATEGORIES:Food
 TRANSP:TRANSPARENT
@@ -5012,14 +5030,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-gazpacho-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
+DTSTART;VALUE=DATE:20271206
+DTEND;VALUE=DATE:20271207
 SUMMARY:National Gazpacho Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:National Gazpacho Day is a food-focused observance celebrated a
- cross the United States on December 6\, giving fans of the dish or ingredi
- ent an excuse to seek it out and share it with others.\n\nhttps://todaycel
- ebrates.com/holiday/national-gazpacho-day/
+DESCRIPTION:National Gazpacho Day falls on December 6\, which is a strange 
+ date for a cold soup that Spain drinks overwhelmingly in July. The origin 
+ of this observance is not well documented: no Spanish ministry\, trade bod
+ y\, producer or news outlet claims it\, and the calendar sites that carry 
+ it name no founder\, no first year and no reason for the date. The dish ha
+ s a far better documented history than the day does.\n\nhttps://todayceleb
+ rates.com/holiday/national-gazpacho-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-gazpacho-day/
 CATEGORIES:Food
 TRANSP:TRANSPARENT
@@ -5177,8 +5198,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-green-bean-casserole-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261204
+DTSTART;VALUE=DATE:20271203
+DTEND;VALUE=DATE:20271204
 SUMMARY:National Green Bean Casserole Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:National Green Bean Casserole Day is a food-focused observance 
@@ -6681,8 +6702,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-mousse-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261201
+DTSTART;VALUE=DATE:20271130
+DTEND;VALUE=DATE:20271201
 SUMMARY:National Mousse Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:National Mousse Day falls on November 30 and marks a dessert de
@@ -7390,14 +7411,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-peppermint-bark-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
 SUMMARY:National Peppermint Bark Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:National Peppermint Bark Day is a food-focused observance celeb
- rated across the United States on December 1\, giving fans of the dish or 
- ingredient an excuse to seek it out and share it with others.\n\nhttps://t
- odaycelebrates.com/holiday/national-peppermint-bark-day/
+DESCRIPTION:National Peppermint Bark Day is marked on December 1. The confe
+ ction has a firmly documented commercial origin: Williams Sonoma's test ki
+ tchen settled on the recipe in 1998\, after twenty rounds of trials. The d
+ ay does not. The company that calls itself the originator of the peppermin
+ t bark trend celebrates the occasion annually without anywhere claiming to
+  have created it\, and no other organization claims it either.\n\nhttps://
+ todaycelebrates.com/holiday/national-peppermint-bark-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-peppermint-bark-
  day/
 CATEGORIES:Food
@@ -7464,8 +7488,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-pie-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
 SUMMARY:National Pie Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:National Pie Day is a food-focused observance celebrated across

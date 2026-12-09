@@ -17,14 +17,17 @@ X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:business-of-popping-corn-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261202
-DTEND;VALUE=DATE:20261203
+DTSTART;VALUE=DATE:20271202
+DTEND;VALUE=DATE:20271203
 SUMMARY:Business of Popping Corn Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:Business of Popping Corn Day is a food-focused observance celeb
- rated across the United States on December 2\, giving fans of the dish or 
- ingredient an excuse to seek it out and share it with others.\n\nhttps://t
- odaycelebrates.com/holiday/business-of-popping-corn-day/
+DESCRIPTION:Business of Popping Corn Day falls on December 2 and\, unusuall
+ y for a food observance\, points at the trade rather than the snack. No co
+ mpany\, trade group\, or federal agency claims to have created it\, and no
+ thing explains the date. The business it names\, though\, is well document
+ ed: a machine built in 1885\, a Depression-era theater economy\, and a fed
+ eral statute signed in 1996.\n\nhttps://todaycelebrates.com/holiday/busine
+ ss-of-popping-corn-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/business-of-popping-corn-
  day/
 CATEGORIES:Food

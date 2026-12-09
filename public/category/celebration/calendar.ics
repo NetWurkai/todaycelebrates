@@ -686,8 +686,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bathtub-party-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
+DTSTART;VALUE=DATE:20271205
+DTEND;VALUE=DATE:20271206
 SUMMARY:Bathtub Party Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:Bathtub Party Day\, observed on December 5\, is a lighthearted 
@@ -6680,13 +6680,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:lets-hug-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261204
+DTSTART;VALUE=DATE:20271203
+DTEND;VALUE=DATE:20271204
 SUMMARY:Let's Hug Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:Let's Hug Day\, observed on December 3\, is a lighthearted holi
- day celebrated across the United States.\n\nhttps://todaycelebrates.com/ho
- liday/lets-hug-day/
+DESCRIPTION:Let's Hug Day falls on December 3. No organization\, agency or 
+ news outlet appears to have created it: the name circulates on daily-holid
+ ay calendars\, and not one of them names a founder\, a first year\, or a r
+ eason for the date. What can be said with a source is narrower\, and more 
+ interesting than the usual origin story — hugging has actually been meas
+ ured\, by researchers who were studying the common cold.\n\nhttps://todayc
+ elebrates.com/holiday/lets-hug-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/lets-hug-day/
 CATEGORIES:Celebration
 TRANSP:TRANSPARENT
@@ -6840,8 +6844,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:make-a-gift-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261204
+DTSTART;VALUE=DATE:20271203
+DTEND;VALUE=DATE:20271204
 SUMMARY:Make a Gift Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:Make a Gift Day\, observed on December 3\, is a lighthearted ho
@@ -7173,8 +7177,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:miners-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
+DTSTART;VALUE=DATE:20271206
+DTEND;VALUE=DATE:20271207
 SUMMARY:Miners' Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:Miners' Day\, observed on December 6\, is a lighthearted holida
@@ -7841,13 +7845,18 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-blue-jeans-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
+DTSTART;VALUE=DATE:20271205
+DTEND;VALUE=DATE:20271206
 SUMMARY:National Blue Jeans Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:National Blue Jeans Day\, observed on December 5\, is a lighthe
- arted holiday celebrated across the United States.\n\nhttps://todaycelebra
- tes.com/holiday/national-blue-jeans-day/
+DESCRIPTION:National Blue Jeans Day is listed on December 5\, and nothing d
+ ocuments why. No manufacturer\, trade body\, museum or government page cla
+ ims the day or explains the date\, and the daily-holiday calendars that ca
+ rry it do not agree with each other about when it falls. What is documente
+ d\, to the day\, is the garment: the patent that made riveted work pants p
+ ossible was granted on May 20\, 1873\, and that is the anniversary the ind
+ ustry itself keeps.\n\nhttps://todaycelebrates.com/holiday/national-blue-j
+ eans-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-blue-jeans-day/
 CATEGORIES:Celebration
 TRANSP:TRANSPARENT
@@ -8448,13 +8457,18 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-christmas-lights-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
 SUMMARY:National Christmas Lights Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:National Christmas Lights Day\, observed on December 1\, is a l
- ighthearted holiday celebrated across the United States.\n\nhttps://todayc
- elebrates.com/holiday/national-christmas-lights-day/
+DESCRIPTION:National Christmas Lights Day falls on December 1 and works in 
+ practice as an unofficial starting gun for the season's displays. Who name
+ d it\, and when\, is not documented by any source this site accepts: it ap
+ pears only on holiday-listing sites\, with no founding organization\, proc
+ lamation or agency behind it. What is documented is the technology underne
+ ath it\, which begins with one of Thomas Edison's associates hand-wiring e
+ ighty bulbs onto a tree in a Manhattan townhouse.\n\nhttps://todaycelebrat
+ es.com/holiday/national-christmas-lights-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-christmas-lights
  -day/
 CATEGORIES:Celebration
@@ -8486,9 +8500,12 @@ DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:National Christmas Tree Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:National Christmas Tree Day\, observed on December 8\, is a lig
- hthearted holiday celebrated across the United States.\n\nhttps://todaycel
- ebrates.com/holiday/national-christmas-tree-day/
+DESCRIPTION:National Christmas Tree Day falls on December 8. Its origin is 
+ not documented: there is no proclamation\, no founding organization\, and 
+ no record of who chose the date or why. The tree itself has a far better-k
+ ept history\, most of it traceable through the White House and\, since 192
+ 3\, through the National Christmas Tree on the Ellipse in Washington.\n\nh
+ ttps://todaycelebrates.com/holiday/national-christmas-tree-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-christmas-tree-d
  ay/
 CATEGORIES:Celebration
@@ -10082,8 +10099,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-mason-jar-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261201
+DTSTART;VALUE=DATE:20271130
+DTEND;VALUE=DATE:20271201
 SUMMARY:National Mason Jar Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:National Mason Jar Day falls on November 30\, the date embossed
@@ -10608,8 +10625,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-package-protection-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261202
-DTEND;VALUE=DATE:20261203
+DTSTART;VALUE=DATE:20271202
+DTEND;VALUE=DATE:20271203
 SUMMARY:National Package Protection Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:National Package Protection Day\, observed on December 2\, is a
@@ -10709,13 +10726,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-pearl-harbor-remembrance-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261207
-DTEND;VALUE=DATE:20261208
+DTSTART;VALUE=DATE:20271207
+DTEND;VALUE=DATE:20271208
 SUMMARY:National Pearl Harbor Remembrance Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:National Pearl Harbor Remembrance Day\, observed on December 7\
- , is a lighthearted holiday celebrated across the United States.\n\nhttps:
- //todaycelebrates.com/holiday/national-pearl-harbor-remembrance-day/
+DESCRIPTION:National Pearl Harbor Remembrance Day falls on December 7\, the
+  anniversary of the 1941 Japanese attack on the United States Pacific Flee
+ t at Pearl Harbor\, Hawaii. Congress designated the day in 1994\, and the 
+ law asks the President to issue a proclamation each year calling for cerem
+ onies and for the American flag to be flown at half-staff. December 7\, 20
+ 26 is the attack's 85th anniversary.\n\nhttps://todaycelebrates.com/holida
+ y/national-pearl-harbor-remembrance-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-pearl-harbor-rem
  embrance-day/
 CATEGORIES:Celebration
@@ -10726,8 +10747,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-personal-space-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261201
+DTSTART;VALUE=DATE:20271130
+DTEND;VALUE=DATE:20271201
 SUMMARY:National Personal Space Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:National Personal Space Day\, observed on November 30\, is a li
@@ -11109,8 +11130,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-roof-over-your-head-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261204
+DTSTART;VALUE=DATE:20271203
+DTEND;VALUE=DATE:20271204
 SUMMARY:National Roof-Over-Your-Head Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:National Roof-Over-Your-Head Day\, observed on December 3\, is 
@@ -11308,8 +11329,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-sock-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
+DTSTART;VALUE=DATE:20271204
+DTEND;VALUE=DATE:20271205
 SUMMARY:National Sock Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:National Sock Day\, observed on December 4\, is a lighthearted 
@@ -12865,8 +12886,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:perpetual-youth-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261201
+DTSTART;VALUE=DATE:20271130
+DTEND;VALUE=DATE:20271201
 SUMMARY:Perpetual Youth Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:Perpetual Youth Day\, observed on November 30\, is a lightheart
@@ -13439,8 +13460,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rosa-parks-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
 SUMMARY:Rosa Parks Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:Rosa Parks Day\, observed on December 1\, is a lighthearted hol
@@ -14142,13 +14163,18 @@ END:VEVENT
 BEGIN:VEVENT
 UID:st-nicholas-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
+DTSTART;VALUE=DATE:20271206
+DTEND;VALUE=DATE:20271207
 SUMMARY:St. Nicholas Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:St. Nicholas Day\, observed on December 6\, is a lighthearted h
- oliday celebrated across the United States.\n\nhttps://todaycelebrates.com
- /holiday/st-nicholas-day/
+DESCRIPTION:St. Nicholas Day falls on December 6 and honors a fourth-centur
+ y bishop of Myra\, on the southern coast of what is now Turkey\, whose rep
+ utation for secret gift-giving eventually became Santa Claus. In much of n
+ orthern Europe it is still the main children's gift day of the season\, ke
+ pt on the evening of the 5th or the morning of the 6th. In the United Stat
+ es it survives mostly in German\, Dutch and Polish families — and\, less
+  visibly\, in the figure it produced.\n\nhttps://todaycelebrates.com/holid
+ ay/st-nicholas-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/st-nicholas-day/
 CATEGORIES:Celebration
 TRANSP:TRANSPARENT
@@ -15249,27 +15275,6 @@ DESCRIPTION:The First Day of Spring\, observed on March 20\, is a lighthear
  ted holiday celebrated across the United States.\n\nhttps://todaycelebrate
  s.com/holiday/the-first-day-of-spring/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/the-first-day-of-spring/
-CATEGORIES:Celebration
-TRANSP:TRANSPARENT
-CLASS:PUBLIC
-SEQUENCE:0
-END:VEVENT
-BEGIN:VEVENT
-UID:the-start-of-hanukkah-20261204@todaycelebrates.com
-DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:The Start of Hanukkah
-DESCRIPTION:Hanukkah is an eight-night festival that begins on 25 Kislev an
- d marks the rededication of the Second Temple in Jerusalem after the Macca
- bean revolt. A day in the Hebrew calendar begins at sundown\, so the first
-  candle is lit on the evening the festival opens — the date listed here 
- — while 25 Kislev itself is the Gregorian day that follows. It was for m
- ost of its history a minor holiday\; its prominence in American life is a 
- nineteenth- and twentieth-century development\, and its nearness to Decemb
- er 25 has a good deal to do with that.\n\nhttps://todaycelebrates.com/holi
- day/the-start-of-hanukkah/
-URL;VALUE=URI:https://todaycelebrates.com/holiday/the-start-of-hanukkah/
 CATEGORIES:Celebration
 TRANSP:TRANSPARENT
 CLASS:PUBLIC

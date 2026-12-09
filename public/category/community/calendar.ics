@@ -2429,29 +2429,18 @@ CLASS:PUBLIC
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
-UID:givingtuesday-20261201@todaycelebrates.com
-DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:GivingTuesday
-DESCRIPTION:GivingTuesday\, observed on December 1\, encourages people acro
- ss the United States to pause and recognize the people and causes behind t
- he day.\n\nhttps://todaycelebrates.com/holiday/givingtuesday/
-URL;VALUE=URI:https://todaycelebrates.com/holiday/givingtuesday/
-CATEGORIES:Community
-TRANSP:TRANSPARENT
-CLASS:PUBLIC
-SEQUENCE:0
-END:VEVENT
-BEGIN:VEVENT
 UID:givingtuesday-20271130@todaycelebrates.com
 DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20271130
 DTEND;VALUE=DATE:20271201
 SUMMARY:GivingTuesday
-DESCRIPTION:GivingTuesday\, observed on December 1\, encourages people acro
- ss the United States to pause and recognize the people and causes behind t
- he day.\n\nhttps://todaycelebrates.com/holiday/givingtuesday/
+DESCRIPTION:GivingTuesday falls on the Tuesday after Thanksgiving\, which i
+ n 2026 is December 1. It was built in 2012 by a small team at a New York c
+ ultural institution who wanted to know what would happen if the branding d
+ iscipline behind Black Friday were pointed at charitable giving instead. T
+ he answer turned out to be large enough that the project outgrew its paren
+ t organization and became an independent nonprofit seven years later.\n\nh
+ ttps://todaycelebrates.com/holiday/givingtuesday/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/givingtuesday/
 CATEGORIES:Community
 TRANSP:TRANSPARENT
@@ -2464,9 +2453,13 @@ DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20281128
 DTEND;VALUE=DATE:20281129
 SUMMARY:GivingTuesday
-DESCRIPTION:GivingTuesday\, observed on December 1\, encourages people acro
- ss the United States to pause and recognize the people and causes behind t
- he day.\n\nhttps://todaycelebrates.com/holiday/givingtuesday/
+DESCRIPTION:GivingTuesday falls on the Tuesday after Thanksgiving\, which i
+ n 2026 is December 1. It was built in 2012 by a small team at a New York c
+ ultural institution who wanted to know what would happen if the branding d
+ iscipline behind Black Friday were pointed at charitable giving instead. T
+ he answer turned out to be large enough that the project outgrew its paren
+ t organization and became an independent nonprofit seven years later.\n\nh
+ ttps://todaycelebrates.com/holiday/givingtuesday/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/givingtuesday/
 CATEGORIES:Community
 TRANSP:TRANSPARENT
@@ -2479,9 +2472,13 @@ DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20291127
 DTEND;VALUE=DATE:20291128
 SUMMARY:GivingTuesday
-DESCRIPTION:GivingTuesday\, observed on December 1\, encourages people acro
- ss the United States to pause and recognize the people and causes behind t
- he day.\n\nhttps://todaycelebrates.com/holiday/givingtuesday/
+DESCRIPTION:GivingTuesday falls on the Tuesday after Thanksgiving\, which i
+ n 2026 is December 1. It was built in 2012 by a small team at a New York c
+ ultural institution who wanted to know what would happen if the branding d
+ iscipline behind Black Friday were pointed at charitable giving instead. T
+ he answer turned out to be large enough that the project outgrew its paren
+ t organization and became an independent nonprofit seven years later.\n\nh
+ ttps://todaycelebrates.com/holiday/givingtuesday/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/givingtuesday/
 CATEGORIES:Community
 TRANSP:TRANSPARENT
@@ -2494,9 +2491,13 @@ DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20301203
 DTEND;VALUE=DATE:20301204
 SUMMARY:GivingTuesday
-DESCRIPTION:GivingTuesday\, observed on December 1\, encourages people acro
- ss the United States to pause and recognize the people and causes behind t
- he day.\n\nhttps://todaycelebrates.com/holiday/givingtuesday/
+DESCRIPTION:GivingTuesday falls on the Tuesday after Thanksgiving\, which i
+ n 2026 is December 1. It was built in 2012 by a small team at a New York c
+ ultural institution who wanted to know what would happen if the branding d
+ iscipline behind Black Friday were pointed at charitable giving instead. T
+ he answer turned out to be large enough that the project outgrew its paren
+ t organization and became an independent nonprofit seven years later.\n\nh
+ ttps://todaycelebrates.com/holiday/givingtuesday/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/givingtuesday/
 CATEGORIES:Community
 TRANSP:TRANSPARENT
@@ -2509,9 +2510,13 @@ DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20311202
 DTEND;VALUE=DATE:20311203
 SUMMARY:GivingTuesday
-DESCRIPTION:GivingTuesday\, observed on December 1\, encourages people acro
- ss the United States to pause and recognize the people and causes behind t
- he day.\n\nhttps://todaycelebrates.com/holiday/givingtuesday/
+DESCRIPTION:GivingTuesday falls on the Tuesday after Thanksgiving\, which i
+ n 2026 is December 1. It was built in 2012 by a small team at a New York c
+ ultural institution who wanted to know what would happen if the branding d
+ iscipline behind Black Friday were pointed at charitable giving instead. T
+ he answer turned out to be large enough that the project outgrew its paren
+ t organization and became an independent nonprofit seven years later.\n\nh
+ ttps://todaycelebrates.com/holiday/givingtuesday/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/givingtuesday/
 CATEGORIES:Community
 TRANSP:TRANSPARENT
@@ -2524,9 +2529,13 @@ DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20321130
 DTEND;VALUE=DATE:20321201
 SUMMARY:GivingTuesday
-DESCRIPTION:GivingTuesday\, observed on December 1\, encourages people acro
- ss the United States to pause and recognize the people and causes behind t
- he day.\n\nhttps://todaycelebrates.com/holiday/givingtuesday/
+DESCRIPTION:GivingTuesday falls on the Tuesday after Thanksgiving\, which i
+ n 2026 is December 1. It was built in 2012 by a small team at a New York c
+ ultural institution who wanted to know what would happen if the branding d
+ iscipline behind Black Friday were pointed at charitable giving instead. T
+ he answer turned out to be large enough that the project outgrew its paren
+ t organization and became an independent nonprofit seven years later.\n\nh
+ ttps://todaycelebrates.com/holiday/givingtuesday/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/givingtuesday/
 CATEGORIES:Community
 TRANSP:TRANSPARENT
@@ -2539,9 +2548,13 @@ DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20331129
 DTEND;VALUE=DATE:20331130
 SUMMARY:GivingTuesday
-DESCRIPTION:GivingTuesday\, observed on December 1\, encourages people acro
- ss the United States to pause and recognize the people and causes behind t
- he day.\n\nhttps://todaycelebrates.com/holiday/givingtuesday/
+DESCRIPTION:GivingTuesday falls on the Tuesday after Thanksgiving\, which i
+ n 2026 is December 1. It was built in 2012 by a small team at a New York c
+ ultural institution who wanted to know what would happen if the branding d
+ iscipline behind Black Friday were pointed at charitable giving instead. T
+ he answer turned out to be large enough that the project outgrew its paren
+ t organization and became an independent nonprofit seven years later.\n\nh
+ ttps://todaycelebrates.com/holiday/givingtuesday/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/givingtuesday/
 CATEGORIES:Community
 TRANSP:TRANSPARENT
@@ -2554,9 +2567,13 @@ DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20341128
 DTEND;VALUE=DATE:20341129
 SUMMARY:GivingTuesday
-DESCRIPTION:GivingTuesday\, observed on December 1\, encourages people acro
- ss the United States to pause and recognize the people and causes behind t
- he day.\n\nhttps://todaycelebrates.com/holiday/givingtuesday/
+DESCRIPTION:GivingTuesday falls on the Tuesday after Thanksgiving\, which i
+ n 2026 is December 1. It was built in 2012 by a small team at a New York c
+ ultural institution who wanted to know what would happen if the branding d
+ iscipline behind Black Friday were pointed at charitable giving instead. T
+ he answer turned out to be large enough that the project outgrew its paren
+ t organization and became an independent nonprofit seven years later.\n\nh
+ ttps://todaycelebrates.com/holiday/givingtuesday/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/givingtuesday/
 CATEGORIES:Community
 TRANSP:TRANSPARENT
@@ -2569,9 +2586,13 @@ DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20351127
 DTEND;VALUE=DATE:20351128
 SUMMARY:GivingTuesday
-DESCRIPTION:GivingTuesday\, observed on December 1\, encourages people acro
- ss the United States to pause and recognize the people and causes behind t
- he day.\n\nhttps://todaycelebrates.com/holiday/givingtuesday/
+DESCRIPTION:GivingTuesday falls on the Tuesday after Thanksgiving\, which i
+ n 2026 is December 1. It was built in 2012 by a small team at a New York c
+ ultural institution who wanted to know what would happen if the branding d
+ iscipline behind Black Friday were pointed at charitable giving instead. T
+ he answer turned out to be large enough that the project outgrew its paren
+ t organization and became an independent nonprofit seven years later.\n\nh
+ ttps://todaycelebrates.com/holiday/givingtuesday/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/givingtuesday/
 CATEGORIES:Community
 TRANSP:TRANSPARENT
@@ -3590,14 +3611,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:international-day-for-the-abolition-of-slavery@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261202
-DTEND;VALUE=DATE:20261203
+DTSTART;VALUE=DATE:20271202
+DTEND;VALUE=DATE:20271203
 SUMMARY:International Day for the Abolition of Slavery
 RRULE:FREQ=YEARLY
-DESCRIPTION:International Day for the Abolition of Slavery\, observed on De
- cember 2\, encourages people across the United States to pause and recogni
- ze the people and causes behind the day.\n\nhttps://todaycelebrates.com/ho
- liday/international-day-for-the-abolition-of-slavery/
+DESCRIPTION:The International Day for the Abolition of Slavery falls on Dec
+ ember 2 and marks a legal anniversary rather than an emancipation. The Uni
+ ted Nations sets it on the day the General Assembly adopted the 1949 conve
+ ntion against trafficking in persons. Its subject is not slavery in the pa
+ st tense: on the most recent joint international estimate\, about 50 milli
+ on people were living in modern slavery in 2021.\n\nhttps://todaycelebrate
+ s.com/holiday/international-day-for-the-abolition-of-slavery/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/international-day-for-the
  -abolition-of-slavery/
 CATEGORIES:Community
@@ -3967,14 +3991,18 @@ END:VEVENT
 BEGIN:VEVENT
 UID:international-day-of-persons-with-disabilities@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261204
+DTSTART;VALUE=DATE:20271203
+DTEND;VALUE=DATE:20271204
 SUMMARY:International Day of Persons with Disabilities
 RRULE:FREQ=YEARLY
-DESCRIPTION:International Day of Persons with Disabilities\, observed on De
- cember 3\, encourages people across the United States to pause and recogni
- ze the people and causes behind the day.\n\nhttps://todaycelebrates.com/ho
- liday/international-day-of-persons-with-disabilities/
+DESCRIPTION:The International Day of Persons with Disabilities falls on Dec
+ ember 3\, and unlike most of the calendar it rests on an instrument you ca
+ n look up: the United Nations General Assembly proclaimed it in 1992. In 2
+ 026 the UN marks it under the theme "The CRPD at 20: Building on Progress\
+ , Advancing the Future\," twenty years after the General Assembly adopted 
+ the Convention on the Rights of Persons with Disabilities. The United Stat
+ es signed that treaty and has never ratified it.\n\nhttps://todaycelebrate
+ s.com/holiday/international-day-of-persons-with-disabilities/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/international-day-of-pers
  ons-with-disabilities/
 CATEGORIES:Community
@@ -4311,14 +4339,18 @@ END:VEVENT
 BEGIN:VEVENT
 UID:international-volunteer-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
+DTSTART;VALUE=DATE:20271205
+DTEND;VALUE=DATE:20271206
 SUMMARY:International Volunteer Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:International Volunteer Day\, observed on December 5\, encourag
- es people across the United States to pause and recognize the people and c
- auses behind the day.\n\nhttps://todaycelebrates.com/holiday/international
- -volunteer-day/
+DESCRIPTION:International Volunteer Day falls on December 5 and is one of t
+ he rare entries on this calendar with a documented act of designation behi
+ nd it: the United Nations General Assembly fixed the date in 1985. Its for
+ mal name is longer than the one anyone uses — International Volunteer Da
+ y for Economic and Social Development — and the second half of that titl
+ e is the part that explains it. In 2026 the day falls inside a year the Ge
+ neral Assembly has set aside for the same subject.\n\nhttps://todaycelebra
+ tes.com/holiday/international-volunteer-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/international-volunteer-d
  ay/
 CATEGORIES:Community
@@ -5207,8 +5239,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:mitten-tree-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
+DTSTART;VALUE=DATE:20271206
+DTEND;VALUE=DATE:20271207
 SUMMARY:Mitten Tree Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:Mitten Tree Day\, observed on December 6\, encourages people ac

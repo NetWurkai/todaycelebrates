@@ -16,13 +16,18 @@ X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:st-nicholas-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
+DTSTART;VALUE=DATE:20271206
+DTEND;VALUE=DATE:20271207
 SUMMARY:St. Nicholas Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:St. Nicholas Day\, observed on December 6\, is a lighthearted h
- oliday celebrated across the United States.\n\nhttps://todaycelebrates.com
- /holiday/st-nicholas-day/
+DESCRIPTION:St. Nicholas Day falls on December 6 and honors a fourth-centur
+ y bishop of Myra\, on the southern coast of what is now Turkey\, whose rep
+ utation for secret gift-giving eventually became Santa Claus. In much of n
+ orthern Europe it is still the main children's gift day of the season\, ke
+ pt on the evening of the 5th or the morning of the 6th. In the United Stat
+ es it survives mostly in German\, Dutch and Polish families — and\, less
+  visibly\, in the figure it produced.\n\nhttps://todaycelebrates.com/holid
+ ay/st-nicholas-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/st-nicholas-day/
 CATEGORIES:Celebration
 TRANSP:TRANSPARENT

@@ -17,8 +17,8 @@ X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:national-cook-for-christmas-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
+DTSTART;VALUE=DATE:20271206
+DTEND;VALUE=DATE:20271207
 SUMMARY:National Cook for Christmas Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:National Cook for Christmas Day is a food-focused observance ce

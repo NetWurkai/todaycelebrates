@@ -17,13 +17,18 @@ X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:national-blue-jeans-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
+DTSTART;VALUE=DATE:20271205
+DTEND;VALUE=DATE:20271206
 SUMMARY:National Blue Jeans Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:National Blue Jeans Day\, observed on December 5\, is a lighthe
- arted holiday celebrated across the United States.\n\nhttps://todaycelebra
- tes.com/holiday/national-blue-jeans-day/
+DESCRIPTION:National Blue Jeans Day is listed on December 5\, and nothing d
+ ocuments why. No manufacturer\, trade body\, museum or government page cla
+ ims the day or explains the date\, and the daily-holiday calendars that ca
+ rry it do not agree with each other about when it falls. What is documente
+ d\, to the day\, is the garment: the patent that made riveted work pants p
+ ossible was granted on May 20\, 1873\, and that is the anniversary the ind
+ ustry itself keeps.\n\nhttps://todaycelebrates.com/holiday/national-blue-j
+ eans-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-blue-jeans-day/
 CATEGORIES:Celebration
 TRANSP:TRANSPARENT

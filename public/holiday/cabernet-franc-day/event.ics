@@ -17,14 +17,18 @@ X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:cabernet-franc-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
+DTSTART;VALUE=DATE:20271204
+DTEND;VALUE=DATE:20271205
 SUMMARY:Cabernet Franc Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:Cabernet Franc Day is a food-focused observance celebrated acro
- ss the United States on December 4\, giving fans of the dish or ingredient
-  an excuse to seek it out and share it with others.\n\nhttps://todaycelebr
- ates.com/holiday/cabernet-franc-day/
+DESCRIPTION:Cabernet Franc Day falls on December 4 and is one of the few ob
+ servances on this calendar whose creation is documented by the person who 
+ created it. Lori Budd of Dracaena Wines in Paso Robles\, California\, star
+ ted it as a social-media tasting that drew its first real crowd in 2015\, 
+ fixing the date on the anniversary of Cardinal Richelieu's death. The grap
+ e has the sturdier claim on attention: DNA work in California and France e
+ stablished Cabernet Franc as a parent of both Cabernet Sauvignon and Merlo
+ t.\n\nhttps://todaycelebrates.com/holiday/cabernet-franc-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/cabernet-franc-day/
 CATEGORIES:Food
 TRANSP:TRANSPARENT

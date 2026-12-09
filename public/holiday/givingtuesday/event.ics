@@ -14,29 +14,18 @@ SOURCE;VALUE=URI:https://todaycelebrates.com/holiday/givingtuesday/event.ic
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:givingtuesday-20261201@todaycelebrates.com
-DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:GivingTuesday
-DESCRIPTION:GivingTuesday\, observed on December 1\, encourages people acro
- ss the United States to pause and recognize the people and causes behind t
- he day.\n\nhttps://todaycelebrates.com/holiday/givingtuesday/
-URL;VALUE=URI:https://todaycelebrates.com/holiday/givingtuesday/
-CATEGORIES:Community
-TRANSP:TRANSPARENT
-CLASS:PUBLIC
-SEQUENCE:0
-END:VEVENT
-BEGIN:VEVENT
 UID:givingtuesday-20271130@todaycelebrates.com
 DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20271130
 DTEND;VALUE=DATE:20271201
 SUMMARY:GivingTuesday
-DESCRIPTION:GivingTuesday\, observed on December 1\, encourages people acro
- ss the United States to pause and recognize the people and causes behind t
- he day.\n\nhttps://todaycelebrates.com/holiday/givingtuesday/
+DESCRIPTION:GivingTuesday falls on the Tuesday after Thanksgiving\, which i
+ n 2026 is December 1. It was built in 2012 by a small team at a New York c
+ ultural institution who wanted to know what would happen if the branding d
+ iscipline behind Black Friday were pointed at charitable giving instead. T
+ he answer turned out to be large enough that the project outgrew its paren
+ t organization and became an independent nonprofit seven years later.\n\nh
+ ttps://todaycelebrates.com/holiday/givingtuesday/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/givingtuesday/
 CATEGORIES:Community
 TRANSP:TRANSPARENT
@@ -49,9 +38,13 @@ DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20281128
 DTEND;VALUE=DATE:20281129
 SUMMARY:GivingTuesday
-DESCRIPTION:GivingTuesday\, observed on December 1\, encourages people acro
- ss the United States to pause and recognize the people and causes behind t
- he day.\n\nhttps://todaycelebrates.com/holiday/givingtuesday/
+DESCRIPTION:GivingTuesday falls on the Tuesday after Thanksgiving\, which i
+ n 2026 is December 1. It was built in 2012 by a small team at a New York c
+ ultural institution who wanted to know what would happen if the branding d
+ iscipline behind Black Friday were pointed at charitable giving instead. T
+ he answer turned out to be large enough that the project outgrew its paren
+ t organization and became an independent nonprofit seven years later.\n\nh
+ ttps://todaycelebrates.com/holiday/givingtuesday/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/givingtuesday/
 CATEGORIES:Community
 TRANSP:TRANSPARENT
@@ -64,9 +57,13 @@ DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20291127
 DTEND;VALUE=DATE:20291128
 SUMMARY:GivingTuesday
-DESCRIPTION:GivingTuesday\, observed on December 1\, encourages people acro
- ss the United States to pause and recognize the people and causes behind t
- he day.\n\nhttps://todaycelebrates.com/holiday/givingtuesday/
+DESCRIPTION:GivingTuesday falls on the Tuesday after Thanksgiving\, which i
+ n 2026 is December 1. It was built in 2012 by a small team at a New York c
+ ultural institution who wanted to know what would happen if the branding d
+ iscipline behind Black Friday were pointed at charitable giving instead. T
+ he answer turned out to be large enough that the project outgrew its paren
+ t organization and became an independent nonprofit seven years later.\n\nh
+ ttps://todaycelebrates.com/holiday/givingtuesday/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/givingtuesday/
 CATEGORIES:Community
 TRANSP:TRANSPARENT
@@ -79,9 +76,13 @@ DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20301203
 DTEND;VALUE=DATE:20301204
 SUMMARY:GivingTuesday
-DESCRIPTION:GivingTuesday\, observed on December 1\, encourages people acro
- ss the United States to pause and recognize the people and causes behind t
- he day.\n\nhttps://todaycelebrates.com/holiday/givingtuesday/
+DESCRIPTION:GivingTuesday falls on the Tuesday after Thanksgiving\, which i
+ n 2026 is December 1. It was built in 2012 by a small team at a New York c
+ ultural institution who wanted to know what would happen if the branding d
+ iscipline behind Black Friday were pointed at charitable giving instead. T
+ he answer turned out to be large enough that the project outgrew its paren
+ t organization and became an independent nonprofit seven years later.\n\nh
+ ttps://todaycelebrates.com/holiday/givingtuesday/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/givingtuesday/
 CATEGORIES:Community
 TRANSP:TRANSPARENT
@@ -94,9 +95,13 @@ DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20311202
 DTEND;VALUE=DATE:20311203
 SUMMARY:GivingTuesday
-DESCRIPTION:GivingTuesday\, observed on December 1\, encourages people acro
- ss the United States to pause and recognize the people and causes behind t
- he day.\n\nhttps://todaycelebrates.com/holiday/givingtuesday/
+DESCRIPTION:GivingTuesday falls on the Tuesday after Thanksgiving\, which i
+ n 2026 is December 1. It was built in 2012 by a small team at a New York c
+ ultural institution who wanted to know what would happen if the branding d
+ iscipline behind Black Friday were pointed at charitable giving instead. T
+ he answer turned out to be large enough that the project outgrew its paren
+ t organization and became an independent nonprofit seven years later.\n\nh
+ ttps://todaycelebrates.com/holiday/givingtuesday/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/givingtuesday/
 CATEGORIES:Community
 TRANSP:TRANSPARENT
@@ -109,9 +114,13 @@ DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20321130
 DTEND;VALUE=DATE:20321201
 SUMMARY:GivingTuesday
-DESCRIPTION:GivingTuesday\, observed on December 1\, encourages people acro
- ss the United States to pause and recognize the people and causes behind t
- he day.\n\nhttps://todaycelebrates.com/holiday/givingtuesday/
+DESCRIPTION:GivingTuesday falls on the Tuesday after Thanksgiving\, which i
+ n 2026 is December 1. It was built in 2012 by a small team at a New York c
+ ultural institution who wanted to know what would happen if the branding d
+ iscipline behind Black Friday were pointed at charitable giving instead. T
+ he answer turned out to be large enough that the project outgrew its paren
+ t organization and became an independent nonprofit seven years later.\n\nh
+ ttps://todaycelebrates.com/holiday/givingtuesday/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/givingtuesday/
 CATEGORIES:Community
 TRANSP:TRANSPARENT
@@ -124,9 +133,13 @@ DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20331129
 DTEND;VALUE=DATE:20331130
 SUMMARY:GivingTuesday
-DESCRIPTION:GivingTuesday\, observed on December 1\, encourages people acro
- ss the United States to pause and recognize the people and causes behind t
- he day.\n\nhttps://todaycelebrates.com/holiday/givingtuesday/
+DESCRIPTION:GivingTuesday falls on the Tuesday after Thanksgiving\, which i
+ n 2026 is December 1. It was built in 2012 by a small team at a New York c
+ ultural institution who wanted to know what would happen if the branding d
+ iscipline behind Black Friday were pointed at charitable giving instead. T
+ he answer turned out to be large enough that the project outgrew its paren
+ t organization and became an independent nonprofit seven years later.\n\nh
+ ttps://todaycelebrates.com/holiday/givingtuesday/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/givingtuesday/
 CATEGORIES:Community
 TRANSP:TRANSPARENT
@@ -139,9 +152,13 @@ DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20341128
 DTEND;VALUE=DATE:20341129
 SUMMARY:GivingTuesday
-DESCRIPTION:GivingTuesday\, observed on December 1\, encourages people acro
- ss the United States to pause and recognize the people and causes behind t
- he day.\n\nhttps://todaycelebrates.com/holiday/givingtuesday/
+DESCRIPTION:GivingTuesday falls on the Tuesday after Thanksgiving\, which i
+ n 2026 is December 1. It was built in 2012 by a small team at a New York c
+ ultural institution who wanted to know what would happen if the branding d
+ iscipline behind Black Friday were pointed at charitable giving instead. T
+ he answer turned out to be large enough that the project outgrew its paren
+ t organization and became an independent nonprofit seven years later.\n\nh
+ ttps://todaycelebrates.com/holiday/givingtuesday/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/givingtuesday/
 CATEGORIES:Community
 TRANSP:TRANSPARENT
@@ -154,9 +171,13 @@ DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20351127
 DTEND;VALUE=DATE:20351128
 SUMMARY:GivingTuesday
-DESCRIPTION:GivingTuesday\, observed on December 1\, encourages people acro
- ss the United States to pause and recognize the people and causes behind t
- he day.\n\nhttps://todaycelebrates.com/holiday/givingtuesday/
+DESCRIPTION:GivingTuesday falls on the Tuesday after Thanksgiving\, which i
+ n 2026 is December 1. It was built in 2012 by a small team at a New York c
+ ultural institution who wanted to know what would happen if the branding d
+ iscipline behind Black Friday were pointed at charitable giving instead. T
+ he answer turned out to be large enough that the project outgrew its paren
+ t organization and became an independent nonprofit seven years later.\n\nh
+ ttps://todaycelebrates.com/holiday/givingtuesday/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/givingtuesday/
 CATEGORIES:Community
 TRANSP:TRANSPARENT

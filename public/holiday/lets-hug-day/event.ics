@@ -15,13 +15,17 @@ X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:lets-hug-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261204
+DTSTART;VALUE=DATE:20271203
+DTEND;VALUE=DATE:20271204
 SUMMARY:Let's Hug Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:Let's Hug Day\, observed on December 3\, is a lighthearted holi
- day celebrated across the United States.\n\nhttps://todaycelebrates.com/ho
- liday/lets-hug-day/
+DESCRIPTION:Let's Hug Day falls on December 3. No organization\, agency or 
+ news outlet appears to have created it: the name circulates on daily-holid
+ ay calendars\, and not one of them names a founder\, a first year\, or a r
+ eason for the date. What can be said with a source is narrower\, and more 
+ interesting than the usual origin story — hugging has actually been meas
+ ured\, by researchers who were studying the common cold.\n\nhttps://todayc
+ elebrates.com/holiday/lets-hug-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/lets-hug-day/
 CATEGORIES:Celebration
 TRANSP:TRANSPARENT

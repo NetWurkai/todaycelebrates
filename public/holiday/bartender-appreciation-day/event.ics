@@ -17,13 +17,18 @@ X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:bartender-appreciation-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
+DTSTART;VALUE=DATE:20271204
+DTEND;VALUE=DATE:20271205
 SUMMARY:Bartender Appreciation Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:Bartender Appreciation Day is a drinks-focused observance on De
- cember 4\, celebrated by beer and craft-brewery fans across the United Sta
- tes.\n\nhttps://todaycelebrates.com/holiday/bartender-appreciation-day/
+DESCRIPTION:Bartender Appreciation Day is marked in the first week of Decem
+ ber\, and unlike most entries on this calendar its origin is no mystery: a
+  liquor brand created it. In 2013 Sailor Jerry Rum ran a national contest 
+ for the most appreciated bartender in America and petitioned the federal g
+ overnment to recognize the first Friday of every December. What the brand 
+ never settled was the date\, and the calendars carrying the day have disag
+ reed about it ever since.\n\nhttps://todaycelebrates.com/holiday/bartender
+ -appreciation-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/bartender-appreciation-da
  y/
 CATEGORIES:Beer

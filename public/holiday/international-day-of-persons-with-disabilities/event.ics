@@ -17,14 +17,18 @@ X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:international-day-of-persons-with-disabilities@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261204
+DTSTART;VALUE=DATE:20271203
+DTEND;VALUE=DATE:20271204
 SUMMARY:International Day of Persons with Disabilities
 RRULE:FREQ=YEARLY
-DESCRIPTION:International Day of Persons with Disabilities\, observed on De
- cember 3\, encourages people across the United States to pause and recogni
- ze the people and causes behind the day.\n\nhttps://todaycelebrates.com/ho
- liday/international-day-of-persons-with-disabilities/
+DESCRIPTION:The International Day of Persons with Disabilities falls on Dec
+ ember 3\, and unlike most of the calendar it rests on an instrument you ca
+ n look up: the United Nations General Assembly proclaimed it in 1992. In 2
+ 026 the UN marks it under the theme "The CRPD at 20: Building on Progress\
+ , Advancing the Future\," twenty years after the General Assembly adopted 
+ the Convention on the Rights of Persons with Disabilities. The United Stat
+ es signed that treaty and has never ratified it.\n\nhttps://todaycelebrate
+ s.com/holiday/international-day-of-persons-with-disabilities/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/international-day-of-pers
  ons-with-disabilities/
 CATEGORIES:Community

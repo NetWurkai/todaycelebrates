@@ -2595,13 +2595,18 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bartender-appreciation-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
+DTSTART;VALUE=DATE:20271204
+DTEND;VALUE=DATE:20271205
 SUMMARY:Bartender Appreciation Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:Bartender Appreciation Day is a drinks-focused observance on De
- cember 4\, celebrated by beer and craft-brewery fans across the United Sta
- tes.\n\nhttps://todaycelebrates.com/holiday/bartender-appreciation-day/
+DESCRIPTION:Bartender Appreciation Day is marked in the first week of Decem
+ ber\, and unlike most entries on this calendar its origin is no mystery: a
+  liquor brand created it. In 2013 Sailor Jerry Rum ran a national contest 
+ for the most appreciated bartender in America and petitioned the federal g
+ overnment to recognize the first Friday of every December. What the brand 
+ never settled was the date\, and the calendars carrying the day have disag
+ reed about it ever since.\n\nhttps://todaycelebrates.com/holiday/bartender
+ -appreciation-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/bartender-appreciation-da
  y/
 CATEGORIES:Beer
@@ -2677,8 +2682,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bathtub-party-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
+DTSTART;VALUE=DATE:20271205
+DTEND;VALUE=DATE:20271206
 SUMMARY:Bathtub Party Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:Bathtub Party Day\, observed on December 5\, is a lighthearted 
@@ -4388,14 +4393,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:business-of-popping-corn-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261202
-DTEND;VALUE=DATE:20261203
+DTSTART;VALUE=DATE:20271202
+DTEND;VALUE=DATE:20271203
 SUMMARY:Business of Popping Corn Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:Business of Popping Corn Day is a food-focused observance celeb
- rated across the United States on December 2\, giving fans of the dish or 
- ingredient an excuse to seek it out and share it with others.\n\nhttps://t
- odaycelebrates.com/holiday/business-of-popping-corn-day/
+DESCRIPTION:Business of Popping Corn Day falls on December 2 and\, unusuall
+ y for a food observance\, points at the trade rather than the snack. No co
+ mpany\, trade group\, or federal agency claims to have created it\, and no
+ thing explains the date. The business it names\, though\, is well document
+ ed: a machine built in 1885\, a Depression-era theater economy\, and a fed
+ eral statute signed in 1996.\n\nhttps://todaycelebrates.com/holiday/busine
+ ss-of-popping-corn-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/business-of-popping-corn-
  day/
 CATEGORIES:Food
@@ -4601,14 +4609,18 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cabernet-franc-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
+DTSTART;VALUE=DATE:20271204
+DTEND;VALUE=DATE:20271205
 SUMMARY:Cabernet Franc Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:Cabernet Franc Day is a food-focused observance celebrated acro
- ss the United States on December 4\, giving fans of the dish or ingredient
-  an excuse to seek it out and share it with others.\n\nhttps://todaycelebr
- ates.com/holiday/cabernet-franc-day/
+DESCRIPTION:Cabernet Franc Day falls on December 4 and is one of the few ob
+ servances on this calendar whose creation is documented by the person who 
+ created it. Lori Budd of Dracaena Wines in Paso Robles\, California\, star
+ ted it as a social-media tasting that drew its first real crowd in 2015\, 
+ fixing the date on the anniversary of Cardinal Richelieu's death. The grap
+ e has the sturdier claim on attention: DNA work in California and France e
+ stablished Cabernet Franc as a parent of both Cabernet Sauvignon and Merlo
+ t.\n\nhttps://todaycelebrates.com/holiday/cabernet-franc-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/cabernet-franc-day/
 CATEGORIES:Food
 TRANSP:TRANSPARENT
@@ -6263,8 +6275,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:computer-security-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261201
+DTSTART;VALUE=DATE:20271130
+DTEND;VALUE=DATE:20271201
 SUMMARY:Computer Security Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:Computer Security Day falls on November 30 and has no documente
@@ -6640,25 +6652,6 @@ CLASS:PUBLIC
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
-UID:cyber-monday-20261130@todaycelebrates.com
-DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261201
-SUMMARY:Cyber Monday
-DESCRIPTION:Cyber Monday is the Monday after Thanksgiving\, and unlike most
-  days on this calendar it has a documented birth date and a traceable moti
- ve. It was invented in November 2005 by Shop.org\, the online-retail arm o
- f the National Retail Federation\, to give internet stores their own answe
- r to Black Friday. Shop.org's own executive director conceded at the time 
- that it was not actually the biggest online shopping day of the year.\n\nh
- ttps://todaycelebrates.com/holiday/cyber-monday/
-URL;VALUE=URI:https://todaycelebrates.com/holiday/cyber-monday/
-CATEGORIES:Tech
-TRANSP:TRANSPARENT
-CLASS:PUBLIC
-SEQUENCE:0
-END:VEVENT
-BEGIN:VEVENT
 UID:cyber-monday-20271129@todaycelebrates.com
 DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20271129
@@ -6972,8 +6965,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:day-of-the-ninja@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
+DTSTART;VALUE=DATE:20271205
+DTEND;VALUE=DATE:20271206
 SUMMARY:Day of the Ninja
 RRULE:FREQ=YEARLY
 DESCRIPTION:Day of the Ninja\, observed on December 5\, is a lighthearted\,
@@ -10880,29 +10873,18 @@ CLASS:PUBLIC
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
-UID:givingtuesday-20261201@todaycelebrates.com
-DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:GivingTuesday
-DESCRIPTION:GivingTuesday\, observed on December 1\, encourages people acro
- ss the United States to pause and recognize the people and causes behind t
- he day.\n\nhttps://todaycelebrates.com/holiday/givingtuesday/
-URL;VALUE=URI:https://todaycelebrates.com/holiday/givingtuesday/
-CATEGORIES:Community
-TRANSP:TRANSPARENT
-CLASS:PUBLIC
-SEQUENCE:0
-END:VEVENT
-BEGIN:VEVENT
 UID:givingtuesday-20271130@todaycelebrates.com
 DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20271130
 DTEND;VALUE=DATE:20271201
 SUMMARY:GivingTuesday
-DESCRIPTION:GivingTuesday\, observed on December 1\, encourages people acro
- ss the United States to pause and recognize the people and causes behind t
- he day.\n\nhttps://todaycelebrates.com/holiday/givingtuesday/
+DESCRIPTION:GivingTuesday falls on the Tuesday after Thanksgiving\, which i
+ n 2026 is December 1. It was built in 2012 by a small team at a New York c
+ ultural institution who wanted to know what would happen if the branding d
+ iscipline behind Black Friday were pointed at charitable giving instead. T
+ he answer turned out to be large enough that the project outgrew its paren
+ t organization and became an independent nonprofit seven years later.\n\nh
+ ttps://todaycelebrates.com/holiday/givingtuesday/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/givingtuesday/
 CATEGORIES:Community
 TRANSP:TRANSPARENT
@@ -10915,9 +10897,13 @@ DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20281128
 DTEND;VALUE=DATE:20281129
 SUMMARY:GivingTuesday
-DESCRIPTION:GivingTuesday\, observed on December 1\, encourages people acro
- ss the United States to pause and recognize the people and causes behind t
- he day.\n\nhttps://todaycelebrates.com/holiday/givingtuesday/
+DESCRIPTION:GivingTuesday falls on the Tuesday after Thanksgiving\, which i
+ n 2026 is December 1. It was built in 2012 by a small team at a New York c
+ ultural institution who wanted to know what would happen if the branding d
+ iscipline behind Black Friday were pointed at charitable giving instead. T
+ he answer turned out to be large enough that the project outgrew its paren
+ t organization and became an independent nonprofit seven years later.\n\nh
+ ttps://todaycelebrates.com/holiday/givingtuesday/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/givingtuesday/
 CATEGORIES:Community
 TRANSP:TRANSPARENT
@@ -10930,9 +10916,13 @@ DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20291127
 DTEND;VALUE=DATE:20291128
 SUMMARY:GivingTuesday
-DESCRIPTION:GivingTuesday\, observed on December 1\, encourages people acro
- ss the United States to pause and recognize the people and causes behind t
- he day.\n\nhttps://todaycelebrates.com/holiday/givingtuesday/
+DESCRIPTION:GivingTuesday falls on the Tuesday after Thanksgiving\, which i
+ n 2026 is December 1. It was built in 2012 by a small team at a New York c
+ ultural institution who wanted to know what would happen if the branding d
+ iscipline behind Black Friday were pointed at charitable giving instead. T
+ he answer turned out to be large enough that the project outgrew its paren
+ t organization and became an independent nonprofit seven years later.\n\nh
+ ttps://todaycelebrates.com/holiday/givingtuesday/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/givingtuesday/
 CATEGORIES:Community
 TRANSP:TRANSPARENT
@@ -10945,9 +10935,13 @@ DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20301203
 DTEND;VALUE=DATE:20301204
 SUMMARY:GivingTuesday
-DESCRIPTION:GivingTuesday\, observed on December 1\, encourages people acro
- ss the United States to pause and recognize the people and causes behind t
- he day.\n\nhttps://todaycelebrates.com/holiday/givingtuesday/
+DESCRIPTION:GivingTuesday falls on the Tuesday after Thanksgiving\, which i
+ n 2026 is December 1. It was built in 2012 by a small team at a New York c
+ ultural institution who wanted to know what would happen if the branding d
+ iscipline behind Black Friday were pointed at charitable giving instead. T
+ he answer turned out to be large enough that the project outgrew its paren
+ t organization and became an independent nonprofit seven years later.\n\nh
+ ttps://todaycelebrates.com/holiday/givingtuesday/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/givingtuesday/
 CATEGORIES:Community
 TRANSP:TRANSPARENT
@@ -10960,9 +10954,13 @@ DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20311202
 DTEND;VALUE=DATE:20311203
 SUMMARY:GivingTuesday
-DESCRIPTION:GivingTuesday\, observed on December 1\, encourages people acro
- ss the United States to pause and recognize the people and causes behind t
- he day.\n\nhttps://todaycelebrates.com/holiday/givingtuesday/
+DESCRIPTION:GivingTuesday falls on the Tuesday after Thanksgiving\, which i
+ n 2026 is December 1. It was built in 2012 by a small team at a New York c
+ ultural institution who wanted to know what would happen if the branding d
+ iscipline behind Black Friday were pointed at charitable giving instead. T
+ he answer turned out to be large enough that the project outgrew its paren
+ t organization and became an independent nonprofit seven years later.\n\nh
+ ttps://todaycelebrates.com/holiday/givingtuesday/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/givingtuesday/
 CATEGORIES:Community
 TRANSP:TRANSPARENT
@@ -10975,9 +10973,13 @@ DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20321130
 DTEND;VALUE=DATE:20321201
 SUMMARY:GivingTuesday
-DESCRIPTION:GivingTuesday\, observed on December 1\, encourages people acro
- ss the United States to pause and recognize the people and causes behind t
- he day.\n\nhttps://todaycelebrates.com/holiday/givingtuesday/
+DESCRIPTION:GivingTuesday falls on the Tuesday after Thanksgiving\, which i
+ n 2026 is December 1. It was built in 2012 by a small team at a New York c
+ ultural institution who wanted to know what would happen if the branding d
+ iscipline behind Black Friday were pointed at charitable giving instead. T
+ he answer turned out to be large enough that the project outgrew its paren
+ t organization and became an independent nonprofit seven years later.\n\nh
+ ttps://todaycelebrates.com/holiday/givingtuesday/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/givingtuesday/
 CATEGORIES:Community
 TRANSP:TRANSPARENT
@@ -10990,9 +10992,13 @@ DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20331129
 DTEND;VALUE=DATE:20331130
 SUMMARY:GivingTuesday
-DESCRIPTION:GivingTuesday\, observed on December 1\, encourages people acro
- ss the United States to pause and recognize the people and causes behind t
- he day.\n\nhttps://todaycelebrates.com/holiday/givingtuesday/
+DESCRIPTION:GivingTuesday falls on the Tuesday after Thanksgiving\, which i
+ n 2026 is December 1. It was built in 2012 by a small team at a New York c
+ ultural institution who wanted to know what would happen if the branding d
+ iscipline behind Black Friday were pointed at charitable giving instead. T
+ he answer turned out to be large enough that the project outgrew its paren
+ t organization and became an independent nonprofit seven years later.\n\nh
+ ttps://todaycelebrates.com/holiday/givingtuesday/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/givingtuesday/
 CATEGORIES:Community
 TRANSP:TRANSPARENT
@@ -11005,9 +11011,13 @@ DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20341128
 DTEND;VALUE=DATE:20341129
 SUMMARY:GivingTuesday
-DESCRIPTION:GivingTuesday\, observed on December 1\, encourages people acro
- ss the United States to pause and recognize the people and causes behind t
- he day.\n\nhttps://todaycelebrates.com/holiday/givingtuesday/
+DESCRIPTION:GivingTuesday falls on the Tuesday after Thanksgiving\, which i
+ n 2026 is December 1. It was built in 2012 by a small team at a New York c
+ ultural institution who wanted to know what would happen if the branding d
+ iscipline behind Black Friday were pointed at charitable giving instead. T
+ he answer turned out to be large enough that the project outgrew its paren
+ t organization and became an independent nonprofit seven years later.\n\nh
+ ttps://todaycelebrates.com/holiday/givingtuesday/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/givingtuesday/
 CATEGORIES:Community
 TRANSP:TRANSPARENT
@@ -11020,9 +11030,13 @@ DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20351127
 DTEND;VALUE=DATE:20351128
 SUMMARY:GivingTuesday
-DESCRIPTION:GivingTuesday\, observed on December 1\, encourages people acro
- ss the United States to pause and recognize the people and causes behind t
- he day.\n\nhttps://todaycelebrates.com/holiday/givingtuesday/
+DESCRIPTION:GivingTuesday falls on the Tuesday after Thanksgiving\, which i
+ n 2026 is December 1. It was built in 2012 by a small team at a New York c
+ ultural institution who wanted to know what would happen if the branding d
+ iscipline behind Black Friday were pointed at charitable giving instead. T
+ he answer turned out to be large enough that the project outgrew its paren
+ t organization and became an independent nonprofit seven years later.\n\nh
+ ttps://todaycelebrates.com/holiday/givingtuesday/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/givingtuesday/
 CATEGORIES:Community
 TRANSP:TRANSPARENT
@@ -14255,14 +14269,18 @@ END:VEVENT
 BEGIN:VEVENT
 UID:international-cheetah-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
+DTSTART;VALUE=DATE:20271204
+DTEND;VALUE=DATE:20271205
 SUMMARY:International Cheetah Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:International Cheetah Day is a nature-focused observance on Dec
- ember 4\, celebrated across the United States to draw attention to the pla
- nt\, animal\, or landscape at its center.\n\nhttps://todaycelebrates.com/h
- oliday/international-cheetah-day/
+DESCRIPTION:International Cheetah Day falls on December 4 and has what most
+  days on this calendar lack: a named founder\, a documented year\, and a s
+ tated reason for the date. Dr. Laurie Marker\, who founded the Cheetah Con
+ servation Fund\, designated it in 2010 in memory of Khayam\, a cheetah she
+  raised from a cub in Oregon in the 1970s\, and chose December 4 because i
+ t was Khayam's birthday. The most-cited scientific count puts about 7\,100
+  cheetahs in roughly 9 percent of the range the species once held.\n\nhttp
+ s://todaycelebrates.com/holiday/international-cheetah-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/international-cheetah-day
  /
 CATEGORIES:Nature
@@ -14538,14 +14556,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:international-civil-aviation-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261207
-DTEND;VALUE=DATE:20261208
+DTSTART;VALUE=DATE:20271207
+DTEND;VALUE=DATE:20271208
 SUMMARY:International Civil Aviation Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:International Civil Aviation Day\, observed on December 7\, cel
- ebrates a piece of technology or digital culture that's become part of eve
- ryday life across the United States.\n\nhttps://todaycelebrates.com/holida
- y/international-civil-aviation-day/
+DESCRIPTION:International Civil Aviation Day falls on December 7\, the date
+  in 1944 on which delegates meeting in Chicago signed the Convention on In
+ ternational Civil Aviation\, the treaty that created the organization now 
+ known as ICAO. ICAO's Assembly set the date in 1992 and timed the first ob
+ servance to 1994\, the Convention's fiftieth anniversary. The United Natio
+ ns General Assembly proclaimed it a UN day in 1996.\n\nhttps://todaycelebr
+ ates.com/holiday/international-civil-aviation-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/international-civil-aviat
  ion-day/
 CATEGORIES:Tech
@@ -14821,14 +14842,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:international-day-for-the-abolition-of-slavery@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261202
-DTEND;VALUE=DATE:20261203
+DTSTART;VALUE=DATE:20271202
+DTEND;VALUE=DATE:20271203
 SUMMARY:International Day for the Abolition of Slavery
 RRULE:FREQ=YEARLY
-DESCRIPTION:International Day for the Abolition of Slavery\, observed on De
- cember 2\, encourages people across the United States to pause and recogni
- ze the people and causes behind the day.\n\nhttps://todaycelebrates.com/ho
- liday/international-day-for-the-abolition-of-slavery/
+DESCRIPTION:The International Day for the Abolition of Slavery falls on Dec
+ ember 2 and marks a legal anniversary rather than an emancipation. The Uni
+ ted Nations sets it on the day the General Assembly adopted the 1949 conve
+ ntion against trafficking in persons. Its subject is not slavery in the pa
+ st tense: on the most recent joint international estimate\, about 50 milli
+ on people were living in modern slavery in 2021.\n\nhttps://todaycelebrate
+ s.com/holiday/international-day-for-the-abolition-of-slavery/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/international-day-for-the
  -abolition-of-slavery/
 CATEGORIES:Community
@@ -15325,14 +15349,18 @@ END:VEVENT
 BEGIN:VEVENT
 UID:international-day-of-persons-with-disabilities@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261204
+DTSTART;VALUE=DATE:20271203
+DTEND;VALUE=DATE:20271204
 SUMMARY:International Day of Persons with Disabilities
 RRULE:FREQ=YEARLY
-DESCRIPTION:International Day of Persons with Disabilities\, observed on De
- cember 3\, encourages people across the United States to pause and recogni
- ze the people and causes behind the day.\n\nhttps://todaycelebrates.com/ho
- liday/international-day-of-persons-with-disabilities/
+DESCRIPTION:The International Day of Persons with Disabilities falls on Dec
+ ember 3\, and unlike most of the calendar it rests on an instrument you ca
+ n look up: the United Nations General Assembly proclaimed it in 1992. In 2
+ 026 the UN marks it under the theme "The CRPD at 20: Building on Progress\
+ , Advancing the Future\," twenty years after the General Assembly adopted 
+ the Convention on the Rights of Persons with Disabilities. The United Stat
+ es signed that treaty and has never ratified it.\n\nhttps://todaycelebrate
+ s.com/holiday/international-day-of-persons-with-disabilities/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/international-day-of-pers
  ons-with-disabilities/
 CATEGORIES:Community
@@ -17557,14 +17585,18 @@ END:VEVENT
 BEGIN:VEVENT
 UID:international-volunteer-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
+DTSTART;VALUE=DATE:20271205
+DTEND;VALUE=DATE:20271206
 SUMMARY:International Volunteer Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:International Volunteer Day\, observed on December 5\, encourag
- es people across the United States to pause and recognize the people and c
- auses behind the day.\n\nhttps://todaycelebrates.com/holiday/international
- -volunteer-day/
+DESCRIPTION:International Volunteer Day falls on December 5 and is one of t
+ he rare entries on this calendar with a documented act of designation behi
+ nd it: the United Nations General Assembly fixed the date in 1985. Its for
+ mal name is longer than the one anyone uses — International Volunteer Da
+ y for Economic and Social Development — and the second half of that titl
+ e is the part that explains it. In 2026 the day falls inside a year the Ge
+ neral Assembly has set aside for the same subject.\n\nhttps://todaycelebra
+ tes.com/holiday/international-volunteer-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/international-volunteer-d
  ay/
 CATEGORIES:Community
@@ -18722,13 +18754,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:lets-hug-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261204
+DTSTART;VALUE=DATE:20271203
+DTEND;VALUE=DATE:20271204
 SUMMARY:Let's Hug Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:Let's Hug Day\, observed on December 3\, is a lighthearted holi
- day celebrated across the United States.\n\nhttps://todaycelebrates.com/ho
- liday/lets-hug-day/
+DESCRIPTION:Let's Hug Day falls on December 3. No organization\, agency or 
+ news outlet appears to have created it: the name circulates on daily-holid
+ ay calendars\, and not one of them names a founder\, a first year\, or a r
+ eason for the date. What can be said with a source is narrower\, and more 
+ interesting than the usual origin story — hugging has actually been meas
+ ured\, by researchers who were studying the common cold.\n\nhttps://todayc
+ elebrates.com/holiday/lets-hug-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/lets-hug-day/
 CATEGORIES:Celebration
 TRANSP:TRANSPARENT
@@ -18754,13 +18790,18 @@ END:VEVENT
 BEGIN:VEVENT
 UID:letter-writing-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261207
-DTEND;VALUE=DATE:20261208
+DTSTART;VALUE=DATE:20271207
+DTEND;VALUE=DATE:20271208
 SUMMARY:Letter Writing Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:Letter Writing Day is a reading- and writing-focused observance
-  on December 7\, celebrated by book lovers across the United States.\n\nht
- tps://todaycelebrates.com/holiday/letter-writing-day/
+DESCRIPTION:Letter Writing Day is marked on December 7\, and nobody claims 
+ it. The Smithsonian's National Museum of American History and the Academy 
+ of American Poets both publish pages for the day on that date\, and neithe
+ r says where it came from\; no postal service\, stationery or greeting-car
+ d body\, library association\, literacy group or government page designate
+ s it. The thing the day points at is documented in enormous detail. The da
+ y itself is not.\n\nhttps://todaycelebrates.com/holiday/letter-writing-day
+ /
 URL;VALUE=URI:https://todaycelebrates.com/holiday/letter-writing-day/
 CATEGORIES:Books
 TRANSP:TRANSPARENT
@@ -19146,8 +19187,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:make-a-gift-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261204
+DTSTART;VALUE=DATE:20271203
+DTEND;VALUE=DATE:20271204
 SUMMARY:Make a Gift Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:Make a Gift Day\, observed on December 3\, is a lighthearted ho
@@ -20221,8 +20262,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:miners-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
+DTSTART;VALUE=DATE:20271206
+DTEND;VALUE=DATE:20271207
 SUMMARY:Miners' Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:Miners' Day\, observed on December 6\, is a lighthearted holida
@@ -20253,8 +20294,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:mitten-tree-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
+DTSTART;VALUE=DATE:20271206
+DTEND;VALUE=DATE:20271207
 SUMMARY:Mitten Tree Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:Mitten Tree Day\, observed on December 6\, encourages people ac
@@ -21482,14 +21523,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-apple-pie-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261204
+DTSTART;VALUE=DATE:20271203
+DTEND;VALUE=DATE:20271204
 SUMMARY:National Apple Pie Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:National Apple Pie Day is a food-focused observance celebrated 
- across the United States on December 3\, giving fans of the dish or ingred
- ient an excuse to seek it out and share it with others.\n\nhttps://todayce
- lebrates.com/holiday/national-apple-pie-day/
+DESCRIPTION:National Apple Pie Day sits on December 3 here\, and that is wo
+ rth saying plainly at the top: most daily-holiday calendars run it on May 
+ 13 instead\, and neither date has a source behind it. No organization clai
+ ms the observance at all. The pie has a far better documented history than
+  the day does\, and most of it is an argument about what Americans ought t
+ o be eating.\n\nhttps://todaycelebrates.com/holiday/national-apple-pie-day
+ /
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-apple-pie-day/
 CATEGORIES:Food
 TRANSP:TRANSPARENT
@@ -22569,13 +22613,18 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-blue-jeans-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
+DTSTART;VALUE=DATE:20271205
+DTEND;VALUE=DATE:20271206
 SUMMARY:National Blue Jeans Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:National Blue Jeans Day\, observed on December 5\, is a lighthe
- arted holiday celebrated across the United States.\n\nhttps://todaycelebra
- tes.com/holiday/national-blue-jeans-day/
+DESCRIPTION:National Blue Jeans Day is listed on December 5\, and nothing d
+ ocuments why. No manufacturer\, trade body\, museum or government page cla
+ ims the day or explains the date\, and the daily-holiday calendars that ca
+ rry it do not agree with each other about when it falls. What is documente
+ d\, to the day\, is the garment: the patent that made riveted work pants p
+ ossible was granted on May 20\, 1873\, and that is the anniversary the ind
+ ustry itself keeps.\n\nhttps://todaycelebrates.com/holiday/national-blue-j
+ eans-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-blue-jeans-day/
 CATEGORIES:Celebration
 TRANSP:TRANSPARENT
@@ -23106,10 +23155,12 @@ DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:National Brownie Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:National Brownie Day is a food-focused observance celebrated ac
- ross the United States on December 8\, giving fans of the dish or ingredie
- nt an excuse to seek it out and share it with others.\n\nhttps://todaycele
- brates.com/holiday/national-brownie-day/
+DESCRIPTION:National Brownie Day falls on December 8\, and its own origin i
+ s undocumented: no founder\, no proclamation\, no stated reason for the da
+ te. The brownie's origin is better evidenced but still unsettled. A Chicag
+ o hotel claims it\, and the most influential American cookbook of the peri
+ od used the word "brownies" for something else entirely.\n\nhttps://todayc
+ elebrates.com/holiday/national-brownie-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-brownie-day/
 CATEGORIES:Food
 TRANSP:TRANSPARENT
@@ -25457,13 +25508,18 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-christmas-lights-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
 SUMMARY:National Christmas Lights Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:National Christmas Lights Day\, observed on December 1\, is a l
- ighthearted holiday celebrated across the United States.\n\nhttps://todayc
- elebrates.com/holiday/national-christmas-lights-day/
+DESCRIPTION:National Christmas Lights Day falls on December 1 and works in 
+ practice as an unofficial starting gun for the season's displays. Who name
+ d it\, and when\, is not documented by any source this site accepts: it ap
+ pears only on holiday-listing sites\, with no founding organization\, proc
+ lamation or agency behind it. What is documented is the technology underne
+ ath it\, which begins with one of Thomas Edison's associates hand-wiring e
+ ighty bulbs onto a tree in a Manhattan townhouse.\n\nhttps://todaycelebrat
+ es.com/holiday/national-christmas-lights-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-christmas-lights
  -day/
 CATEGORIES:Celebration
@@ -25495,9 +25551,12 @@ DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:National Christmas Tree Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:National Christmas Tree Day\, observed on December 8\, is a lig
- hthearted holiday celebrated across the United States.\n\nhttps://todaycel
- ebrates.com/holiday/national-christmas-tree-day/
+DESCRIPTION:National Christmas Tree Day falls on December 8. Its origin is 
+ not documented: there is no proclamation\, no founding organization\, and 
+ no record of who chose the date or why. The tree itself has a far better-k
+ ept history\, most of it traceable through the White House and\, since 192
+ 3\, through the National Christmas Tree on the Ellipse in Washington.\n\nh
+ ttps://todaycelebrates.com/holiday/national-christmas-tree-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-christmas-tree-d
  ay/
 CATEGORIES:Celebration
@@ -25923,14 +25982,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-comfort-food-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
+DTSTART;VALUE=DATE:20271205
+DTEND;VALUE=DATE:20271206
 SUMMARY:National Comfort Food Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:National Comfort Food Day is a food-focused observance celebrat
- ed across the United States on December 5\, giving fans of the dish or ing
- redient an excuse to seek it out and share it with others.\n\nhttps://toda
- ycelebrates.com/holiday/national-comfort-food-day/
+DESCRIPTION:National Comfort Food Day is listed on December 5\, and like mo
+ st food days on this calendar it has no documented author. What it does ha
+ ve is an unusually well-studied subject: psychologists have spent two deca
+ des testing whether comfort food actually comforts anyone\, and the most r
+ ecent answer is less flattering than the phrase suggests. The term itself 
+ is also younger than the dishes it describes.\n\nhttps://todaycelebrates.c
+ om/holiday/national-comfort-food-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-comfort-food-day
  /
 CATEGORIES:Food
@@ -26045,8 +26107,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-cook-for-christmas-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
+DTSTART;VALUE=DATE:20271206
+DTEND;VALUE=DATE:20271207
 SUMMARY:National Cook for Christmas Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:National Cook for Christmas Day is a food-focused observance ce
@@ -26063,8 +26125,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-cookie-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
+DTSTART;VALUE=DATE:20271204
+DTEND;VALUE=DATE:20271205
 SUMMARY:National Cookie Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:National Cookie Day is a food-focused observance celebrated acr
@@ -26169,8 +26231,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-cotton-candy-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261207
-DTEND;VALUE=DATE:20261208
+DTSTART;VALUE=DATE:20271207
+DTEND;VALUE=DATE:20271208
 SUMMARY:National Cotton Candy Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:National Cotton Candy Day is a food-focused observance celebrat
@@ -26499,10 +26561,13 @@ DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:National Crossword Solvers Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:National Crossword Solvers Day is a reading- and writing-focuse
- d observance on December 8\, celebrated by book lovers across the United S
- tates.\n\nhttps://todaycelebrates.com/holiday/national-crossword-solvers-d
- ay/
+DESCRIPTION:National Crossword Solvers Day falls on December 8 and is aimed
+  at the people who fill the grids in rather than the people who build them
+ . Its own origin is thin: one San Diego television station credits a cross
+ word writer with starting it\, and nothing found explains the date. The cr
+ ossword's documented anniversary is December 21\, which is the day the fir
+ st one ran.\n\nhttps://todaycelebrates.com/holiday/national-crossword-solv
+ ers-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-crossword-solver
  s-day/
 CATEGORIES:Books
@@ -27208,8 +27273,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-dice-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
+DTSTART;VALUE=DATE:20271204
+DTEND;VALUE=DATE:20271205
 SUMMARY:National Dice Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:National Dice Day\, observed on December 4\, is a lighthearted\
@@ -29097,14 +29162,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-fritters-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261202
-DTEND;VALUE=DATE:20261203
+DTSTART;VALUE=DATE:20271202
+DTEND;VALUE=DATE:20271203
 SUMMARY:National Fritters Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:National Fritters Day is a food-focused observance celebrated a
- cross the United States on December 2\, giving fans of the dish or ingredi
- ent an excuse to seek it out and share it with others.\n\nhttps://todaycel
- ebrates.com/holiday/national-fritters-day/
+DESCRIPTION:National Fritters Day falls on December 2 and has no documented
+  origin: no trade group\, manufacturer\, agency\, or publication claims to
+  have established it\, and nothing accounts for the date. The fritter itse
+ lf is far better attested. The word has been in English since the fourteen
+ th century\, and fried batter recipes appear in the oldest surviving Engli
+ sh cookery manuscript.\n\nhttps://todaycelebrates.com/holiday/national-fri
+ tters-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-fritters-day/
 CATEGORIES:Food
 TRANSP:TRANSPARENT
@@ -29269,14 +29337,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-gazpacho-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
+DTSTART;VALUE=DATE:20271206
+DTEND;VALUE=DATE:20271207
 SUMMARY:National Gazpacho Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:National Gazpacho Day is a food-focused observance celebrated a
- cross the United States on December 6\, giving fans of the dish or ingredi
- ent an excuse to seek it out and share it with others.\n\nhttps://todaycel
- ebrates.com/holiday/national-gazpacho-day/
+DESCRIPTION:National Gazpacho Day falls on December 6\, which is a strange 
+ date for a cold soup that Spain drinks overwhelmingly in July. The origin 
+ of this observance is not well documented: no Spanish ministry\, trade bod
+ y\, producer or news outlet claims it\, and the calendar sites that carry 
+ it name no founder\, no first year and no reason for the date. The dish ha
+ s a far better documented history than the day does.\n\nhttps://todayceleb
+ rates.com/holiday/national-gazpacho-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-gazpacho-day/
 CATEGORIES:Food
 TRANSP:TRANSPARENT
@@ -29993,8 +30064,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-green-bean-casserole-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261204
+DTSTART;VALUE=DATE:20271203
+DTEND;VALUE=DATE:20271204
 SUMMARY:National Green Bean Casserole Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:National Green Bean Casserole Day is a food-focused observance 
@@ -33192,8 +33263,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-mason-jar-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261201
+DTSTART;VALUE=DATE:20271130
+DTEND;VALUE=DATE:20271201
 SUMMARY:National Mason Jar Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:National Mason Jar Day falls on November 30\, the date embossed
@@ -33534,14 +33605,18 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-microwave-oven-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
+DTSTART;VALUE=DATE:20271206
+DTEND;VALUE=DATE:20271207
 SUMMARY:National Microwave Oven Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:National Microwave Oven Day\, observed on December 6\, celebrat
- es a piece of technology or digital culture that's become part of everyday
-  life across the United States.\n\nhttps://todaycelebrates.com/holiday/nat
- ional-microwave-oven-day/
+DESCRIPTION:National Microwave Oven Day falls on December 6 and marks an ap
+ pliance now in about 126 million American homes. The origin of the observa
+ nce is not well documented: no manufacturer\, trade body\, agency or news 
+ outlet claims it\, and nothing explains the date — the dates that actual
+ ly matter in this history are October 8\, 1945 and January 24\, 1950. Unus
+ ually for a "national day\," the invention underneath it is documented dow
+ n to the patent.\n\nhttps://todaycelebrates.com/holiday/national-microwave
+ -oven-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-microwave-oven-d
  ay/
 CATEGORIES:Tech
@@ -33878,8 +33953,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-mousse-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261201
+DTSTART;VALUE=DATE:20271130
+DTEND;VALUE=DATE:20271201
 SUMMARY:National Mousse Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:National Mousse Day falls on November 30 and marks a dessert de
@@ -34047,8 +34122,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-mutt-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261202
-DTEND;VALUE=DATE:20261203
+DTSTART;VALUE=DATE:20271202
+DTEND;VALUE=DATE:20271203
 SUMMARY:National Mutt Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:National Mutt Day\, observed on December 2\, is celebrated by d
@@ -34851,8 +34926,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-package-protection-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261202
-DTEND;VALUE=DATE:20261203
+DTSTART;VALUE=DATE:20271202
+DTEND;VALUE=DATE:20271203
 SUMMARY:National Package Protection Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:National Package Protection Day\, observed on December 2\, is a
@@ -35359,13 +35434,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-pearl-harbor-remembrance-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261207
-DTEND;VALUE=DATE:20261208
+DTSTART;VALUE=DATE:20271207
+DTEND;VALUE=DATE:20271208
 SUMMARY:National Pearl Harbor Remembrance Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:National Pearl Harbor Remembrance Day\, observed on December 7\
- , is a lighthearted holiday celebrated across the United States.\n\nhttps:
- //todaycelebrates.com/holiday/national-pearl-harbor-remembrance-day/
+DESCRIPTION:National Pearl Harbor Remembrance Day falls on December 7\, the
+  anniversary of the 1941 Japanese attack on the United States Pacific Flee
+ t at Pearl Harbor\, Hawaii. Congress designated the day in 1994\, and the 
+ law asks the President to issue a proclamation each year calling for cerem
+ onies and for the American flag to be flown at half-staff. December 7\, 20
+ 26 is the attack's 85th anniversary.\n\nhttps://todaycelebrates.com/holida
+ y/national-pearl-harbor-remembrance-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-pearl-harbor-rem
  embrance-day/
 CATEGORIES:Celebration
@@ -35551,14 +35630,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-peppermint-bark-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
 SUMMARY:National Peppermint Bark Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:National Peppermint Bark Day is a food-focused observance celeb
- rated across the United States on December 1\, giving fans of the dish or 
- ingredient an excuse to seek it out and share it with others.\n\nhttps://t
- odaycelebrates.com/holiday/national-peppermint-bark-day/
+DESCRIPTION:National Peppermint Bark Day is marked on December 1. The confe
+ ction has a firmly documented commercial origin: Williams Sonoma's test ki
+ tchen settled on the recipe in 1998\, after twenty rounds of trials. The d
+ ay does not. The company that calls itself the originator of the peppermin
+ t bark trend celebrates the occasion annually without anywhere claiming to
+  have created it\, and no other organization claims it either.\n\nhttps://
+ todaycelebrates.com/holiday/national-peppermint-bark-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-peppermint-bark-
  day/
 CATEGORIES:Food
@@ -35569,8 +35651,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-peppermint-latte-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261204
+DTSTART;VALUE=DATE:20271203
+DTEND;VALUE=DATE:20271204
 SUMMARY:National Peppermint Latte Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:National Peppermint Latte Day\, observed on December 3\, gives 
@@ -35623,8 +35705,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-personal-space-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261201
+DTSTART;VALUE=DATE:20271130
+DTEND;VALUE=DATE:20271201
 SUMMARY:National Personal Space Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:National Personal Space Day\, observed on November 30\, is a li
@@ -35833,8 +35915,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-pie-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
 SUMMARY:National Pie Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:National Pie Day is a food-focused observance celebrated across
@@ -37273,8 +37355,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-roof-over-your-head-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261204
+DTSTART;VALUE=DATE:20271203
+DTEND;VALUE=DATE:20271204
 SUMMARY:National Roof-Over-Your-Head Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:National Roof-Over-Your-Head Day\, observed on December 3\, is 
@@ -38166,8 +38248,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-sock-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
+DTSTART;VALUE=DATE:20271204
+DTEND;VALUE=DATE:20271205
 SUMMARY:National Sock Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:National Sock Day\, observed on December 4\, is a lighthearted 
@@ -43795,8 +43877,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:perpetual-youth-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261201
+DTSTART;VALUE=DATE:20271130
+DTEND;VALUE=DATE:20271201
 SUMMARY:Perpetual Youth Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:Perpetual Youth Day\, observed on November 30\, is a lightheart
@@ -44077,8 +44159,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:play-basketball-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261202
-DTEND;VALUE=DATE:20261203
+DTSTART;VALUE=DATE:20271202
+DTEND;VALUE=DATE:20271203
 SUMMARY:Play Basketball Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:Play Basketball Day\, observed on December 2\, is celebrated by
@@ -45096,8 +45178,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:put-on-your-own-shoes-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
+DTSTART;VALUE=DATE:20271206
+DTEND;VALUE=DATE:20271207
 SUMMARY:Put on Your Own Shoes Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:Put on Your Own Shoes Day\, observed on December 6\, is a light
@@ -45643,8 +45725,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rosa-parks-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
 SUMMARY:Rosa Parks Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:Rosa Parks Day\, observed on December 1\, is a lighthearted hol
@@ -47207,8 +47289,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:special-education-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261202
-DTEND;VALUE=DATE:20261203
+DTSTART;VALUE=DATE:20271202
+DTEND;VALUE=DATE:20271203
 SUMMARY:Special Education Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:Special Education Day\, observed on December 2\, is a lighthear
@@ -47323,13 +47405,18 @@ END:VEVENT
 BEGIN:VEVENT
 UID:st-nicholas-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
+DTSTART;VALUE=DATE:20271206
+DTEND;VALUE=DATE:20271207
 SUMMARY:St. Nicholas Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:St. Nicholas Day\, observed on December 6\, is a lighthearted h
- oliday celebrated across the United States.\n\nhttps://todaycelebrates.com
- /holiday/st-nicholas-day/
+DESCRIPTION:St. Nicholas Day falls on December 6 and honors a fourth-centur
+ y bishop of Myra\, on the southern coast of what is now Turkey\, whose rep
+ utation for secret gift-giving eventually became Santa Claus. In much of n
+ orthern Europe it is still the main children's gift day of the season\, ke
+ pt on the evening of the 5th or the morning of the 6th. In the United Stat
+ es it survives mostly in German\, Dutch and Polish families — and\, less
+  visibly\, in the figure it produced.\n\nhttps://todaycelebrates.com/holid
+ ay/st-nicholas-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/st-nicholas-day/
 CATEGORIES:Celebration
 TRANSP:TRANSPARENT
@@ -49691,27 +49778,6 @@ CLASS:PUBLIC
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
-UID:the-start-of-hanukkah-20261204@todaycelebrates.com
-DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:The Start of Hanukkah
-DESCRIPTION:Hanukkah is an eight-night festival that begins on 25 Kislev an
- d marks the rededication of the Second Temple in Jerusalem after the Macca
- bean revolt. A day in the Hebrew calendar begins at sundown\, so the first
-  candle is lit on the evening the festival opens — the date listed here 
- — while 25 Kislev itself is the Gregorian day that follows. It was for m
- ost of its history a minor holiday\; its prominence in American life is a 
- nineteenth- and twentieth-century development\, and its nearness to Decemb
- er 25 has a good deal to do with that.\n\nhttps://todaycelebrates.com/holi
- day/the-start-of-hanukkah/
-URL;VALUE=URI:https://todaycelebrates.com/holiday/the-start-of-hanukkah/
-CATEGORIES:Celebration
-TRANSP:TRANSPARENT
-CLASS:PUBLIC
-SEQUENCE:0
-END:VEVENT
-BEGIN:VEVENT
 UID:the-start-of-hanukkah-20271224@todaycelebrates.com
 DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20271224
@@ -51408,8 +51474,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:walt-disney-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261207
-DTEND;VALUE=DATE:20261208
+DTSTART;VALUE=DATE:20271207
+DTEND;VALUE=DATE:20271208
 SUMMARY:Walt Disney Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:Walt Disney Day\, observed on December 7\, is a lighthearted\, 
@@ -51651,8 +51717,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wildlife-conservation-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
+DTSTART;VALUE=DATE:20271204
+DTEND;VALUE=DATE:20271205
 SUMMARY:Wildlife Conservation Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:Wildlife Conservation Day is a nature-focused observance on Dec
@@ -51884,8 +51950,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:world-aids-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
 SUMMARY:World AIDS Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:World AIDS Day is a health-awareness observance on December 1\,
@@ -54493,8 +54559,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:world-soil-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
+DTSTART;VALUE=DATE:20271205
+DTEND;VALUE=DATE:20271206
 SUMMARY:World Soil Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:World Soil Day is a nature-focused observance on December 5\, c
@@ -54775,8 +54841,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:world-trick-shot-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
 SUMMARY:World Trick Shot Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:World Trick Shot Day\, observed on December 1\, is celebrated b

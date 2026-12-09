@@ -17,14 +17,17 @@ X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:national-apple-pie-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261204
+DTSTART;VALUE=DATE:20271203
+DTEND;VALUE=DATE:20271204
 SUMMARY:National Apple Pie Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:National Apple Pie Day is a food-focused observance celebrated 
- across the United States on December 3\, giving fans of the dish or ingred
- ient an excuse to seek it out and share it with others.\n\nhttps://todayce
- lebrates.com/holiday/national-apple-pie-day/
+DESCRIPTION:National Apple Pie Day sits on December 3 here\, and that is wo
+ rth saying plainly at the top: most daily-holiday calendars run it on May 
+ 13 instead\, and neither date has a source behind it. No organization clai
+ ms the observance at all. The pie has a far better documented history than
+  the day does\, and most of it is an argument about what Americans ought t
+ o be eating.\n\nhttps://todaycelebrates.com/holiday/national-apple-pie-day
+ /
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-apple-pie-day/
 CATEGORIES:Food
 TRANSP:TRANSPARENT

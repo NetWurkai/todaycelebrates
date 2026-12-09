@@ -570,13 +570,18 @@ END:VEVENT
 BEGIN:VEVENT
 UID:letter-writing-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261207
-DTEND;VALUE=DATE:20261208
+DTSTART;VALUE=DATE:20271207
+DTEND;VALUE=DATE:20271208
 SUMMARY:Letter Writing Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:Letter Writing Day is a reading- and writing-focused observance
-  on December 7\, celebrated by book lovers across the United States.\n\nht
- tps://todaycelebrates.com/holiday/letter-writing-day/
+DESCRIPTION:Letter Writing Day is marked on December 7\, and nobody claims 
+ it. The Smithsonian's National Museum of American History and the Academy 
+ of American Poets both publish pages for the day on that date\, and neithe
+ r says where it came from\; no postal service\, stationery or greeting-car
+ d body\, library association\, literacy group or government page designate
+ s it. The thing the day points at is documented in enormous detail. The da
+ y itself is not.\n\nhttps://todaycelebrates.com/holiday/letter-writing-day
+ /
 URL;VALUE=URI:https://todaycelebrates.com/holiday/letter-writing-day/
 CATEGORIES:Books
 TRANSP:TRANSPARENT
@@ -707,10 +712,13 @@ DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:National Crossword Solvers Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:National Crossword Solvers Day is a reading- and writing-focuse
- d observance on December 8\, celebrated by book lovers across the United S
- tates.\n\nhttps://todaycelebrates.com/holiday/national-crossword-solvers-d
- ay/
+DESCRIPTION:National Crossword Solvers Day falls on December 8 and is aimed
+  at the people who fill the grids in rather than the people who build them
+ . Its own origin is thin: one San Diego television station credits a cross
+ word writer with starting it\, and nothing found explains the date. The cr
+ ossword's documented anniversary is December 21\, which is the day the fir
+ st one ran.\n\nhttps://todaycelebrates.com/holiday/national-crossword-solv
+ ers-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-crossword-solver
  s-day/
 CATEGORIES:Books

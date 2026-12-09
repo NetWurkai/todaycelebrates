@@ -17,14 +17,18 @@ X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:national-microwave-oven-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
+DTSTART;VALUE=DATE:20271206
+DTEND;VALUE=DATE:20271207
 SUMMARY:National Microwave Oven Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:National Microwave Oven Day\, observed on December 6\, celebrat
- es a piece of technology or digital culture that's become part of everyday
-  life across the United States.\n\nhttps://todaycelebrates.com/holiday/nat
- ional-microwave-oven-day/
+DESCRIPTION:National Microwave Oven Day falls on December 6 and marks an ap
+ pliance now in about 126 million American homes. The origin of the observa
+ nce is not well documented: no manufacturer\, trade body\, agency or news 
+ outlet claims it\, and nothing explains the date — the dates that actual
+ ly matter in this history are October 8\, 1945 and January 24\, 1950. Unus
+ ually for a "national day\," the invention underneath it is documented dow
+ n to the patent.\n\nhttps://todaycelebrates.com/holiday/national-microwave
+ -oven-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-microwave-oven-d
  ay/
 CATEGORIES:Tech

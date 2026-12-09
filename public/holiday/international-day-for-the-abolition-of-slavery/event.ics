@@ -17,14 +17,17 @@ X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:international-day-for-the-abolition-of-slavery@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261202
-DTEND;VALUE=DATE:20261203
+DTSTART;VALUE=DATE:20271202
+DTEND;VALUE=DATE:20271203
 SUMMARY:International Day for the Abolition of Slavery
 RRULE:FREQ=YEARLY
-DESCRIPTION:International Day for the Abolition of Slavery\, observed on De
- cember 2\, encourages people across the United States to pause and recogni
- ze the people and causes behind the day.\n\nhttps://todaycelebrates.com/ho
- liday/international-day-for-the-abolition-of-slavery/
+DESCRIPTION:The International Day for the Abolition of Slavery falls on Dec
+ ember 2 and marks a legal anniversary rather than an emancipation. The Uni
+ ted Nations sets it on the day the General Assembly adopted the 1949 conve
+ ntion against trafficking in persons. Its subject is not slavery in the pa
+ st tense: on the most recent joint international estimate\, about 50 milli
+ on people were living in modern slavery in 2021.\n\nhttps://todaycelebrate
+ s.com/holiday/international-day-for-the-abolition-of-slavery/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/international-day-for-the
  -abolition-of-slavery/
 CATEGORIES:Community
