@@ -17,8 +17,8 @@ X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:festival-for-the-souls-of-dead-whales@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
+DTSTART;VALUE=DATE:20271210
+DTEND;VALUE=DATE:20271211
 SUMMARY:Festival for the Souls of Dead Whales
 RRULE:FREQ=YEARLY
 DESCRIPTION:Festival for the Souls of Dead Whales is a nature-focused obser

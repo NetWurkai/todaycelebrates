@@ -16,13 +16,17 @@ X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:nobel-prize-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
+DTSTART;VALUE=DATE:20271210
+DTEND;VALUE=DATE:20271211
 SUMMARY:Nobel Prize Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:Nobel Prize Day\, observed on December 10\, is a lighthearted h
- oliday celebrated across the United States.\n\nhttps://todaycelebrates.com
- /holiday/nobel-prize-day/
+DESCRIPTION:Nobel Prize Day falls on December 10\, the date Alfred Nobel di
+ ed in 1896 and the date his prizes have been handed out every year since 1
+ 901. In Sweden the day is official: the government ordinance listing the c
+ ountry's public flag days names December 10 as Nobeldagen. Who attached th
+ e English name "Nobel Prize Day" to the date\, and when\, is not recorded 
+ in any primary source.\n\nhttps://todaycelebrates.com/holiday/nobel-prize-
+ day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/nobel-prize-day/
 CATEGORIES:Celebration
 TRANSP:TRANSPARENT

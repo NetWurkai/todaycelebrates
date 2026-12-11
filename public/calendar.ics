@@ -5548,8 +5548,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:christmas-card-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
+DTSTART;VALUE=DATE:20271209
+DTEND;VALUE=DATE:20271210
 SUMMARY:Christmas Card Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:Christmas Card Day is marked on December 9\, and no organizatio
@@ -7207,8 +7207,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:dewey-decimal-system-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
+DTSTART;VALUE=DATE:20271210
+DTEND;VALUE=DATE:20271211
 SUMMARY:Dewey Decimal System Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:Dewey Decimal System Day is a reading- and writing-focused obse
@@ -9397,8 +9397,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:festival-for-the-souls-of-dead-whales@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
+DTSTART;VALUE=DATE:20271210
+DTEND;VALUE=DATE:20271211
 SUMMARY:Festival for the Souls of Dead Whales
 RRULE:FREQ=YEARLY
 DESCRIPTION:Festival for the Souls of Dead Whales is a nature-focused obser
@@ -13251,13 +13251,18 @@ END:VEVENT
 BEGIN:VEVENT
 UID:human-rights-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
+DTSTART;VALUE=DATE:20271210
+DTEND;VALUE=DATE:20271211
 SUMMARY:Human Rights Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:Human Rights Day\, observed on December 10\, encourages people 
- across the United States to pause and recognize the people and causes behi
- nd the day.\n\nhttps://todaycelebrates.com/holiday/human-rights-day/
+DESCRIPTION:Human Rights Day falls on December 10\, the anniversary of the 
+ day the United Nations General Assembly proclaimed the Universal Declarati
+ on of Human Rights in Paris in 1948. The day itself came two years later\,
+  created by a General Assembly resolution that invited every country to ma
+ rk the anniversary and to report back each year on what it had done. In th
+ e United States it carries no legal status\, though American presidents ha
+ ve proclaimed it since the year it was established.\n\nhttps://todaycelebr
+ ates.com/holiday/human-rights-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/human-rights-day/
 CATEGORIES:Community
 TRANSP:TRANSPARENT
@@ -13899,8 +13904,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:international-anti-corruption-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
+DTSTART;VALUE=DATE:20271209
+DTEND;VALUE=DATE:20271210
 SUMMARY:International Anti-Corruption Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:International Anti-Corruption Day falls on December 9 and is on
@@ -15541,8 +15546,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:international-day-of-veterinary-medicine@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
+DTSTART;VALUE=DATE:20271209
+DTEND;VALUE=DATE:20271210
 SUMMARY:International Day of Veterinary Medicine
 RRULE:FREQ=YEARLY
 DESCRIPTION:International Day of Veterinary Medicine is a health-awareness 
@@ -32276,13 +32281,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-lager-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
+DTSTART;VALUE=DATE:20271210
+DTEND;VALUE=DATE:20271211
 SUMMARY:National Lager Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:National Lager Day is a drinks-focused observance on December 1
- 0\, celebrated by beer and craft-brewery fans across the United States.\n\
- nhttps://todaycelebrates.com/holiday/national-lager-day/
+DESCRIPTION:National Lager Day is marked on December 10 in the United State
+ s\, and that is very nearly the whole of what can be said about the day it
+ self: no founder\, sponsor or first year appears in any primary record. Th
+ e beer has a documented history\, and most of it turns out to be about col
+ d storage — lager takes its name from the German lagern\, to store. What
+  the word actually specifies is not color or strength but yeast.\n\nhttps:
+ //todaycelebrates.com/holiday/national-lager-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-lager-day/
 CATEGORIES:Beer
 TRANSP:TRANSPARENT
@@ -32826,8 +32835,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-llama-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
+DTSTART;VALUE=DATE:20271209
+DTEND;VALUE=DATE:20271210
 SUMMARY:National Llama Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:National Llama Day is marked on December 9\, and the observance
@@ -34817,8 +34826,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-opal-apples-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
+DTSTART;VALUE=DATE:20271209
+DTEND;VALUE=DATE:20271210
 SUMMARY:National Opal Apples Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:National Opal Apples Day is a food-focused observance celebrate
@@ -35144,8 +35153,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-pastry-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
+DTSTART;VALUE=DATE:20271209
+DTEND;VALUE=DATE:20271210
 SUMMARY:National Pastry Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:National Pastry Day is a food-focused observance celebrated acr
@@ -42263,13 +42272,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nobel-prize-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
+DTSTART;VALUE=DATE:20271210
+DTEND;VALUE=DATE:20271211
 SUMMARY:Nobel Prize Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:Nobel Prize Day\, observed on December 10\, is a lighthearted h
- oliday celebrated across the United States.\n\nhttps://todaycelebrates.com
- /holiday/nobel-prize-day/
+DESCRIPTION:Nobel Prize Day falls on December 10\, the date Alfred Nobel di
+ ed in 1896 and the date his prizes have been handed out every year since 1
+ 901. In Sweden the day is official: the government ordinance listing the c
+ ountry's public flag days names December 10 as Nobeldagen. Who attached th
+ e English name "Nobel Prize Day" to the date\, and when\, is not recorded 
+ in any primary source.\n\nhttps://todaycelebrates.com/holiday/nobel-prize-
+ day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/nobel-prize-day/
 CATEGORIES:Celebration
 TRANSP:TRANSPARENT
@@ -54735,8 +54748,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:world-techno-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
+DTSTART;VALUE=DATE:20271209
+DTEND;VALUE=DATE:20271210
 SUMMARY:World Techno Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:World Techno Day is a music-focused observance on December 9\, 

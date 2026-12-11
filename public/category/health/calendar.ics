@@ -629,8 +629,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:international-day-of-veterinary-medicine@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
+DTSTART;VALUE=DATE:20271209
+DTEND;VALUE=DATE:20271210
 SUMMARY:International Day of Veterinary Medicine
 RRULE:FREQ=YEARLY
 DESCRIPTION:International Day of Veterinary Medicine is a health-awareness 
