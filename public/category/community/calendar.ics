@@ -3007,8 +3007,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:holiday-food-drive-for-needy-animals-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
+DTSTART;VALUE=DATE:20271211
+DTEND;VALUE=DATE:20271212
 SUMMARY:Holiday Food Drive for Needy Animals Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:Holiday Food Drive for Needy Animals Day\, observed on December

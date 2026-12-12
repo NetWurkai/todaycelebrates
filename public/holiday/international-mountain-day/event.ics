@@ -17,14 +17,19 @@ X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:international-mountain-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
+DTSTART;VALUE=DATE:20271211
+DTEND;VALUE=DATE:20271212
 SUMMARY:International Mountain Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:International Mountain Day is a nature-focused observance on De
- cember 11\, celebrated across the United States to draw attention to the p
- lant\, animal\, or landscape at its center.\n\nhttps://todaycelebrates.com
- /holiday/international-mountain-day/
+DESCRIPTION:International Mountain Day falls on December 11 and is a United
+  Nations observance: the General Assembly fixed the date in December 2002\
+ , and it has been marked every year since 2003. Its subject is dependence 
+ rather than scenery — mountains cover roughly 27 percent of the earth's 
+ land surface\, supply fresh water to about half of humanity\, and hold som
+ e of the most food-insecure rural populations anywhere. The Food and Agric
+ ulture Organization sets a theme each year\; for 2026 it is mountain pasto
+ ralists.\n\nhttps://todaycelebrates.com/holiday/international-mountain-day
+ /
 URL;VALUE=URI:https://todaycelebrates.com/holiday/international-mountain-da
  y/
 CATEGORIES:Nature

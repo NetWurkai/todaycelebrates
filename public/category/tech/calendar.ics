@@ -1042,14 +1042,18 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-app-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
+DTSTART;VALUE=DATE:20271211
+DTEND;VALUE=DATE:20271212
 SUMMARY:National App Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:National App Day\, observed on December 11\, celebrates a piece
-  of technology or digital culture that's become part of everyday life acro
- ss the United States.\n\nhttps://todaycelebrates.com/holiday/national-app-
- day/
+DESCRIPTION:National App Day is marked on December 11 and has no documented
+  origin: no founder\, sponsor\, proclamation or first year appears in any 
+ primary record\, and the only pages claiming one are daily-holiday aggrega
+ tors citing each other. What it points at is far better documented than th
+ e day itself. Software you install on a phone was not a product category u
+ ntil Apple made one\, and the terms that still govern it were set out in a
+  single press release in March 2008.\n\nhttps://todaycelebrates.com/holida
+ y/national-app-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-app-day/
 CATEGORIES:Tech
 TRANSP:TRANSPARENT

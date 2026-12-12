@@ -12567,8 +12567,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:holiday-food-drive-for-needy-animals-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
+DTSTART;VALUE=DATE:20271211
+DTEND;VALUE=DATE:20271212
 SUMMARY:Holiday Food Drive for Needy Animals Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:Holiday Food Drive for Needy Animals Day\, observed on December
@@ -16617,14 +16617,19 @@ END:VEVENT
 BEGIN:VEVENT
 UID:international-mountain-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
+DTSTART;VALUE=DATE:20271211
+DTEND;VALUE=DATE:20271212
 SUMMARY:International Mountain Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:International Mountain Day is a nature-focused observance on De
- cember 11\, celebrated across the United States to draw attention to the p
- lant\, animal\, or landscape at its center.\n\nhttps://todaycelebrates.com
- /holiday/international-mountain-day/
+DESCRIPTION:International Mountain Day falls on December 11 and is a United
+  Nations observance: the General Assembly fixed the date in December 2002\
+ , and it has been marked every year since 2003. Its subject is dependence 
+ rather than scenery — mountains cover roughly 27 percent of the earth's 
+ land surface\, supply fresh water to about half of humanity\, and hold som
+ e of the most food-insecure rural populations anywhere. The Food and Agric
+ ulture Organization sets a theme each year\; for 2026 it is mountain pasto
+ ralists.\n\nhttps://todaycelebrates.com/holiday/international-mountain-day
+ /
 URL;VALUE=URI:https://todaycelebrates.com/holiday/international-mountain-da
  y/
 CATEGORIES:Nature
@@ -21468,14 +21473,18 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-app-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
+DTSTART;VALUE=DATE:20271211
+DTEND;VALUE=DATE:20271212
 SUMMARY:National App Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:National App Day\, observed on December 11\, celebrates a piece
-  of technology or digital culture that's become part of everyday life acro
- ss the United States.\n\nhttps://todaycelebrates.com/holiday/national-app-
- day/
+DESCRIPTION:National App Day is marked on December 11 and has no documented
+  origin: no founder\, sponsor\, proclamation or first year appears in any 
+ primary record\, and the only pages claiming one are daily-holiday aggrega
+ tors citing each other. What it points at is far better documented than th
+ e day itself. Software you install on a phone was not a product category u
+ ntil Apple made one\, and the terms that still govern it were set out in a
+  single press release in March 2008.\n\nhttps://todaycelebrates.com/holida
+ y/national-app-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-app-day/
 CATEGORIES:Tech
 TRANSP:TRANSPARENT
@@ -30434,14 +30443,18 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-have-a-bagel-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
+DTSTART;VALUE=DATE:20271211
+DTEND;VALUE=DATE:20271212
 SUMMARY:National Have a Bagel Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:National Have a Bagel Day is a food-focused observance celebrat
- ed across the United States on December 11\, giving fans of the dish or in
- gredient an excuse to seek it out and share it with others.\n\nhttps://tod
- aycelebrates.com/holiday/national-have-a-bagel-day/
+DESCRIPTION:National Have a Bagel Day falls on December 11\, and its own hi
+ story is a blank: no founder\, sponsor or first observance appears in any 
+ primary record\, and nothing explains a December date for a bread with no 
+ seasonal connection. The bagel's history is the opposite: well documented\
+ , and traceable through a 1610 ruling of the Jewish Council of Krakow\, a 
+ New Haven garage freezer in 1954\, and a machine leased in 1963 that turne
+ d a hand craft into a commodity.\n\nhttps://todaycelebrates.com/holiday/na
+ tional-have-a-bagel-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-have-a-bagel-day
  /
 CATEGORIES:Food
@@ -37495,8 +37508,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-salespersons-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
+DTSTART;VALUE=DATE:20271211
+DTEND;VALUE=DATE:20271212
 SUMMARY:National Salesperson's Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:National Salesperson's Day\, observed on December 11\, is a lig
@@ -38860,8 +38873,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-stretching-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
+DTSTART;VALUE=DATE:20271211
+DTEND;VALUE=DATE:20271212
 SUMMARY:National Stretching Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:National Stretching Day is a health-awareness observance on Dec
@@ -42341,8 +42354,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:official-lost-and-found-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
+DTSTART;VALUE=DATE:20271211
+DTEND;VALUE=DATE:20271212
 SUMMARY:Official Lost and Found Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:Official Lost and Found Day\, observed on December 11\, is a li
