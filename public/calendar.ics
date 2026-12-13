@@ -10764,8 +10764,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:gingerbread-house-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
+DTSTART;VALUE=DATE:20271212
+DTEND;VALUE=DATE:20271213
 SUMMARY:Gingerbread House Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:Gingerbread House Day falls on December 12\, in the stretch of 
@@ -17183,8 +17183,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:international-sound-check-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
+DTSTART;VALUE=DATE:20271212
+DTEND;VALUE=DATE:20271213
 SUMMARY:International Sound Check Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:International Sound Check Day is a music-focused observance on 
@@ -20883,8 +20883,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-12-hour-fresh-breath-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
+DTSTART;VALUE=DATE:20271212
+DTEND;VALUE=DATE:20271213
 SUMMARY:National 12-hour Fresh Breath Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:National 12-hour Fresh Breath Day is a health-awareness observa
@@ -21317,8 +21317,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-ambrosia-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
+DTSTART;VALUE=DATE:20271212
+DTEND;VALUE=DATE:20271213
 SUMMARY:National Ambrosia Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:National Ambrosia Day falls on December 12 and marks the fruit 
@@ -25824,9 +25824,13 @@ DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:National Cocoa Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:National Cocoa Day\, observed on December 13\, gives coffee lov
- ers across the United States a reason to slow down and enjoy a favorite cu
- p.\n\nhttps://todaycelebrates.com/holiday/national-cocoa-day/
+DESCRIPTION:National Cocoa Day is marked on December 13 in the United State
+ s\, and the day itself has no documented origin: no founder\, sponsor\, fi
+ rst year or official designation appears in any primary record. The drink 
+ is a different matter. Cocoa is among the oldest prepared beverages in the
+  Americas\, and the powder most people reach for is a nineteenth-century i
+ nvention with a patent behind it.\n\nhttps://todaycelebrates.com/holiday/n
+ ational-cocoa-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-cocoa-day/
 CATEGORIES:Coffee
 TRANSP:TRANSPARENT
@@ -27183,10 +27187,13 @@ DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:National Day of the Horse
 RRULE:FREQ=YEARLY
-DESCRIPTION:National Day of the Horse is a nature-focused observance on Dec
- ember 13\, celebrated across the United States to draw attention to the pl
- ant\, animal\, or landscape at its center.\n\nhttps://todaycelebrates.com/
- holiday/national-day-of-the-horse/
+DESCRIPTION:National Day of the Horse falls on December 13\, and unlike mos
+ t observances on this calendar it has a paper trail: the United States Sen
+ ate designated it by resolution in 2004. The designation was for that one 
+ year\, and it was the act of one chamber. What the resolution asked Americ
+ ans to be mindful of\, the horse's place in the country's economy and hist
+ ory\, is now measured in figures the resolution never cited.\n\nhttps://to
+ daycelebrates.com/holiday/national-day-of-the-horse/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-day-of-the-horse
  /
 CATEGORIES:Nature
@@ -27317,8 +27324,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-ding-a-ling-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
+DTSTART;VALUE=DATE:20271212
+DTEND;VALUE=DATE:20271213
 SUMMARY:National Ding-a-Ling Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:National Ding-a-Ling Day\, observed on December 12\, is a light
@@ -36271,8 +36278,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-poinsettia-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
+DTSTART;VALUE=DATE:20271212
+DTEND;VALUE=DATE:20271213
 SUMMARY:National Poinsettia Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:National Poinsettia Day falls on December 12\, the date Joel Ro
@@ -40579,9 +40586,13 @@ DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:National Violin Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:National Violin Day is a music-focused observance on December 1
- 3\, celebrated by fans across the United States.\n\nhttps://todaycelebrate
- s.com/holiday/national-violin-day/
+DESCRIPTION:National Violin Day falls on December 13\, and like most single
+ -instrument observances it has no traceable origin: no founder\, sponsor o
+ r first year appears in any primary record. The instrument has no such pro
+ blem. The violin's outline\, its tuning and the workshops that fixed both 
+ are documented to within a decade or two\, and some of the most famous exa
+ mples of it sit in a federal library in Washington.\n\nhttps://todaycelebr
+ ates.com/holiday/national-violin-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-violin-day/
 CATEGORIES:Music
 TRANSP:TRANSPARENT
