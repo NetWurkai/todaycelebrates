@@ -3885,9 +3885,13 @@ DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Boston Tea Party Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:Boston Tea Party Day\, observed on December 16\, is a lighthear
- ted holiday celebrated across the United States.\n\nhttps://todaycelebrate
- s.com/holiday/boston-tea-party-day/
+DESCRIPTION:Boston Tea Party Day marks the night of December 16\, 1773\, wh
+ en about 150 men boarded three ships at Griffin's Wharf and threw the East
+  India Company's tea into Boston Harbor. It is an anniversary rather than 
+ a founded observance: no proclamation\, society or statute created a day b
+ y that name\, and it carries no official status anywhere. What does happen
+  every December 16 is a reenactment in the room where the night began.\n\n
+ https://todaycelebrates.com/holiday/boston-tea-party-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/boston-tea-party-day/
 CATEGORIES:Celebration
 TRANSP:TRANSPARENT
@@ -6889,10 +6893,13 @@ DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Day of Reconciliation
 RRULE:FREQ=YEARLY
-DESCRIPTION:Day of Reconciliation\, observed on December 16\, encourages pe
- ople across the United States to pause and recognize the people and causes
-  behind the day.\n\nhttps://todaycelebrates.com/holiday/day-of-reconciliat
- ion/
+DESCRIPTION:The Day of Reconciliation is a South African public holiday\, o
+ bserved on 16 December and established by the Public Holidays Act 36 of 19
+ 94 — the law the country's first democratically elected Parliament used 
+ to rewrite its calendar. The date was not chosen for being neutral. It alr
+ eady carried two opposed commemorations\, and the new government kept 16 D
+ ecember precisely because both traditions already held it.\n\nhttps://toda
+ ycelebrates.com/holiday/day-of-reconciliation/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/day-of-reconciliation/
 CATEGORIES:Community
 TRANSP:TRANSPARENT
@@ -25271,11 +25278,14 @@ DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:National Chocolate Covered Anything Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:National Chocolate Covered Anything Day is a food-focused obser
- vance celebrated across the United States on December 16\, giving fans of 
- the dish or ingredient an excuse to seek it out and share it with others.\
- n\nhttps://todaycelebrates.com/holiday/national-chocolate-covered-anything
- -day/
+DESCRIPTION:National Chocolate Covered Anything Day falls on December 16\, 
+ and nothing reliable is known about where it came from. No founder\, spons
+ or\, proclamation or first observance appears in any primary record or est
+ ablished publication — only aggregator pages repeating one another. What
+  can be established is the subject rather than the celebration: how old ca
+ cao is\, and what has to be true of a coating before the law lets anyone s
+ ell it as chocolate.\n\nhttps://todaycelebrates.com/holiday/national-choco
+ late-covered-anything-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-chocolate-covere
  d-anything-day/
 CATEGORIES:Food
