@@ -930,14 +930,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:international-tea-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
+DTSTART;VALUE=DATE:20271215
+DTEND;VALUE=DATE:20271216
 SUMMARY:International Tea Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:International Tea Day is a food-focused observance celebrated a
- cross the United States on December 15\, giving fans of the dish or ingred
- ient an excuse to seek it out and share it with others.\n\nhttps://todayce
- lebrates.com/holiday/international-tea-day/
+DESCRIPTION:Two different days carry this name\, and they are not the same 
+ observance. December 15 is the older one\, kept since 2005 by tea workers'
+  unions and small growers in the countries where tea is grown. The United 
+ Nations' International Tea Day is May 21\, proclaimed in 2019 and run by t
+ he Food and Agriculture Organization. If you are looking for the official 
+ one\, it is in May.\n\nhttps://todaycelebrates.com/holiday/international-t
+ ea-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/international-tea-day/
 CATEGORIES:Food
 TRANSP:TRANSPARENT
@@ -3894,13 +3897,14 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-cupcake-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
+DTSTART;VALUE=DATE:20271215
+DTEND;VALUE=DATE:20271216
 SUMMARY:National Cupcake Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:National Cupcake Day is a food-focused observance celebrated ac
- ross the United States on December 15\, giving fans of the dish or ingredi
- ent an excuse to seek it out and share it with others.\n\nhttps://todaycel
+DESCRIPTION:National Cupcake Day falls on December 15\, and nobody appears 
+ to have claimed it. There is no founding organization\, no proclamation an
+ d no first observance on record — which leaves the cake itself\, and tha
+ t has a documented history older than the word for it.\n\nhttps://todaycel
  ebrates.com/holiday/national-cupcake-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-cupcake-day/
 CATEGORIES:Food
