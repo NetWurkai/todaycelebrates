@@ -3881,8 +3881,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:boston-tea-party-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
+DTSTART;VALUE=DATE:20271216
+DTEND;VALUE=DATE:20271217
 SUMMARY:Boston Tea Party Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:Boston Tea Party Day marks the night of December 16\, 1773\, wh
@@ -6889,8 +6889,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:day-of-reconciliation@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
+DTSTART;VALUE=DATE:20271216
+DTEND;VALUE=DATE:20271217
 SUMMARY:Day of Reconciliation
 RRULE:FREQ=YEARLY
 DESCRIPTION:The Day of Reconciliation is a South African public holiday\, o
@@ -25274,8 +25274,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-chocolate-covered-anything-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
+DTSTART;VALUE=DATE:20271216
+DTEND;VALUE=DATE:20271217
 SUMMARY:National Chocolate Covered Anything Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:National Chocolate Covered Anything Day falls on December 16\, 
@@ -33280,10 +33280,13 @@ DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:National Maple Syrup Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:National Maple Syrup Day is a food-focused observance celebrate
- d across the United States on December 17\, giving fans of the dish or ing
- redient an excuse to seek it out and share it with others.\n\nhttps://toda
- ycelebrates.com/holiday/national-maple-syrup-day/
+DESCRIPTION:National Maple Syrup Day falls on December 17\, months before a
+ nyone taps a tree: the sugaring season does not begin until late winter. N
+ o founder\, sponsoring organization\, or first observance can be documente
+ d for the day itself. The syrup is another matter — a North American foo
+ d with an Indigenous origin\, a federal definition\, and a grading system 
+ that was rewritten in 2015.\n\nhttps://todaycelebrates.com/holiday/nationa
+ l-maple-syrup-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-maple-syrup-day/
 CATEGORIES:Food
 TRANSP:TRANSPARENT
@@ -43221,10 +43224,14 @@ DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Pan American Aviation Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:Pan American Aviation Day\, observed on December 17\, celebrate
- s a piece of technology or digital culture that's become part of everyday 
- life across the United States.\n\nhttps://todaycelebrates.com/holiday/pan-
- american-aviation-day/
+DESCRIPTION:Pan American Aviation Day shares December 17 with Wright Brothe
+ rs Day\, and for the same reason: Congress tied it to the anniversary of t
+ he first powered flight. Despite the name\, it has nothing to do with the 
+ airline — the statute's subject is aviation among the countries of the A
+ mericas\, which Congress in 1940 thought of as a way to pull the hemispher
+ e closer together. It is the quieter of the two December 17 observances by
+  a wide margin.\n\nhttps://todaycelebrates.com/holiday/pan-american-aviati
+ on-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/pan-american-aviation-day
  /
 CATEGORIES:Tech
@@ -48192,8 +48199,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:stupid-toy-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
+DTSTART;VALUE=DATE:20271216
+DTEND;VALUE=DATE:20271217
 SUMMARY:Stupid Toy Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:Stupid Toy Day\, observed on December 16\, is a lighthearted\, 
@@ -55209,10 +55216,14 @@ DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Wright Brothers Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:Wright Brothers Day\, observed on December 17\, celebrates a pi
- ece of technology or digital culture that's become part of everyday life a
- cross the United States.\n\nhttps://todaycelebrates.com/holiday/wright-bro
- thers-day/
+DESCRIPTION:Wright Brothers Day marks the morning of December 17\, 1903\, w
+ hen Orville and Wilbur Wright made four powered flights from the sand at K
+ ill Devil Hills\, North Carolina. Congress fixed the observance by joint r
+ esolution sixty years later\, on the anniversary itself\, and the Presiden
+ t is asked to proclaim it each year. It is not a day off: it is a day the 
+ federal government formally notices\, and the first flight it commemorates
+  lasted twelve seconds.\n\nhttps://todaycelebrates.com/holiday/wright-brot
+ hers-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/wright-brothers-day/
 CATEGORIES:Tech
 TRANSP:TRANSPARENT
