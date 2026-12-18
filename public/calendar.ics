@@ -1607,9 +1607,13 @@ DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Arabic Language Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:Arabic Language Day is a reading- and writing-focused observanc
- e on December 18\, celebrated by book lovers across the United States.\n\n
- https://todaycelebrates.com/holiday/arabic-language-day/
+DESCRIPTION:Arabic Language Day falls on December 18 for a documented reaso
+ n: on that date in 1973 the UN General Assembly voted to make Arabic an of
+ ficial and working language of the Assembly and its Main Committees. UNESC
+ O\, which calls it World Arabic Language Day\, has marked the date every y
+ ear since 2012. It is one of the few observances on this calendar whose da
+ te points at a specific document rather than at a tradition.\n\nhttps://to
+ daycelebrates.com/holiday/arabic-language-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/arabic-language-day/
 CATEGORIES:Books
 TRANSP:TRANSPARENT
@@ -2453,10 +2457,12 @@ DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Bake Cookies Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:Bake Cookies Day is a food-focused observance celebrated across
-  the United States on December 18\, giving fans of the dish or ingredient 
- an excuse to seek it out and share it with others.\n\nhttps://todaycelebra
- tes.com/holiday/bake-cookies-day/
+DESCRIPTION:Bake Cookies Day is marked on December 18\, and nothing in the 
+ record says who started it\, when\, or why that date. What is documented i
+ s everything around it: where the word came from\, and the two unusually w
+ ell recorded American cookie stories\, the Girl Scout cookie sale and the 
+ Toll House cookie.\n\nhttps://todaycelebrates.com/holiday/bake-cookies-day
+ /
 URL;VALUE=URI:https://todaycelebrates.com/holiday/bake-cookies-day/
 CATEGORIES:Food
 TRANSP:TRANSPARENT
@@ -33276,8 +33282,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-maple-syrup-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261218
+DTSTART;VALUE=DATE:20271217
+DTEND;VALUE=DATE:20271218
 SUMMARY:National Maple Syrup Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:National Maple Syrup Day falls on December 17\, months before a
@@ -40371,9 +40377,14 @@ DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:National Ugly Christmas Sweater Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:National Ugly Christmas Sweater Day\, observed on December 18\,
-  is a lighthearted holiday celebrated across the United States.\n\nhttps:/
- /todaycelebrates.com/holiday/national-ugly-christmas-sweater-day/
+DESCRIPTION:The ugly Christmas sweater has a traceable history\; the day na
+ med after it does not. The party that launched the fashion can be dated to
+  two friends in British Columbia in 2002\, and the garment's route into po
+ p culture runs through a sitcom\, a Chevy Chase movie and a Colin Firth re
+ indeer. The December date attached to a National Ugly Christmas Sweater Da
+ y\, by contrast\, appears only on holiday-listing sites\, with no proclama
+ tion\, sponsor or founding organization behind it.\n\nhttps://todaycelebra
+ tes.com/holiday/national-ugly-christmas-sweater-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-ugly-christmas-s
  weater-day/
 CATEGORIES:Celebration
@@ -43220,8 +43231,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:pan-american-aviation-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261218
+DTSTART;VALUE=DATE:20271217
+DTEND;VALUE=DATE:20271218
 SUMMARY:Pan American Aviation Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:Pan American Aviation Day shares December 17 with Wright Brothe
@@ -55212,8 +55223,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wright-brothers-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261218
+DTSTART;VALUE=DATE:20271217
+DTEND;VALUE=DATE:20271218
 SUMMARY:Wright Brothers Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:Wright Brothers Day marks the morning of December 17\, 1903\, w
