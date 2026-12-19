@@ -17,8 +17,8 @@ X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:national-ugly-christmas-sweater-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
+DTSTART;VALUE=DATE:20271218
+DTEND;VALUE=DATE:20271219
 SUMMARY:National Ugly Christmas Sweater Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:The ugly Christmas sweater has a traceable history\; the day na

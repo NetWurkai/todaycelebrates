@@ -1485,8 +1485,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:answer-the-phone-like-buddy-the-elf-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
+DTSTART;VALUE=DATE:20271218
+DTEND;VALUE=DATE:20271219
 SUMMARY:Answer the Phone Like Buddy the Elf Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:Answer the Phone Like Buddy the Elf Day\, observed on December 
@@ -1603,8 +1603,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:arabic-language-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
+DTSTART;VALUE=DATE:20271218
+DTEND;VALUE=DATE:20271219
 SUMMARY:Arabic Language Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:Arabic Language Day falls on December 18 for a documented reaso
@@ -2453,8 +2453,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bake-cookies-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
+DTSTART;VALUE=DATE:20271218
+DTEND;VALUE=DATE:20271219
 SUMMARY:Bake Cookies Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:Bake Cookies Day is marked on December 18\, and nothing in the 
@@ -16597,8 +16597,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:international-migrants-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
+DTSTART;VALUE=DATE:20271218
+DTEND;VALUE=DATE:20271219
 SUMMARY:International Migrants Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:International Migrants Day\, observed on December 18\, encourag
@@ -18984,10 +18984,13 @@ DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Look for an Evergreen Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:Look for an Evergreen Day is a nature-focused observance on Dec
- ember 19\, celebrated across the United States to draw attention to the pl
- ant\, animal\, or landscape at its center.\n\nhttps://todaycelebrates.com/
- holiday/look-for-an-evergreen-day/
+DESCRIPTION:Look for an Evergreen Day falls on December 19\, and like a goo
+ d many December observances it has no traceable founder\, sponsor or first
+  year. What it points at is concrete enough: the conifers that stay green 
+ through a northern winter do so for reasons the Forest Service can explain
+ \, and on roughly eighty national forests you can buy a permit and go cut 
+ one yourself for the price of a sandwich.\n\nhttps://todaycelebrates.com/h
+ oliday/look-for-an-evergreen-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/look-for-an-evergreen-day
  /
 CATEGORIES:Nature
@@ -30470,10 +30473,14 @@ DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:National Hard Candy Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:National Hard Candy Day is a food-focused observance celebrated
-  across the United States on December 19\, giving fans of the dish or ingr
- edient an excuse to seek it out and share it with others.\n\nhttps://today
- celebrates.com/holiday/national-hard-candy-day/
+DESCRIPTION:National Hard Candy Day is marked on December 19\, and nothing 
+ about the observance itself can be documented: no founder\, no sponsor\, n
+ o proclamation\, no first year. What can be documented is the candy. Hard 
+ candy is boiled sugar\, among the oldest confections there is\, and the ma
+ chinery that made it cheap is a nineteenth-century American story with pat
+ ent numbers attached — which is more than can be said for most of the st
+ ories told about it.\n\nhttps://todaycelebrates.com/holiday/national-hard-
+ candy-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-hard-candy-day/
 CATEGORIES:Food
 TRANSP:TRANSPARENT
@@ -31247,8 +31254,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-i-love-honey-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
+DTSTART;VALUE=DATE:20271218
+DTEND;VALUE=DATE:20271219
 SUMMARY:National I Love Honey Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:National I Love Honey Day is a food-focused observance celebrat
@@ -40357,8 +40364,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-twin-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
+DTSTART;VALUE=DATE:20271218
+DTEND;VALUE=DATE:20271219
 SUMMARY:National Twin Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:National Twin Day\, observed on December 18\, is a lighthearted
@@ -40373,8 +40380,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-ugly-christmas-sweater-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
+DTSTART;VALUE=DATE:20271218
+DTEND;VALUE=DATE:20271219
 SUMMARY:National Ugly Christmas Sweater Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:The ugly Christmas sweater has a traceable history\; the day na
@@ -41694,10 +41701,14 @@ DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:National Wreaths Across America Day
-DESCRIPTION:National Wreaths Across America Day\, observed on December 19\,
-  encourages people across the United States to pause and recognize the peo
- ple and causes behind the day.\n\nhttps://todaycelebrates.com/holiday/nati
- onal-wreaths-across-america-day/
+DESCRIPTION:National Wreaths Across America Day falls on Saturday\, Decembe
+ r 19\, 2026\, when volunteers lay balsam fir remembrance wreaths on vetera
+ ns' graves at more than six thousand cemeteries\, monuments and memorials 
+ across all fifty states and overseas. It began in 1992 with one Maine wrea
+ th maker's unsold surplus and a call to Arlington National Cemetery. The d
+ ate still moves\, because the organization announces it and the Senate des
+ ignates it a year at a time.\n\nhttps://todaycelebrates.com/holiday/nation
+ al-wreaths-across-america-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-wreaths-across-a
  merica-day/
 CATEGORIES:Community
@@ -41711,10 +41722,14 @@ DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20271218
 DTEND;VALUE=DATE:20271219
 SUMMARY:National Wreaths Across America Day
-DESCRIPTION:National Wreaths Across America Day\, observed on December 19\,
-  encourages people across the United States to pause and recognize the peo
- ple and causes behind the day.\n\nhttps://todaycelebrates.com/holiday/nati
- onal-wreaths-across-america-day/
+DESCRIPTION:National Wreaths Across America Day falls on Saturday\, Decembe
+ r 19\, 2026\, when volunteers lay balsam fir remembrance wreaths on vetera
+ ns' graves at more than six thousand cemeteries\, monuments and memorials 
+ across all fifty states and overseas. It began in 1992 with one Maine wrea
+ th maker's unsold surplus and a call to Arlington National Cemetery. The d
+ ate still moves\, because the organization announces it and the Senate des
+ ignates it a year at a time.\n\nhttps://todaycelebrates.com/holiday/nation
+ al-wreaths-across-america-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-wreaths-across-a
  merica-day/
 CATEGORIES:Community
@@ -41728,10 +41743,14 @@ DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20281216
 DTEND;VALUE=DATE:20281217
 SUMMARY:National Wreaths Across America Day
-DESCRIPTION:National Wreaths Across America Day\, observed on December 19\,
-  encourages people across the United States to pause and recognize the peo
- ple and causes behind the day.\n\nhttps://todaycelebrates.com/holiday/nati
- onal-wreaths-across-america-day/
+DESCRIPTION:National Wreaths Across America Day falls on Saturday\, Decembe
+ r 19\, 2026\, when volunteers lay balsam fir remembrance wreaths on vetera
+ ns' graves at more than six thousand cemeteries\, monuments and memorials 
+ across all fifty states and overseas. It began in 1992 with one Maine wrea
+ th maker's unsold surplus and a call to Arlington National Cemetery. The d
+ ate still moves\, because the organization announces it and the Senate des
+ ignates it a year at a time.\n\nhttps://todaycelebrates.com/holiday/nation
+ al-wreaths-across-america-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-wreaths-across-a
  merica-day/
 CATEGORIES:Community
@@ -41745,10 +41764,14 @@ DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20291215
 DTEND;VALUE=DATE:20291216
 SUMMARY:National Wreaths Across America Day
-DESCRIPTION:National Wreaths Across America Day\, observed on December 19\,
-  encourages people across the United States to pause and recognize the peo
- ple and causes behind the day.\n\nhttps://todaycelebrates.com/holiday/nati
- onal-wreaths-across-america-day/
+DESCRIPTION:National Wreaths Across America Day falls on Saturday\, Decembe
+ r 19\, 2026\, when volunteers lay balsam fir remembrance wreaths on vetera
+ ns' graves at more than six thousand cemeteries\, monuments and memorials 
+ across all fifty states and overseas. It began in 1992 with one Maine wrea
+ th maker's unsold surplus and a call to Arlington National Cemetery. The d
+ ate still moves\, because the organization announces it and the Senate des
+ ignates it a year at a time.\n\nhttps://todaycelebrates.com/holiday/nation
+ al-wreaths-across-america-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-wreaths-across-a
  merica-day/
 CATEGORIES:Community
@@ -41762,10 +41785,14 @@ DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20301221
 DTEND;VALUE=DATE:20301222
 SUMMARY:National Wreaths Across America Day
-DESCRIPTION:National Wreaths Across America Day\, observed on December 19\,
-  encourages people across the United States to pause and recognize the peo
- ple and causes behind the day.\n\nhttps://todaycelebrates.com/holiday/nati
- onal-wreaths-across-america-day/
+DESCRIPTION:National Wreaths Across America Day falls on Saturday\, Decembe
+ r 19\, 2026\, when volunteers lay balsam fir remembrance wreaths on vetera
+ ns' graves at more than six thousand cemeteries\, monuments and memorials 
+ across all fifty states and overseas. It began in 1992 with one Maine wrea
+ th maker's unsold surplus and a call to Arlington National Cemetery. The d
+ ate still moves\, because the organization announces it and the Senate des
+ ignates it a year at a time.\n\nhttps://todaycelebrates.com/holiday/nation
+ al-wreaths-across-america-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-wreaths-across-a
  merica-day/
 CATEGORIES:Community
@@ -41779,10 +41806,14 @@ DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20311220
 DTEND;VALUE=DATE:20311221
 SUMMARY:National Wreaths Across America Day
-DESCRIPTION:National Wreaths Across America Day\, observed on December 19\,
-  encourages people across the United States to pause and recognize the peo
- ple and causes behind the day.\n\nhttps://todaycelebrates.com/holiday/nati
- onal-wreaths-across-america-day/
+DESCRIPTION:National Wreaths Across America Day falls on Saturday\, Decembe
+ r 19\, 2026\, when volunteers lay balsam fir remembrance wreaths on vetera
+ ns' graves at more than six thousand cemeteries\, monuments and memorials 
+ across all fifty states and overseas. It began in 1992 with one Maine wrea
+ th maker's unsold surplus and a call to Arlington National Cemetery. The d
+ ate still moves\, because the organization announces it and the Senate des
+ ignates it a year at a time.\n\nhttps://todaycelebrates.com/holiday/nation
+ al-wreaths-across-america-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-wreaths-across-a
  merica-day/
 CATEGORIES:Community
@@ -41796,10 +41827,14 @@ DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20321218
 DTEND;VALUE=DATE:20321219
 SUMMARY:National Wreaths Across America Day
-DESCRIPTION:National Wreaths Across America Day\, observed on December 19\,
-  encourages people across the United States to pause and recognize the peo
- ple and causes behind the day.\n\nhttps://todaycelebrates.com/holiday/nati
- onal-wreaths-across-america-day/
+DESCRIPTION:National Wreaths Across America Day falls on Saturday\, Decembe
+ r 19\, 2026\, when volunteers lay balsam fir remembrance wreaths on vetera
+ ns' graves at more than six thousand cemeteries\, monuments and memorials 
+ across all fifty states and overseas. It began in 1992 with one Maine wrea
+ th maker's unsold surplus and a call to Arlington National Cemetery. The d
+ ate still moves\, because the organization announces it and the Senate des
+ ignates it a year at a time.\n\nhttps://todaycelebrates.com/holiday/nation
+ al-wreaths-across-america-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-wreaths-across-a
  merica-day/
 CATEGORIES:Community
@@ -41813,10 +41848,14 @@ DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20331217
 DTEND;VALUE=DATE:20331218
 SUMMARY:National Wreaths Across America Day
-DESCRIPTION:National Wreaths Across America Day\, observed on December 19\,
-  encourages people across the United States to pause and recognize the peo
- ple and causes behind the day.\n\nhttps://todaycelebrates.com/holiday/nati
- onal-wreaths-across-america-day/
+DESCRIPTION:National Wreaths Across America Day falls on Saturday\, Decembe
+ r 19\, 2026\, when volunteers lay balsam fir remembrance wreaths on vetera
+ ns' graves at more than six thousand cemeteries\, monuments and memorials 
+ across all fifty states and overseas. It began in 1992 with one Maine wrea
+ th maker's unsold surplus and a call to Arlington National Cemetery. The d
+ ate still moves\, because the organization announces it and the Senate des
+ ignates it a year at a time.\n\nhttps://todaycelebrates.com/holiday/nation
+ al-wreaths-across-america-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-wreaths-across-a
  merica-day/
 CATEGORIES:Community
@@ -41830,10 +41869,14 @@ DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20341216
 DTEND;VALUE=DATE:20341217
 SUMMARY:National Wreaths Across America Day
-DESCRIPTION:National Wreaths Across America Day\, observed on December 19\,
-  encourages people across the United States to pause and recognize the peo
- ple and causes behind the day.\n\nhttps://todaycelebrates.com/holiday/nati
- onal-wreaths-across-america-day/
+DESCRIPTION:National Wreaths Across America Day falls on Saturday\, Decembe
+ r 19\, 2026\, when volunteers lay balsam fir remembrance wreaths on vetera
+ ns' graves at more than six thousand cemeteries\, monuments and memorials 
+ across all fifty states and overseas. It began in 1992 with one Maine wrea
+ th maker's unsold surplus and a call to Arlington National Cemetery. The d
+ ate still moves\, because the organization announces it and the Senate des
+ ignates it a year at a time.\n\nhttps://todaycelebrates.com/holiday/nation
+ al-wreaths-across-america-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-wreaths-across-a
  merica-day/
 CATEGORIES:Community
@@ -41847,10 +41890,14 @@ DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20351215
 DTEND;VALUE=DATE:20351216
 SUMMARY:National Wreaths Across America Day
-DESCRIPTION:National Wreaths Across America Day\, observed on December 19\,
-  encourages people across the United States to pause and recognize the peo
- ple and causes behind the day.\n\nhttps://todaycelebrates.com/holiday/nati
- onal-wreaths-across-america-day/
+DESCRIPTION:National Wreaths Across America Day falls on Saturday\, Decembe
+ r 19\, 2026\, when volunteers lay balsam fir remembrance wreaths on vetera
+ ns' graves at more than six thousand cemeteries\, monuments and memorials 
+ across all fifty states and overseas. It began in 1992 with one Maine wrea
+ th maker's unsold surplus and a call to Arlington National Cemetery. The d
+ ate still moves\, because the organization announces it and the Senate des
+ ignates it a year at a time.\n\nhttps://todaycelebrates.com/holiday/nation
+ al-wreaths-across-america-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-wreaths-across-a
  merica-day/
 CATEGORIES:Community

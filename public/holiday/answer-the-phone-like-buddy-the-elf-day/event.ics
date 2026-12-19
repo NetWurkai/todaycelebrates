@@ -17,8 +17,8 @@ X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:answer-the-phone-like-buddy-the-elf-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
+DTSTART;VALUE=DATE:20271218
+DTEND;VALUE=DATE:20271219
 SUMMARY:Answer the Phone Like Buddy the Elf Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:Answer the Phone Like Buddy the Elf Day\, observed on December 

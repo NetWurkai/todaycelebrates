@@ -49,8 +49,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bake-cookies-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
+DTSTART;VALUE=DATE:20271218
+DTEND;VALUE=DATE:20271219
 SUMMARY:Bake Cookies Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:Bake Cookies Day is marked on December 18\, and nothing in the 
@@ -5377,10 +5377,14 @@ DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:National Hard Candy Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:National Hard Candy Day is a food-focused observance celebrated
-  across the United States on December 19\, giving fans of the dish or ingr
- edient an excuse to seek it out and share it with others.\n\nhttps://today
- celebrates.com/holiday/national-hard-candy-day/
+DESCRIPTION:National Hard Candy Day is marked on December 19\, and nothing 
+ about the observance itself can be documented: no founder\, no sponsor\, n
+ o proclamation\, no first year. What can be documented is the candy. Hard 
+ candy is boiled sugar\, among the oldest confections there is\, and the ma
+ chinery that made it cheap is a nineteenth-century American story with pat
+ ent numbers attached — which is more than can be said for most of the st
+ ories told about it.\n\nhttps://todaycelebrates.com/holiday/national-hard-
+ candy-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-hard-candy-day/
 CATEGORIES:Food
 TRANSP:TRANSPARENT
@@ -5664,8 +5668,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-i-love-honey-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
+DTSTART;VALUE=DATE:20271218
+DTEND;VALUE=DATE:20271219
 SUMMARY:National I Love Honey Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:National I Love Honey Day is a food-focused observance celebrat
