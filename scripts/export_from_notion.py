@@ -419,6 +419,22 @@ SPAN_RULES = {
     "lent": {"kind": "range",
              "start": {"rule": "easter_offset", "days": -46},
              "end": {"rule": "easter_offset", "days": -3}},
+
+    # National Teacher Appreciation Week (E8e): Monday through Friday of the
+    # first full week of May. The first full (Sun-Sat) week of May begins on
+    # its first Sunday, so the Monday is 1st Sunday + 1 -- the same rule the
+    # day row already uses with offset 2 for the Tuesday. Length 5, not 7:
+    # the NEA, which sets the dates, publishes the week as May 4-8, 2026
+    # (nea.org/TAW; nea.org press release; mnea.org/TeacherDay), i.e. Mon-Fri,
+    # and the row's own Description and Sources say Monday through Friday.
+    # The FLOATING_RULES entry for this slug is deliberately left in place:
+    # the exporter never reads it while Span is Week, and it is what the row
+    # falls back to if the Span property is ever cleared.
+    "national-teacher-appreciation-week": {
+        "kind": "days",
+        "start": {"rule": "nth_weekday_offset", "month": 5, "weekday": 6,
+                  "n": 1, "offset_days": 1},
+        "length": 5},
 }
 
 

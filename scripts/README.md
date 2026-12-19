@@ -1314,6 +1314,27 @@ In `holidays.json` a span carries a `span` object instead of `month`/`day` or
 A range whose end comes before its start (Kwanzaa, Dec 26 – Jan 1) ends in the
 next year.
 
+### E8e: migrating a day row to a span
+
+`national-teacher-appreciation-week` is the first **Floating Week** span. Its
+`SPAN_RULES` entry is `{"kind": "days", "start": <1st Sunday of May + 1>,
+"length": 5}` — Monday through Friday, not seven days, because the NEA, which
+sets the dates, publishes the week as May 4–8, 2026 and the row's own
+Description says Monday through Friday. The day row's `FLOATING_RULES` entry
+is left in place: the exporter never reads it while `Span` is `Week`, and it is
+the fallback if the `Span` property is ever cleared.
+
+**The order matters, the same way it did for Kwanzaa (E8b).** `build_span()`
+*skips the row entirely* when a Floating span has no `SPAN_RULES` entry, so
+setting `Span` in Notion before the matching entry is committed takes the live
+page out of the site, the sitemap, `search.json` and every feed at the next
+export. **Commit the rule first, convert the Notion row second.**
+
+One knock-on to expect when the row converts: a date whose *only* observance was
+that row no longer has a `/day/YYYY-MM-DD/` page, because dated pages are
+derived from day rows alone. For this row that is `/day/2027-05-03/`, currently
+live and in the sitemap.
+
 ### Why spans never touch the day pipeline
 
 `generate()` calls `partition_spans()` before anything else. Span rows never
