@@ -1560,14 +1560,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:day-of-reconciliation@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
+DTSTART;VALUE=DATE:20271216
+DTEND;VALUE=DATE:20271217
 SUMMARY:Day of Reconciliation
 RRULE:FREQ=YEARLY
-DESCRIPTION:Day of Reconciliation\, observed on December 16\, encourages pe
- ople across the United States to pause and recognize the people and causes
-  behind the day.\n\nhttps://todaycelebrates.com/holiday/day-of-reconciliat
- ion/
+DESCRIPTION:The Day of Reconciliation is a South African public holiday\, o
+ bserved on 16 December and established by the Public Holidays Act 36 of 19
+ 94 — the law the country's first democratically elected Parliament used 
+ to rewrite its calendar. The date was not chosen for being neutral. It alr
+ eady carried two opposed commemorations\, and the new government kept 16 D
+ ecember precisely because both traditions already held it.\n\nhttps://toda
+ ycelebrates.com/holiday/day-of-reconciliation/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/day-of-reconciliation/
 CATEGORIES:Community
 TRANSP:TRANSPARENT
@@ -3007,8 +3010,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:holiday-food-drive-for-needy-animals-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
+DTSTART;VALUE=DATE:20271211
+DTEND;VALUE=DATE:20271212
 SUMMARY:Holiday Food Drive for Needy Animals Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:Holiday Food Drive for Needy Animals Day\, observed on December
@@ -3464,13 +3467,18 @@ END:VEVENT
 BEGIN:VEVENT
 UID:human-rights-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
+DTSTART;VALUE=DATE:20271210
+DTEND;VALUE=DATE:20271211
 SUMMARY:Human Rights Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:Human Rights Day\, observed on December 10\, encourages people 
- across the United States to pause and recognize the people and causes behi
- nd the day.\n\nhttps://todaycelebrates.com/holiday/human-rights-day/
+DESCRIPTION:Human Rights Day falls on December 10\, the anniversary of the 
+ day the United Nations General Assembly proclaimed the Universal Declarati
+ on of Human Rights in Paris in 1948. The day itself came two years later\,
+  created by a General Assembly resolution that invited every country to ma
+ rk the anniversary and to report back each year on what it had done. In th
+ e United States it carries no legal status\, though American presidents ha
+ ve proclaimed it since the year it was established.\n\nhttps://todaycelebr
+ ates.com/holiday/human-rights-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/human-rights-day/
 CATEGORIES:Community
 TRANSP:TRANSPARENT
@@ -3519,8 +3527,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:international-anti-corruption-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
+DTSTART;VALUE=DATE:20271209
+DTEND;VALUE=DATE:20271210
 SUMMARY:International Anti-Corruption Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:International Anti-Corruption Day falls on December 9 and is on
@@ -10111,8 +10119,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:worldwide-candle-lighting-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
+DTSTART;VALUE=DATE:20271213
+DTEND;VALUE=DATE:20271214
 SUMMARY:Worldwide Candle Lighting Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:Worldwide Candle Lighting Day\, observed on December 13\, encou

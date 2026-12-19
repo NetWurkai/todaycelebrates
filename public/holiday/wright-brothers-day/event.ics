@@ -17,14 +17,18 @@ X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:wright-brothers-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261218
+DTSTART;VALUE=DATE:20271217
+DTEND;VALUE=DATE:20271218
 SUMMARY:Wright Brothers Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:Wright Brothers Day\, observed on December 17\, celebrates a pi
- ece of technology or digital culture that's become part of everyday life a
- cross the United States.\n\nhttps://todaycelebrates.com/holiday/wright-bro
- thers-day/
+DESCRIPTION:Wright Brothers Day marks the morning of December 17\, 1903\, w
+ hen Orville and Wilbur Wright made four powered flights from the sand at K
+ ill Devil Hills\, North Carolina. Congress fixed the observance by joint r
+ esolution sixty years later\, on the anniversary itself\, and the Presiden
+ t is asked to proclaim it each year. It is not a day off: it is a day the 
+ federal government formally notices\, and the first flight it commemorates
+  lasted twelve seconds.\n\nhttps://todaycelebrates.com/holiday/wright-brot
+ hers-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/wright-brothers-day/
 CATEGORIES:Tech
 TRANSP:TRANSPARENT

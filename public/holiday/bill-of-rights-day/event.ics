@@ -17,13 +17,19 @@ X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:bill-of-rights-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
+DTSTART;VALUE=DATE:20271215
+DTEND;VALUE=DATE:20271216
 SUMMARY:Bill of Rights Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:Bill of Rights Day\, observed on December 15\, is a lighthearte
- d holiday celebrated across the United States.\n\nhttps://todaycelebrates.
- com/holiday/bill-of-rights-day/
+DESCRIPTION:Bill of Rights Day marks December 15\, 1791 — the day Virgini
+ a's ratification carried the first ten amendments into the Constitution. T
+ he observance itself is much younger: Congress authorized it in the summer
+  of 1941\, and Franklin D. Roosevelt's proclamation set the first one for 
+ the 150th anniversary\, eight days after the attack on Pearl Harbor. It is
+  not a federal holiday\, and unlike Flag Day or Columbus Day it has no sec
+ tion in the United States Code. It exists each year because a president si
+ gns a proclamation.\n\nhttps://todaycelebrates.com/holiday/bill-of-rights-
+ day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/bill-of-rights-day/
 CATEGORIES:Celebration
 TRANSP:TRANSPARENT

@@ -17,13 +17,18 @@ X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:human-rights-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
+DTSTART;VALUE=DATE:20271210
+DTEND;VALUE=DATE:20271211
 SUMMARY:Human Rights Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:Human Rights Day\, observed on December 10\, encourages people 
- across the United States to pause and recognize the people and causes behi
- nd the day.\n\nhttps://todaycelebrates.com/holiday/human-rights-day/
+DESCRIPTION:Human Rights Day falls on December 10\, the anniversary of the 
+ day the United Nations General Assembly proclaimed the Universal Declarati
+ on of Human Rights in Paris in 1948. The day itself came two years later\,
+  created by a General Assembly resolution that invited every country to ma
+ rk the anniversary and to report back each year on what it had done. In th
+ e United States it carries no legal status\, though American presidents ha
+ ve proclaimed it since the year it was established.\n\nhttps://todaycelebr
+ ates.com/holiday/human-rights-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/human-rights-day/
 CATEGORIES:Community
 TRANSP:TRANSPARENT

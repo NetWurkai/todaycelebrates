@@ -17,13 +17,17 @@ X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:national-cocoa-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
+DTSTART;VALUE=DATE:20271213
+DTEND;VALUE=DATE:20271214
 SUMMARY:National Cocoa Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:National Cocoa Day\, observed on December 13\, gives coffee lov
- ers across the United States a reason to slow down and enjoy a favorite cu
- p.\n\nhttps://todaycelebrates.com/holiday/national-cocoa-day/
+DESCRIPTION:National Cocoa Day is marked on December 13 in the United State
+ s\, and the day itself has no documented origin: no founder\, sponsor\, fi
+ rst year or official designation appears in any primary record. The drink 
+ is a different matter. Cocoa is among the oldest prepared beverages in the
+  Americas\, and the powder most people reach for is a nineteenth-century i
+ nvention with a patent behind it.\n\nhttps://todaycelebrates.com/holiday/n
+ ational-cocoa-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-cocoa-day/
 CATEGORIES:Coffee
 TRANSP:TRANSPARENT

@@ -847,13 +847,19 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bill-of-rights-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
+DTSTART;VALUE=DATE:20271215
+DTEND;VALUE=DATE:20271216
 SUMMARY:Bill of Rights Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:Bill of Rights Day\, observed on December 15\, is a lighthearte
- d holiday celebrated across the United States.\n\nhttps://todaycelebrates.
- com/holiday/bill-of-rights-day/
+DESCRIPTION:Bill of Rights Day marks December 15\, 1791 — the day Virgini
+ a's ratification carried the first ten amendments into the Constitution. T
+ he observance itself is much younger: Congress authorized it in the summer
+  of 1941\, and Franklin D. Roosevelt's proclamation set the first one for 
+ the 150th anniversary\, eight days after the attack on Pearl Harbor. It is
+  not a federal holiday\, and unlike Flag Day or Columbus Day it has no sec
+ tion in the United States Code. It exists each year because a president si
+ gns a proclamation.\n\nhttps://todaycelebrates.com/holiday/bill-of-rights-
+ day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/bill-of-rights-day/
 CATEGORIES:Celebration
 TRANSP:TRANSPARENT
@@ -1242,13 +1248,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:boston-tea-party-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
+DTSTART;VALUE=DATE:20271216
+DTEND;VALUE=DATE:20271217
 SUMMARY:Boston Tea Party Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:Boston Tea Party Day\, observed on December 16\, is a lighthear
- ted holiday celebrated across the United States.\n\nhttps://todaycelebrate
- s.com/holiday/boston-tea-party-day/
+DESCRIPTION:Boston Tea Party Day marks the night of December 16\, 1773\, wh
+ en about 150 men boarded three ships at Griffin's Wharf and threw the East
+  India Company's tea into Boston Harbor. It is an anniversary rather than 
+ a founded observance: no proclamation\, society or statute created a day b
+ y that name\, and it carries no official status anywhere. What does happen
+  every December 16 is a reenactment in the room where the night began.\n\n
+ https://todaycelebrates.com/holiday/boston-tea-party-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/boston-tea-party-day/
 CATEGORIES:Celebration
 TRANSP:TRANSPARENT
@@ -1757,8 +1767,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cat-herders-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
+DTSTART;VALUE=DATE:20271215
+DTEND;VALUE=DATE:20271216
 SUMMARY:Cat Herders' Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:Cat Herders' Day\, observed on December 15\, is a lighthearted 
@@ -2060,8 +2070,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:christmas-card-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
+DTSTART;VALUE=DATE:20271209
+DTEND;VALUE=DATE:20271210
 SUMMARY:Christmas Card Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:Christmas Card Day is marked on December 9\, and no organizatio
@@ -4620,29 +4630,17 @@ CLASS:PUBLIC
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
-UID:green-monday-20261214@todaycelebrates.com
-DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
-SUMMARY:Green Monday
-DESCRIPTION:Green Monday\, observed on December 14\, is a lighthearted holi
- day celebrated across the United States.\n\nhttps://todaycelebrates.com/ho
- liday/green-monday/
-URL;VALUE=URI:https://todaycelebrates.com/holiday/green-monday/
-CATEGORIES:Celebration
-TRANSP:TRANSPARENT
-CLASS:PUBLIC
-SEQUENCE:0
-END:VEVENT
-BEGIN:VEVENT
 UID:green-monday-20271213@todaycelebrates.com
 DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20271213
 DTEND;VALUE=DATE:20271214
 SUMMARY:Green Monday
-DESCRIPTION:Green Monday\, observed on December 14\, is a lighthearted holi
- day celebrated across the United States.\n\nhttps://todaycelebrates.com/ho
- liday/green-monday/
+DESCRIPTION:Green Monday is a retail marketing label rather than an observa
+ nce. eBay coined it in 2007 for what was then its best sales day of Decemb
+ er\, and it lands on the second Monday of the month — December 14 in 202
+ 6. Nothing closes\, nothing is commemorated\, and the more useful fact abo
+ ut the date is how little time is left to ship.\n\nhttps://todaycelebrates
+ .com/holiday/green-monday/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/green-monday/
 CATEGORIES:Celebration
 TRANSP:TRANSPARENT
@@ -4655,9 +4653,12 @@ DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20281211
 DTEND;VALUE=DATE:20281212
 SUMMARY:Green Monday
-DESCRIPTION:Green Monday\, observed on December 14\, is a lighthearted holi
- day celebrated across the United States.\n\nhttps://todaycelebrates.com/ho
- liday/green-monday/
+DESCRIPTION:Green Monday is a retail marketing label rather than an observa
+ nce. eBay coined it in 2007 for what was then its best sales day of Decemb
+ er\, and it lands on the second Monday of the month — December 14 in 202
+ 6. Nothing closes\, nothing is commemorated\, and the more useful fact abo
+ ut the date is how little time is left to ship.\n\nhttps://todaycelebrates
+ .com/holiday/green-monday/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/green-monday/
 CATEGORIES:Celebration
 TRANSP:TRANSPARENT
@@ -4670,9 +4671,12 @@ DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20291210
 DTEND;VALUE=DATE:20291211
 SUMMARY:Green Monday
-DESCRIPTION:Green Monday\, observed on December 14\, is a lighthearted holi
- day celebrated across the United States.\n\nhttps://todaycelebrates.com/ho
- liday/green-monday/
+DESCRIPTION:Green Monday is a retail marketing label rather than an observa
+ nce. eBay coined it in 2007 for what was then its best sales day of Decemb
+ er\, and it lands on the second Monday of the month — December 14 in 202
+ 6. Nothing closes\, nothing is commemorated\, and the more useful fact abo
+ ut the date is how little time is left to ship.\n\nhttps://todaycelebrates
+ .com/holiday/green-monday/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/green-monday/
 CATEGORIES:Celebration
 TRANSP:TRANSPARENT
@@ -4685,9 +4689,12 @@ DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20301209
 DTEND;VALUE=DATE:20301210
 SUMMARY:Green Monday
-DESCRIPTION:Green Monday\, observed on December 14\, is a lighthearted holi
- day celebrated across the United States.\n\nhttps://todaycelebrates.com/ho
- liday/green-monday/
+DESCRIPTION:Green Monday is a retail marketing label rather than an observa
+ nce. eBay coined it in 2007 for what was then its best sales day of Decemb
+ er\, and it lands on the second Monday of the month — December 14 in 202
+ 6. Nothing closes\, nothing is commemorated\, and the more useful fact abo
+ ut the date is how little time is left to ship.\n\nhttps://todaycelebrates
+ .com/holiday/green-monday/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/green-monday/
 CATEGORIES:Celebration
 TRANSP:TRANSPARENT
@@ -4700,9 +4707,12 @@ DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20311208
 DTEND;VALUE=DATE:20311209
 SUMMARY:Green Monday
-DESCRIPTION:Green Monday\, observed on December 14\, is a lighthearted holi
- day celebrated across the United States.\n\nhttps://todaycelebrates.com/ho
- liday/green-monday/
+DESCRIPTION:Green Monday is a retail marketing label rather than an observa
+ nce. eBay coined it in 2007 for what was then its best sales day of Decemb
+ er\, and it lands on the second Monday of the month — December 14 in 202
+ 6. Nothing closes\, nothing is commemorated\, and the more useful fact abo
+ ut the date is how little time is left to ship.\n\nhttps://todaycelebrates
+ .com/holiday/green-monday/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/green-monday/
 CATEGORIES:Celebration
 TRANSP:TRANSPARENT
@@ -4715,9 +4725,12 @@ DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20321213
 DTEND;VALUE=DATE:20321214
 SUMMARY:Green Monday
-DESCRIPTION:Green Monday\, observed on December 14\, is a lighthearted holi
- day celebrated across the United States.\n\nhttps://todaycelebrates.com/ho
- liday/green-monday/
+DESCRIPTION:Green Monday is a retail marketing label rather than an observa
+ nce. eBay coined it in 2007 for what was then its best sales day of Decemb
+ er\, and it lands on the second Monday of the month — December 14 in 202
+ 6. Nothing closes\, nothing is commemorated\, and the more useful fact abo
+ ut the date is how little time is left to ship.\n\nhttps://todaycelebrates
+ .com/holiday/green-monday/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/green-monday/
 CATEGORIES:Celebration
 TRANSP:TRANSPARENT
@@ -4730,9 +4743,12 @@ DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20331212
 DTEND;VALUE=DATE:20331213
 SUMMARY:Green Monday
-DESCRIPTION:Green Monday\, observed on December 14\, is a lighthearted holi
- day celebrated across the United States.\n\nhttps://todaycelebrates.com/ho
- liday/green-monday/
+DESCRIPTION:Green Monday is a retail marketing label rather than an observa
+ nce. eBay coined it in 2007 for what was then its best sales day of Decemb
+ er\, and it lands on the second Monday of the month — December 14 in 202
+ 6. Nothing closes\, nothing is commemorated\, and the more useful fact abo
+ ut the date is how little time is left to ship.\n\nhttps://todaycelebrates
+ .com/holiday/green-monday/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/green-monday/
 CATEGORIES:Celebration
 TRANSP:TRANSPARENT
@@ -4745,9 +4761,12 @@ DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20341211
 DTEND;VALUE=DATE:20341212
 SUMMARY:Green Monday
-DESCRIPTION:Green Monday\, observed on December 14\, is a lighthearted holi
- day celebrated across the United States.\n\nhttps://todaycelebrates.com/ho
- liday/green-monday/
+DESCRIPTION:Green Monday is a retail marketing label rather than an observa
+ nce. eBay coined it in 2007 for what was then its best sales day of Decemb
+ er\, and it lands on the second Monday of the month — December 14 in 202
+ 6. Nothing closes\, nothing is commemorated\, and the more useful fact abo
+ ut the date is how little time is left to ship.\n\nhttps://todaycelebrates
+ .com/holiday/green-monday/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/green-monday/
 CATEGORIES:Celebration
 TRANSP:TRANSPARENT
@@ -4760,9 +4779,12 @@ DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20351210
 DTEND;VALUE=DATE:20351211
 SUMMARY:Green Monday
-DESCRIPTION:Green Monday\, observed on December 14\, is a lighthearted holi
- day celebrated across the United States.\n\nhttps://todaycelebrates.com/ho
- liday/green-monday/
+DESCRIPTION:Green Monday is a retail marketing label rather than an observa
+ nce. eBay coined it in 2007 for what was then its best sales day of Decemb
+ er\, and it lands on the second Monday of the month — December 14 in 202
+ 6. Nothing closes\, nothing is commemorated\, and the more useful fact abo
+ ut the date is how little time is left to ship.\n\nhttps://todaycelebrates
+ .com/holiday/green-monday/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/green-monday/
 CATEGORIES:Celebration
 TRANSP:TRANSPARENT
@@ -8844,8 +8866,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-ding-a-ling-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
+DTSTART;VALUE=DATE:20271212
+DTEND;VALUE=DATE:20271213
 SUMMARY:National Ding-a-Ling Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:National Ding-a-Ling Day\, observed on December 12\, is a light
@@ -11151,8 +11173,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-salespersons-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
+DTSTART;VALUE=DATE:20271211
+DTEND;VALUE=DATE:20271212
 SUMMARY:National Salesperson's Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:National Salesperson's Day\, observed on December 11\, is a lig
@@ -11200,8 +11222,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-screwdriver-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
+DTSTART;VALUE=DATE:20271214
+DTEND;VALUE=DATE:20271215
 SUMMARY:National Screwdriver Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:National Screwdriver Day\, observed on December 14\, is a light
@@ -11757,9 +11779,14 @@ DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:National Ugly Christmas Sweater Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:National Ugly Christmas Sweater Day\, observed on December 18\,
-  is a lighthearted holiday celebrated across the United States.\n\nhttps:/
- /todaycelebrates.com/holiday/national-ugly-christmas-sweater-day/
+DESCRIPTION:The ugly Christmas sweater has a traceable history\; the day na
+ med after it does not. The party that launched the fashion can be dated to
+  two friends in British Columbia in 2002\, and the garment's route into po
+ p culture runs through a sitcom\, a Chevy Chase movie and a Colin Firth re
+ indeer. The December date attached to a National Ugly Christmas Sweater Da
+ y\, by contrast\, appears only on holiday-listing sites\, with no proclama
+ tion\, sponsor or founding organization behind it.\n\nhttps://todaycelebra
+ tes.com/holiday/national-ugly-christmas-sweater-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-ugly-christmas-s
  weater-day/
 CATEGORIES:Celebration
@@ -11968,8 +11995,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-wear-your-pearls-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
+DTSTART;VALUE=DATE:20271215
+DTEND;VALUE=DATE:20271216
 SUMMARY:National Wear Your Pearls Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:National Wear Your Pearls Day\, observed on December 15\, is a 
@@ -12186,13 +12213,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nobel-prize-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
+DTSTART;VALUE=DATE:20271210
+DTEND;VALUE=DATE:20271211
 SUMMARY:Nobel Prize Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:Nobel Prize Day\, observed on December 10\, is a lighthearted h
- oliday celebrated across the United States.\n\nhttps://todaycelebrates.com
- /holiday/nobel-prize-day/
+DESCRIPTION:Nobel Prize Day falls on December 10\, the date Alfred Nobel di
+ ed in 1896 and the date his prizes have been handed out every year since 1
+ 901. In Sweden the day is official: the government ordinance listing the c
+ ountry's public flag days names December 10 as Nobeldagen. Who attached th
+ e English name "Nobel Prize Day" to the date\, and when\, is not recorded 
+ in any primary source.\n\nhttps://todaycelebrates.com/holiday/nobel-prize-
+ day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/nobel-prize-day/
 CATEGORIES:Celebration
 TRANSP:TRANSPARENT
@@ -12234,8 +12265,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:official-lost-and-found-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
+DTSTART;VALUE=DATE:20271211
+DTEND;VALUE=DATE:20271212
 SUMMARY:Official Lost and Found Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:Official Lost and Found Day\, observed on December 11\, is a li

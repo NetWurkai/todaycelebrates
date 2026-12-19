@@ -629,8 +629,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:festival-for-the-souls-of-dead-whales@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
+DTSTART;VALUE=DATE:20271210
+DTEND;VALUE=DATE:20271211
 SUMMARY:Festival for the Souls of Dead Whales
 RRULE:FREQ=YEARLY
 DESCRIPTION:Festival for the Souls of Dead Whales is a nature-focused obser
@@ -1464,14 +1464,19 @@ END:VEVENT
 BEGIN:VEVENT
 UID:international-mountain-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
+DTSTART;VALUE=DATE:20271211
+DTEND;VALUE=DATE:20271212
 SUMMARY:International Mountain Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:International Mountain Day is a nature-focused observance on De
- cember 11\, celebrated across the United States to draw attention to the p
- lant\, animal\, or landscape at its center.\n\nhttps://todaycelebrates.com
- /holiday/international-mountain-day/
+DESCRIPTION:International Mountain Day falls on December 11 and is a United
+  Nations observance: the General Assembly fixed the date in December 2002\
+ , and it has been marked every year since 2003. Its subject is dependence 
+ rather than scenery — mountains cover roughly 27 percent of the earth's 
+ land surface\, supply fresh water to about half of humanity\, and hold som
+ e of the most food-insecure rural populations anywhere. The Food and Agric
+ ulture Organization sets a theme each year\; for 2026 it is mountain pasto
+ ralists.\n\nhttps://todaycelebrates.com/holiday/international-mountain-day
+ /
 URL;VALUE=URI:https://todaycelebrates.com/holiday/international-mountain-da
  y/
 CATEGORIES:Nature
@@ -1745,14 +1750,16 @@ END:VEVENT
 BEGIN:VEVENT
 UID:monkey-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
+DTSTART;VALUE=DATE:20271214
+DTEND;VALUE=DATE:20271215
 SUMMARY:Monkey Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:Monkey Day is a nature-focused observance on December 14\, cele
- brated across the United States to draw attention to the plant\, animal\, 
- or landscape at its center.\n\nhttps://todaycelebrates.com/holiday/monkey-
- day/
+DESCRIPTION:Monkey Day falls on December 14 and began as a joke. A Michigan
+  State University art student wrote the words on a friend's calendar in 20
+ 00\, his friends marked the date in costume\, and it stuck. Two and a half
+  decades later the day is used mostly to point attention and money at prim
+ ate sanctuaries — a borrowed purpose it wears reasonably well.\n\nhttps:
+ //todaycelebrates.com/holiday/monkey-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/monkey-day/
 CATEGORIES:Nature
 TRANSP:TRANSPARENT
@@ -1956,14 +1963,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-day-of-the-horse@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
+DTSTART;VALUE=DATE:20271213
+DTEND;VALUE=DATE:20271214
 SUMMARY:National Day of the Horse
 RRULE:FREQ=YEARLY
-DESCRIPTION:National Day of the Horse is a nature-focused observance on Dec
- ember 13\, celebrated across the United States to draw attention to the pl
- ant\, animal\, or landscape at its center.\n\nhttps://todaycelebrates.com/
- holiday/national-day-of-the-horse/
+DESCRIPTION:National Day of the Horse falls on December 13\, and unlike mos
+ t observances on this calendar it has a paper trail: the United States Sen
+ ate designated it by resolution in 2004. The designation was for that one 
+ year\, and it was the act of one chamber. What the resolution asked Americ
+ ans to be mindful of\, the horse's place in the country's economy and hist
+ ory\, is now measured in figures the resolution never cited.\n\nhttps://to
+ daycelebrates.com/holiday/national-day-of-the-horse/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-day-of-the-horse
  /
 CATEGORIES:Nature
@@ -2182,8 +2192,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-llama-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
+DTSTART;VALUE=DATE:20271209
+DTEND;VALUE=DATE:20271210
 SUMMARY:National Llama Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:National Llama Day is marked on December 9\, and the observance
@@ -2325,14 +2335,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-poinsettia-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
+DTSTART;VALUE=DATE:20271212
+DTEND;VALUE=DATE:20271213
 SUMMARY:National Poinsettia Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:National Poinsettia Day is a nature-focused observance on Decem
- ber 12\, celebrated across the United States to draw attention to the plan
- t\, animal\, or landscape at its center.\n\nhttps://todaycelebrates.com/ho
- liday/national-poinsettia-day/
+DESCRIPTION:National Poinsettia Day falls on December 12\, the date Joel Ro
+ berts Poinsett died in 1851. He was the first United States minister to Me
+ xico\, and the plant carries his name because he sent it north from Mexico
+  in 1828. The day is less straightforward than a flower holiday sounds\, b
+ oth because of what the man did in office and because the official status 
+ the day is usually credited with does not quite exist.\n\nhttps://todaycel
+ ebrates.com/holiday/national-poinsettia-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-poinsettia-day/
 CATEGORIES:Nature
 TRANSP:TRANSPARENT

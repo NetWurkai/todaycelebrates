@@ -51,9 +51,13 @@ DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Arabic Language Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:Arabic Language Day is a reading- and writing-focused observanc
- e on December 18\, celebrated by book lovers across the United States.\n\n
- https://todaycelebrates.com/holiday/arabic-language-day/
+DESCRIPTION:Arabic Language Day falls on December 18 for a documented reaso
+ n: on that date in 1973 the UN General Assembly voted to make Arabic an of
+ ficial and working language of the Assembly and its Main Committees. UNESC
+ O\, which calls it World Arabic Language Day\, has marked the date every y
+ ear since 2012. It is one of the few observances on this calendar whose da
+ te points at a specific document rather than at a tradition.\n\nhttps://to
+ daycelebrates.com/holiday/arabic-language-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/arabic-language-day/
 CATEGORIES:Books
 TRANSP:TRANSPARENT
@@ -274,8 +278,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:dewey-decimal-system-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
+DTSTART;VALUE=DATE:20271210
+DTEND;VALUE=DATE:20271211
 SUMMARY:Dewey Decimal System Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:Dewey Decimal System Day is a reading- and writing-focused obse
@@ -497,8 +501,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:international-jewish-book-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
+DTSTART;VALUE=DATE:20271215
+DTEND;VALUE=DATE:20271216
 SUMMARY:International Jewish Book Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:International Jewish Book Day is a reading- and writing-focused

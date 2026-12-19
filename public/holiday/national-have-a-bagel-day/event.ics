@@ -17,14 +17,18 @@ X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:national-have-a-bagel-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
+DTSTART;VALUE=DATE:20271211
+DTEND;VALUE=DATE:20271212
 SUMMARY:National Have a Bagel Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:National Have a Bagel Day is a food-focused observance celebrat
- ed across the United States on December 11\, giving fans of the dish or in
- gredient an excuse to seek it out and share it with others.\n\nhttps://tod
- aycelebrates.com/holiday/national-have-a-bagel-day/
+DESCRIPTION:National Have a Bagel Day falls on December 11\, and its own hi
+ story is a blank: no founder\, sponsor or first observance appears in any 
+ primary record\, and nothing explains a December date for a bread with no 
+ seasonal connection. The bagel's history is the opposite: well documented\
+ , and traceable through a 1610 ruling of the Jewish Council of Krakow\, a 
+ New Haven garage freezer in 1954\, and a machine leased in 1963 that turne
+ d a hand craft into a commodity.\n\nhttps://todaycelebrates.com/holiday/na
+ tional-have-a-bagel-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-have-a-bagel-day
  /
 CATEGORIES:Food

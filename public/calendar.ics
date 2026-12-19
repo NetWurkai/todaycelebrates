@@ -1607,9 +1607,13 @@ DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Arabic Language Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:Arabic Language Day is a reading- and writing-focused observanc
- e on December 18\, celebrated by book lovers across the United States.\n\n
- https://todaycelebrates.com/holiday/arabic-language-day/
+DESCRIPTION:Arabic Language Day falls on December 18 for a documented reaso
+ n: on that date in 1973 the UN General Assembly voted to make Arabic an of
+ ficial and working language of the Assembly and its Main Committees. UNESC
+ O\, which calls it World Arabic Language Day\, has marked the date every y
+ ear since 2012. It is one of the few observances on this calendar whose da
+ te points at a specific document rather than at a tradition.\n\nhttps://to
+ daycelebrates.com/holiday/arabic-language-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/arabic-language-day/
 CATEGORIES:Books
 TRANSP:TRANSPARENT
@@ -2453,10 +2457,12 @@ DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Bake Cookies Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:Bake Cookies Day is a food-focused observance celebrated across
-  the United States on December 18\, giving fans of the dish or ingredient 
- an excuse to seek it out and share it with others.\n\nhttps://todaycelebra
- tes.com/holiday/bake-cookies-day/
+DESCRIPTION:Bake Cookies Day is marked on December 18\, and nothing in the 
+ record says who started it\, when\, or why that date. What is documented i
+ s everything around it: where the word came from\, and the two unusually w
+ ell recorded American cookie stories\, the Girl Scout cookie sale and the 
+ Toll House cookie.\n\nhttps://todaycelebrates.com/holiday/bake-cookies-day
+ /
 URL;VALUE=URI:https://todaycelebrates.com/holiday/bake-cookies-day/
 CATEGORIES:Food
 TRANSP:TRANSPARENT
@@ -3168,13 +3174,19 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bill-of-rights-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
+DTSTART;VALUE=DATE:20271215
+DTEND;VALUE=DATE:20271216
 SUMMARY:Bill of Rights Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:Bill of Rights Day\, observed on December 15\, is a lighthearte
- d holiday celebrated across the United States.\n\nhttps://todaycelebrates.
- com/holiday/bill-of-rights-day/
+DESCRIPTION:Bill of Rights Day marks December 15\, 1791 — the day Virgini
+ a's ratification carried the first ten amendments into the Constitution. T
+ he observance itself is much younger: Congress authorized it in the summer
+  of 1941\, and Franklin D. Roosevelt's proclamation set the first one for 
+ the 150th anniversary\, eight days after the attack on Pearl Harbor. It is
+  not a federal holiday\, and unlike Flag Day or Columbus Day it has no sec
+ tion in the United States Code. It exists each year because a president si
+ gns a proclamation.\n\nhttps://todaycelebrates.com/holiday/bill-of-rights-
+ day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/bill-of-rights-day/
 CATEGORIES:Celebration
 TRANSP:TRANSPARENT
@@ -3875,13 +3887,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:boston-tea-party-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
+DTSTART;VALUE=DATE:20271216
+DTEND;VALUE=DATE:20271217
 SUMMARY:Boston Tea Party Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:Boston Tea Party Day\, observed on December 16\, is a lighthear
- ted holiday celebrated across the United States.\n\nhttps://todaycelebrate
- s.com/holiday/boston-tea-party-day/
+DESCRIPTION:Boston Tea Party Day marks the night of December 16\, 1773\, wh
+ en about 150 men boarded three ships at Griffin's Wharf and threw the East
+  India Company's tea into Boston Harbor. It is an anniversary rather than 
+ a founded observance: no proclamation\, society or statute created a day b
+ y that name\, and it carries no official status anywhere. What does happen
+  every December 16 is a reenactment in the room where the night began.\n\n
+ https://todaycelebrates.com/holiday/boston-tea-party-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/boston-tea-party-day/
 CATEGORIES:Celebration
 TRANSP:TRANSPARENT
@@ -5077,8 +5093,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cat-herders-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
+DTSTART;VALUE=DATE:20271215
+DTEND;VALUE=DATE:20271216
 SUMMARY:Cat Herders' Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:Cat Herders' Day\, observed on December 15\, is a lighthearted 
@@ -5548,8 +5564,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:christmas-card-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
+DTSTART;VALUE=DATE:20271209
+DTEND;VALUE=DATE:20271210
 SUMMARY:Christmas Card Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:Christmas Card Day is marked on December 9\, and no organizatio
@@ -6879,14 +6895,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:day-of-reconciliation@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
+DTSTART;VALUE=DATE:20271216
+DTEND;VALUE=DATE:20271217
 SUMMARY:Day of Reconciliation
 RRULE:FREQ=YEARLY
-DESCRIPTION:Day of Reconciliation\, observed on December 16\, encourages pe
- ople across the United States to pause and recognize the people and causes
-  behind the day.\n\nhttps://todaycelebrates.com/holiday/day-of-reconciliat
- ion/
+DESCRIPTION:The Day of Reconciliation is a South African public holiday\, o
+ bserved on 16 December and established by the Public Holidays Act 36 of 19
+ 94 — the law the country's first democratically elected Parliament used 
+ to rewrite its calendar. The date was not chosen for being neutral. It alr
+ eady carried two opposed commemorations\, and the new government kept 16 D
+ ecember precisely because both traditions already held it.\n\nhttps://toda
+ ycelebrates.com/holiday/day-of-reconciliation/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/day-of-reconciliation/
 CATEGORIES:Community
 TRANSP:TRANSPARENT
@@ -7207,8 +7226,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:dewey-decimal-system-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
+DTSTART;VALUE=DATE:20271210
+DTEND;VALUE=DATE:20271211
 SUMMARY:Dewey Decimal System Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:Dewey Decimal System Day is a reading- and writing-focused obse
@@ -9397,8 +9416,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:festival-for-the-souls-of-dead-whales@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
+DTSTART;VALUE=DATE:20271210
+DTEND;VALUE=DATE:20271211
 SUMMARY:Festival for the Souls of Dead Whales
 RRULE:FREQ=YEARLY
 DESCRIPTION:Festival for the Souls of Dead Whales is a nature-focused obser
@@ -9926,8 +9945,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:free-shipping-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
+DTSTART;VALUE=DATE:20271214
+DTEND;VALUE=DATE:20271215
 SUMMARY:Free Shipping Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:Free Shipping Day\, observed on December 14\, celebrates a piec
@@ -10764,14 +10783,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:gingerbread-house-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
+DTSTART;VALUE=DATE:20271212
+DTEND;VALUE=DATE:20271213
 SUMMARY:Gingerbread House Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:Gingerbread House Day is a food-focused observance celebrated a
- cross the United States on December 12\, giving fans of the dish or ingred
- ient an excuse to seek it out and share it with others.\n\nhttps://todayce
- lebrates.com/holiday/gingerbread-house-day/
+DESCRIPTION:Gingerbread House Day falls on December 12\, in the stretch of 
+ the month when most American gingerbread houses actually get built. Who cr
+ eated the observance\, and when\, is not recorded in any source worth citi
+ ng: it appears on calendar sites with no founder\, no sponsor and no first
+  year. The thing it marks has a far better-documented history\, and a more
+  interesting one than the story usually told about it.\n\nhttps://todaycel
+ ebrates.com/holiday/gingerbread-house-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/gingerbread-house-day/
 CATEGORIES:Food
 TRANSP:TRANSPARENT
@@ -12105,29 +12127,17 @@ CLASS:PUBLIC
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
-UID:green-monday-20261214@todaycelebrates.com
-DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
-SUMMARY:Green Monday
-DESCRIPTION:Green Monday\, observed on December 14\, is a lighthearted holi
- day celebrated across the United States.\n\nhttps://todaycelebrates.com/ho
- liday/green-monday/
-URL;VALUE=URI:https://todaycelebrates.com/holiday/green-monday/
-CATEGORIES:Celebration
-TRANSP:TRANSPARENT
-CLASS:PUBLIC
-SEQUENCE:0
-END:VEVENT
-BEGIN:VEVENT
 UID:green-monday-20271213@todaycelebrates.com
 DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20271213
 DTEND;VALUE=DATE:20271214
 SUMMARY:Green Monday
-DESCRIPTION:Green Monday\, observed on December 14\, is a lighthearted holi
- day celebrated across the United States.\n\nhttps://todaycelebrates.com/ho
- liday/green-monday/
+DESCRIPTION:Green Monday is a retail marketing label rather than an observa
+ nce. eBay coined it in 2007 for what was then its best sales day of Decemb
+ er\, and it lands on the second Monday of the month — December 14 in 202
+ 6. Nothing closes\, nothing is commemorated\, and the more useful fact abo
+ ut the date is how little time is left to ship.\n\nhttps://todaycelebrates
+ .com/holiday/green-monday/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/green-monday/
 CATEGORIES:Celebration
 TRANSP:TRANSPARENT
@@ -12140,9 +12150,12 @@ DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20281211
 DTEND;VALUE=DATE:20281212
 SUMMARY:Green Monday
-DESCRIPTION:Green Monday\, observed on December 14\, is a lighthearted holi
- day celebrated across the United States.\n\nhttps://todaycelebrates.com/ho
- liday/green-monday/
+DESCRIPTION:Green Monday is a retail marketing label rather than an observa
+ nce. eBay coined it in 2007 for what was then its best sales day of Decemb
+ er\, and it lands on the second Monday of the month — December 14 in 202
+ 6. Nothing closes\, nothing is commemorated\, and the more useful fact abo
+ ut the date is how little time is left to ship.\n\nhttps://todaycelebrates
+ .com/holiday/green-monday/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/green-monday/
 CATEGORIES:Celebration
 TRANSP:TRANSPARENT
@@ -12155,9 +12168,12 @@ DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20291210
 DTEND;VALUE=DATE:20291211
 SUMMARY:Green Monday
-DESCRIPTION:Green Monday\, observed on December 14\, is a lighthearted holi
- day celebrated across the United States.\n\nhttps://todaycelebrates.com/ho
- liday/green-monday/
+DESCRIPTION:Green Monday is a retail marketing label rather than an observa
+ nce. eBay coined it in 2007 for what was then its best sales day of Decemb
+ er\, and it lands on the second Monday of the month — December 14 in 202
+ 6. Nothing closes\, nothing is commemorated\, and the more useful fact abo
+ ut the date is how little time is left to ship.\n\nhttps://todaycelebrates
+ .com/holiday/green-monday/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/green-monday/
 CATEGORIES:Celebration
 TRANSP:TRANSPARENT
@@ -12170,9 +12186,12 @@ DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20301209
 DTEND;VALUE=DATE:20301210
 SUMMARY:Green Monday
-DESCRIPTION:Green Monday\, observed on December 14\, is a lighthearted holi
- day celebrated across the United States.\n\nhttps://todaycelebrates.com/ho
- liday/green-monday/
+DESCRIPTION:Green Monday is a retail marketing label rather than an observa
+ nce. eBay coined it in 2007 for what was then its best sales day of Decemb
+ er\, and it lands on the second Monday of the month — December 14 in 202
+ 6. Nothing closes\, nothing is commemorated\, and the more useful fact abo
+ ut the date is how little time is left to ship.\n\nhttps://todaycelebrates
+ .com/holiday/green-monday/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/green-monday/
 CATEGORIES:Celebration
 TRANSP:TRANSPARENT
@@ -12185,9 +12204,12 @@ DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20311208
 DTEND;VALUE=DATE:20311209
 SUMMARY:Green Monday
-DESCRIPTION:Green Monday\, observed on December 14\, is a lighthearted holi
- day celebrated across the United States.\n\nhttps://todaycelebrates.com/ho
- liday/green-monday/
+DESCRIPTION:Green Monday is a retail marketing label rather than an observa
+ nce. eBay coined it in 2007 for what was then its best sales day of Decemb
+ er\, and it lands on the second Monday of the month — December 14 in 202
+ 6. Nothing closes\, nothing is commemorated\, and the more useful fact abo
+ ut the date is how little time is left to ship.\n\nhttps://todaycelebrates
+ .com/holiday/green-monday/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/green-monday/
 CATEGORIES:Celebration
 TRANSP:TRANSPARENT
@@ -12200,9 +12222,12 @@ DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20321213
 DTEND;VALUE=DATE:20321214
 SUMMARY:Green Monday
-DESCRIPTION:Green Monday\, observed on December 14\, is a lighthearted holi
- day celebrated across the United States.\n\nhttps://todaycelebrates.com/ho
- liday/green-monday/
+DESCRIPTION:Green Monday is a retail marketing label rather than an observa
+ nce. eBay coined it in 2007 for what was then its best sales day of Decemb
+ er\, and it lands on the second Monday of the month — December 14 in 202
+ 6. Nothing closes\, nothing is commemorated\, and the more useful fact abo
+ ut the date is how little time is left to ship.\n\nhttps://todaycelebrates
+ .com/holiday/green-monday/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/green-monday/
 CATEGORIES:Celebration
 TRANSP:TRANSPARENT
@@ -12215,9 +12240,12 @@ DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20331212
 DTEND;VALUE=DATE:20331213
 SUMMARY:Green Monday
-DESCRIPTION:Green Monday\, observed on December 14\, is a lighthearted holi
- day celebrated across the United States.\n\nhttps://todaycelebrates.com/ho
- liday/green-monday/
+DESCRIPTION:Green Monday is a retail marketing label rather than an observa
+ nce. eBay coined it in 2007 for what was then its best sales day of Decemb
+ er\, and it lands on the second Monday of the month — December 14 in 202
+ 6. Nothing closes\, nothing is commemorated\, and the more useful fact abo
+ ut the date is how little time is left to ship.\n\nhttps://todaycelebrates
+ .com/holiday/green-monday/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/green-monday/
 CATEGORIES:Celebration
 TRANSP:TRANSPARENT
@@ -12230,9 +12258,12 @@ DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20341211
 DTEND;VALUE=DATE:20341212
 SUMMARY:Green Monday
-DESCRIPTION:Green Monday\, observed on December 14\, is a lighthearted holi
- day celebrated across the United States.\n\nhttps://todaycelebrates.com/ho
- liday/green-monday/
+DESCRIPTION:Green Monday is a retail marketing label rather than an observa
+ nce. eBay coined it in 2007 for what was then its best sales day of Decemb
+ er\, and it lands on the second Monday of the month — December 14 in 202
+ 6. Nothing closes\, nothing is commemorated\, and the more useful fact abo
+ ut the date is how little time is left to ship.\n\nhttps://todaycelebrates
+ .com/holiday/green-monday/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/green-monday/
 CATEGORIES:Celebration
 TRANSP:TRANSPARENT
@@ -12245,9 +12276,12 @@ DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20351210
 DTEND;VALUE=DATE:20351211
 SUMMARY:Green Monday
-DESCRIPTION:Green Monday\, observed on December 14\, is a lighthearted holi
- day celebrated across the United States.\n\nhttps://todaycelebrates.com/ho
- liday/green-monday/
+DESCRIPTION:Green Monday is a retail marketing label rather than an observa
+ nce. eBay coined it in 2007 for what was then its best sales day of Decemb
+ er\, and it lands on the second Monday of the month — December 14 in 202
+ 6. Nothing closes\, nothing is commemorated\, and the more useful fact abo
+ ut the date is how little time is left to ship.\n\nhttps://todaycelebrates
+ .com/holiday/green-monday/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/green-monday/
 CATEGORIES:Celebration
 TRANSP:TRANSPARENT
@@ -12567,8 +12601,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:holiday-food-drive-for-needy-animals-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
+DTSTART;VALUE=DATE:20271211
+DTEND;VALUE=DATE:20271212
 SUMMARY:Holiday Food Drive for Needy Animals Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:Holiday Food Drive for Needy Animals Day\, observed on December
@@ -13251,13 +13285,18 @@ END:VEVENT
 BEGIN:VEVENT
 UID:human-rights-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
+DTSTART;VALUE=DATE:20271210
+DTEND;VALUE=DATE:20271211
 SUMMARY:Human Rights Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:Human Rights Day\, observed on December 10\, encourages people 
- across the United States to pause and recognize the people and causes behi
- nd the day.\n\nhttps://todaycelebrates.com/holiday/human-rights-day/
+DESCRIPTION:Human Rights Day falls on December 10\, the anniversary of the 
+ day the United Nations General Assembly proclaimed the Universal Declarati
+ on of Human Rights in Paris in 1948. The day itself came two years later\,
+  created by a General Assembly resolution that invited every country to ma
+ rk the anniversary and to report back each year on what it had done. In th
+ e United States it carries no legal status\, though American presidents ha
+ ve proclaimed it since the year it was established.\n\nhttps://todaycelebr
+ ates.com/holiday/human-rights-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/human-rights-day/
 CATEGORIES:Community
 TRANSP:TRANSPARENT
@@ -13473,8 +13512,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ice-cream-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
+DTSTART;VALUE=DATE:20271213
+DTEND;VALUE=DATE:20271214
 SUMMARY:Ice Cream Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:Ice Cream Day is a food-focused observance celebrated across th
@@ -13899,8 +13938,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:international-anti-corruption-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
+DTSTART;VALUE=DATE:20271209
+DTEND;VALUE=DATE:20271210
 SUMMARY:International Anti-Corruption Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:International Anti-Corruption Day falls on December 9 and is on
@@ -15541,8 +15580,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:international-day-of-veterinary-medicine@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
+DTSTART;VALUE=DATE:20271209
+DTEND;VALUE=DATE:20271210
 SUMMARY:International Day of Veterinary Medicine
 RRULE:FREQ=YEARLY
 DESCRIPTION:International Day of Veterinary Medicine is a health-awareness 
@@ -16433,8 +16472,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:international-jewish-book-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
+DTSTART;VALUE=DATE:20271215
+DTEND;VALUE=DATE:20271216
 SUMMARY:International Jewish Book Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:International Jewish Book Day is a reading- and writing-focused
@@ -16612,14 +16651,19 @@ END:VEVENT
 BEGIN:VEVENT
 UID:international-mountain-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
+DTSTART;VALUE=DATE:20271211
+DTEND;VALUE=DATE:20271212
 SUMMARY:International Mountain Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:International Mountain Day is a nature-focused observance on De
- cember 11\, celebrated across the United States to draw attention to the p
- lant\, animal\, or landscape at its center.\n\nhttps://todaycelebrates.com
- /holiday/international-mountain-day/
+DESCRIPTION:International Mountain Day falls on December 11 and is a United
+  Nations observance: the General Assembly fixed the date in December 2002\
+ , and it has been marked every year since 2003. Its subject is dependence 
+ rather than scenery — mountains cover roughly 27 percent of the earth's 
+ land surface\, supply fresh water to about half of humanity\, and hold som
+ e of the most food-insecure rural populations anywhere. The Food and Agric
+ ulture Organization sets a theme each year\; for 2026 it is mountain pasto
+ ralists.\n\nhttps://todaycelebrates.com/holiday/international-mountain-day
+ /
 URL;VALUE=URI:https://todaycelebrates.com/holiday/international-mountain-da
  y/
 CATEGORIES:Nature
@@ -17170,8 +17214,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:international-sound-check-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
+DTSTART;VALUE=DATE:20271212
+DTEND;VALUE=DATE:20271213
 SUMMARY:International Sound Check Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:International Sound Check Day is a music-focused observance on 
@@ -17382,14 +17426,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:international-tea-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
+DTSTART;VALUE=DATE:20271215
+DTEND;VALUE=DATE:20271216
 SUMMARY:International Tea Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:International Tea Day is a food-focused observance celebrated a
- cross the United States on December 15\, giving fans of the dish or ingred
- ient an excuse to seek it out and share it with others.\n\nhttps://todayce
- lebrates.com/holiday/international-tea-day/
+DESCRIPTION:Two different days carry this name\, and they are not the same 
+ observance. December 15 is the older one\, kept since 2005 by tea workers'
+  unions and small growers in the countries where tea is grown. The United 
+ Nations' International Tea Day is May 21\, proclaimed in 2019 and run by t
+ he Food and Agriculture Organization. If you are looking for the official 
+ one\, it is in May.\n\nhttps://todaycelebrates.com/holiday/international-t
+ ea-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/international-tea-day/
 CATEGORIES:Food
 TRANSP:TRANSPARENT
@@ -20353,14 +20400,16 @@ END:VEVENT
 BEGIN:VEVENT
 UID:monkey-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
+DTSTART;VALUE=DATE:20271214
+DTEND;VALUE=DATE:20271215
 SUMMARY:Monkey Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:Monkey Day is a nature-focused observance on December 14\, cele
- brated across the United States to draw attention to the plant\, animal\, 
- or landscape at its center.\n\nhttps://todaycelebrates.com/holiday/monkey-
- day/
+DESCRIPTION:Monkey Day falls on December 14 and began as a joke. A Michigan
+  State University art student wrote the words on a friend's calendar in 20
+ 00\, his friends marked the date in costume\, and it stuck. Two and a half
+  decades later the day is used mostly to point attention and money at prim
+ ate sanctuaries — a borrowed purpose it wears reasonably well.\n\nhttps:
+ //todaycelebrates.com/holiday/monkey-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/monkey-day/
 CATEGORIES:Nature
 TRANSP:TRANSPARENT
@@ -20870,8 +20919,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-12-hour-fresh-breath-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
+DTSTART;VALUE=DATE:20271212
+DTEND;VALUE=DATE:20271213
 SUMMARY:National 12-hour Fresh Breath Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:National 12-hour Fresh Breath Day is a health-awareness observa
@@ -21304,14 +21353,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-ambrosia-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
+DTSTART;VALUE=DATE:20271212
+DTEND;VALUE=DATE:20271213
 SUMMARY:National Ambrosia Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:National Ambrosia Day is a food-focused observance celebrated a
- cross the United States on December 12\, giving fans of the dish or ingred
- ient an excuse to seek it out and share it with others.\n\nhttps://todayce
- lebrates.com/holiday/national-ambrosia-day/
+DESCRIPTION:National Ambrosia Day falls on December 12 and marks the fruit 
+ salad: in its plainest form\, oranges and shredded coconut with a little s
+ ugar. Who created the observance is not recorded anywhere worth citing\, a
+ nd neither\, it turns out\, is the dish's own invention. What can be docum
+ ented is the name\, which is far older than the dessert and was borrowed f
+ rom the food of the Greek gods.\n\nhttps://todaycelebrates.com/holiday/nat
+ ional-ambrosia-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-ambrosia-day/
 CATEGORIES:Food
 TRANSP:TRANSPARENT
@@ -21463,14 +21515,18 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-app-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
+DTSTART;VALUE=DATE:20271211
+DTEND;VALUE=DATE:20271212
 SUMMARY:National App Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:National App Day\, observed on December 11\, celebrates a piece
-  of technology or digital culture that's become part of everyday life acro
- ss the United States.\n\nhttps://todaycelebrates.com/holiday/national-app-
- day/
+DESCRIPTION:National App Day is marked on December 11 and has no documented
+  origin: no founder\, sponsor\, proclamation or first year appears in any 
+ primary record\, and the only pages claiming one are daily-holiday aggrega
+ tors citing each other. What it points at is far better documented than th
+ e day itself. Software you install on a phone was not a product category u
+ ntil Apple made one\, and the terms that still govern it were set out in a
+  single press release in March 2008.\n\nhttps://todaycelebrates.com/holida
+ y/national-app-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-app-day/
 CATEGORIES:Tech
 TRANSP:TRANSPARENT
@@ -22406,14 +22462,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-biscuits-and-gravy-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
+DTSTART;VALUE=DATE:20271214
+DTEND;VALUE=DATE:20271215
 SUMMARY:National Biscuits and Gravy Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:National Biscuits and Gravy Day is a food-focused observance ce
- lebrated across the United States on December 14\, giving fans of the dish
-  or ingredient an excuse to seek it out and share it with others.\n\nhttps
- ://todaycelebrates.com/holiday/national-biscuits-and-gravy-day/
+DESCRIPTION:National Biscuits and Gravy Day falls on December 14\, and no o
+ ne has established who named it or when. The dish is better documented tha
+ n the observance\, though not by much: biscuits under sausage gravy is a S
+ outhern and Appalachian breakfast whose written history is thin\, and most
+  of what circulates about its origin online traces back to sites citing on
+ e another.\n\nhttps://todaycelebrates.com/holiday/national-biscuits-and-gr
+ avy-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-biscuits-and-gra
  vy-day/
 CATEGORIES:Food
@@ -25221,15 +25280,18 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-chocolate-covered-anything-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
+DTSTART;VALUE=DATE:20271216
+DTEND;VALUE=DATE:20271217
 SUMMARY:National Chocolate Covered Anything Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:National Chocolate Covered Anything Day is a food-focused obser
- vance celebrated across the United States on December 16\, giving fans of 
- the dish or ingredient an excuse to seek it out and share it with others.\
- n\nhttps://todaycelebrates.com/holiday/national-chocolate-covered-anything
- -day/
+DESCRIPTION:National Chocolate Covered Anything Day falls on December 16\, 
+ and nothing reliable is known about where it came from. No founder\, spons
+ or\, proclamation or first observance appears in any primary record or est
+ ablished publication — only aggregator pages repeating one another. What
+  can be established is the subject rather than the celebration: how old ca
+ cao is\, and what has to be true of a coating before the law lets anyone s
+ ell it as chocolate.\n\nhttps://todaycelebrates.com/holiday/national-choco
+ late-covered-anything-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-chocolate-covere
  d-anything-day/
 CATEGORIES:Food
@@ -25800,13 +25862,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-cocoa-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
+DTSTART;VALUE=DATE:20271213
+DTEND;VALUE=DATE:20271214
 SUMMARY:National Cocoa Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:National Cocoa Day\, observed on December 13\, gives coffee lov
- ers across the United States a reason to slow down and enjoy a favorite cu
- p.\n\nhttps://todaycelebrates.com/holiday/national-cocoa-day/
+DESCRIPTION:National Cocoa Day is marked on December 13 in the United State
+ s\, and the day itself has no documented origin: no founder\, sponsor\, fi
+ rst year or official designation appears in any primary record. The drink 
+ is a different matter. Cocoa is among the oldest prepared beverages in the
+  Americas\, and the powder most people reach for is a nineteenth-century i
+ nvention with a patent behind it.\n\nhttps://todaycelebrates.com/holiday/n
+ ational-cocoa-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-cocoa-day/
 CATEGORIES:Coffee
 TRANSP:TRANSPARENT
@@ -26444,8 +26510,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-cream-cheese-frosting-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
+DTSTART;VALUE=DATE:20271213
+DTEND;VALUE=DATE:20271214
 SUMMARY:National Cream Cheese Frosting Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:National Cream Cheese Frosting Day is a food-focused observance
@@ -26688,13 +26754,14 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-cupcake-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
+DTSTART;VALUE=DATE:20271215
+DTEND;VALUE=DATE:20271216
 SUMMARY:National Cupcake Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:National Cupcake Day is a food-focused observance celebrated ac
- ross the United States on December 15\, giving fans of the dish or ingredi
- ent an excuse to seek it out and share it with others.\n\nhttps://todaycel
+DESCRIPTION:National Cupcake Day falls on December 15\, and nobody appears 
+ to have claimed it. There is no founding organization\, no proclamation an
+ d no first observance on record — which leaves the cake itself\, and tha
+ t has a documented history older than the word for it.\n\nhttps://todaycel
  ebrates.com/holiday/national-cupcake-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-cupcake-day/
 CATEGORIES:Food
@@ -27159,14 +27226,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-day-of-the-horse@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
+DTSTART;VALUE=DATE:20271213
+DTEND;VALUE=DATE:20271214
 SUMMARY:National Day of the Horse
 RRULE:FREQ=YEARLY
-DESCRIPTION:National Day of the Horse is a nature-focused observance on Dec
- ember 13\, celebrated across the United States to draw attention to the pl
- ant\, animal\, or landscape at its center.\n\nhttps://todaycelebrates.com/
- holiday/national-day-of-the-horse/
+DESCRIPTION:National Day of the Horse falls on December 13\, and unlike mos
+ t observances on this calendar it has a paper trail: the United States Sen
+ ate designated it by resolution in 2004. The designation was for that one 
+ year\, and it was the act of one chamber. What the resolution asked Americ
+ ans to be mindful of\, the horse's place in the country's economy and hist
+ ory\, is now measured in figures the resolution never cited.\n\nhttps://to
+ daycelebrates.com/holiday/national-day-of-the-horse/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-day-of-the-horse
  /
 CATEGORIES:Nature
@@ -27297,8 +27367,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-ding-a-ling-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
+DTSTART;VALUE=DATE:20271212
+DTEND;VALUE=DATE:20271213
 SUMMARY:National Ding-a-Ling Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:National Ding-a-Ling Day\, observed on December 12\, is a light
@@ -30429,14 +30499,18 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-have-a-bagel-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
+DTSTART;VALUE=DATE:20271211
+DTEND;VALUE=DATE:20271212
 SUMMARY:National Have a Bagel Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:National Have a Bagel Day is a food-focused observance celebrat
- ed across the United States on December 11\, giving fans of the dish or in
- gredient an excuse to seek it out and share it with others.\n\nhttps://tod
- aycelebrates.com/holiday/national-have-a-bagel-day/
+DESCRIPTION:National Have a Bagel Day falls on December 11\, and its own hi
+ story is a blank: no founder\, sponsor or first observance appears in any 
+ primary record\, and nothing explains a December date for a bread with no 
+ seasonal connection. The bagel's history is the opposite: well documented\
+ , and traceable through a 1610 ruling of the Jewish Council of Krakow\, a 
+ New Haven garage freezer in 1954\, and a machine leased in 1963 that turne
+ d a hand craft into a commodity.\n\nhttps://todaycelebrates.com/holiday/na
+ tional-have-a-bagel-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-have-a-bagel-day
  /
 CATEGORIES:Food
@@ -32276,13 +32350,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-lager-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
+DTSTART;VALUE=DATE:20271210
+DTEND;VALUE=DATE:20271211
 SUMMARY:National Lager Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:National Lager Day is a drinks-focused observance on December 1
- 0\, celebrated by beer and craft-brewery fans across the United States.\n\
- nhttps://todaycelebrates.com/holiday/national-lager-day/
+DESCRIPTION:National Lager Day is marked on December 10 in the United State
+ s\, and that is very nearly the whole of what can be said about the day it
+ self: no founder\, sponsor or first year appears in any primary record. Th
+ e beer has a documented history\, and most of it turns out to be about col
+ d storage — lager takes its name from the German lagern\, to store. What
+  the word actually specifies is not color or strength but yeast.\n\nhttps:
+ //todaycelebrates.com/holiday/national-lager-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-lager-day/
 CATEGORIES:Beer
 TRANSP:TRANSPARENT
@@ -32826,8 +32904,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-llama-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
+DTSTART;VALUE=DATE:20271209
+DTEND;VALUE=DATE:20271210
 SUMMARY:National Llama Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:National Llama Day is marked on December 9\, and the observance
@@ -33204,14 +33282,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-maple-syrup-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261218
+DTSTART;VALUE=DATE:20271217
+DTEND;VALUE=DATE:20271218
 SUMMARY:National Maple Syrup Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:National Maple Syrup Day is a food-focused observance celebrate
- d across the United States on December 17\, giving fans of the dish or ing
- redient an excuse to seek it out and share it with others.\n\nhttps://toda
- ycelebrates.com/holiday/national-maple-syrup-day/
+DESCRIPTION:National Maple Syrup Day falls on December 17\, months before a
+ nyone taps a tree: the sugaring season does not begin until late winter. N
+ o founder\, sponsoring organization\, or first observance can be documente
+ d for the day itself. The syrup is another matter — a North American foo
+ d with an Indigenous origin\, a federal definition\, and a grading system 
+ that was rewritten in 2015.\n\nhttps://todaycelebrates.com/holiday/nationa
+ l-maple-syrup-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-maple-syrup-day/
 CATEGORIES:Food
 TRANSP:TRANSPARENT
@@ -34817,8 +34898,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-opal-apples-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
+DTSTART;VALUE=DATE:20271209
+DTEND;VALUE=DATE:20271210
 SUMMARY:National Opal Apples Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:National Opal Apples Day is a food-focused observance celebrate
@@ -35144,8 +35225,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-pastry-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
+DTSTART;VALUE=DATE:20271209
+DTEND;VALUE=DATE:20271210
 SUMMARY:National Pastry Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:National Pastry Day is a food-focused observance celebrated acr
@@ -36243,14 +36324,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-poinsettia-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
+DTSTART;VALUE=DATE:20271212
+DTEND;VALUE=DATE:20271213
 SUMMARY:National Poinsettia Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:National Poinsettia Day is a nature-focused observance on Decem
- ber 12\, celebrated across the United States to draw attention to the plan
- t\, animal\, or landscape at its center.\n\nhttps://todaycelebrates.com/ho
- liday/national-poinsettia-day/
+DESCRIPTION:National Poinsettia Day falls on December 12\, the date Joel Ro
+ berts Poinsett died in 1851. He was the first United States minister to Me
+ xico\, and the plant carries his name because he sent it north from Mexico
+  in 1828. The day is less straightforward than a flower holiday sounds\, b
+ oth because of what the man did in office and because the official status 
+ the day is usually credited with does not quite exist.\n\nhttps://todaycel
+ ebrates.com/holiday/national-poinsettia-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-poinsettia-day/
 CATEGORIES:Nature
 TRANSP:TRANSPARENT
@@ -37486,8 +37570,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-salespersons-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
+DTSTART;VALUE=DATE:20271211
+DTEND;VALUE=DATE:20271212
 SUMMARY:National Salesperson's Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:National Salesperson's Day\, observed on December 11\, is a lig
@@ -37732,8 +37816,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-screwdriver-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
+DTSTART;VALUE=DATE:20271214
+DTEND;VALUE=DATE:20271215
 SUMMARY:National Screwdriver Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:National Screwdriver Day\, observed on December 14\, is a light
@@ -38851,8 +38935,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-stretching-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
+DTSTART;VALUE=DATE:20271211
+DTEND;VALUE=DATE:20271212
 SUMMARY:National Stretching Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:National Stretching Day is a health-awareness observance on Dec
@@ -40293,9 +40377,14 @@ DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:National Ugly Christmas Sweater Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:National Ugly Christmas Sweater Day\, observed on December 18\,
-  is a lighthearted holiday celebrated across the United States.\n\nhttps:/
- /todaycelebrates.com/holiday/national-ugly-christmas-sweater-day/
+DESCRIPTION:The ugly Christmas sweater has a traceable history\; the day na
+ med after it does not. The party that launched the fashion can be dated to
+  two friends in British Columbia in 2002\, and the garment's route into po
+ p culture runs through a sitcom\, a Chevy Chase movie and a Colin Firth re
+ indeer. The December date attached to a National Ugly Christmas Sweater Da
+ y\, by contrast\, appears only on holiday-listing sites\, with no proclama
+ tion\, sponsor or founding organization behind it.\n\nhttps://todaycelebra
+ tes.com/holiday/national-ugly-christmas-sweater-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-ugly-christmas-s
  weater-day/
 CATEGORIES:Celebration
@@ -40544,13 +40633,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-violin-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
+DTSTART;VALUE=DATE:20271213
+DTEND;VALUE=DATE:20271214
 SUMMARY:National Violin Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:National Violin Day is a music-focused observance on December 1
- 3\, celebrated by fans across the United States.\n\nhttps://todaycelebrate
- s.com/holiday/national-violin-day/
+DESCRIPTION:National Violin Day falls on December 13\, and like most single
+ -instrument observances it has no traceable origin: no founder\, sponsor o
+ r first year appears in any primary record. The instrument has no such pro
+ blem. The violin's outline\, its tuning and the workshops that fixed both 
+ are documented to within a decade or two\, and some of the most famous exa
+ mples of it sit in a federal library in Washington.\n\nhttps://todaycelebr
+ ates.com/holiday/national-violin-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-violin-day/
 CATEGORIES:Music
 TRANSP:TRANSPARENT
@@ -40991,8 +41084,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-wear-your-pearls-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
+DTSTART;VALUE=DATE:20271215
+DTEND;VALUE=DATE:20271216
 SUMMARY:National Wear Your Pearls Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:National Wear Your Pearls Day\, observed on December 15\, is a 
@@ -42263,13 +42356,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nobel-prize-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
+DTSTART;VALUE=DATE:20271210
+DTEND;VALUE=DATE:20271211
 SUMMARY:Nobel Prize Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:Nobel Prize Day\, observed on December 10\, is a lighthearted h
- oliday celebrated across the United States.\n\nhttps://todaycelebrates.com
- /holiday/nobel-prize-day/
+DESCRIPTION:Nobel Prize Day falls on December 10\, the date Alfred Nobel di
+ ed in 1896 and the date his prizes have been handed out every year since 1
+ 901. In Sweden the day is official: the government ordinance listing the c
+ ountry's public flag days names December 10 as Nobeldagen. Who attached th
+ e English name "Nobel Prize Day" to the date\, and when\, is not recorded 
+ in any primary source.\n\nhttps://todaycelebrates.com/holiday/nobel-prize-
+ day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/nobel-prize-day/
 CATEGORIES:Celebration
 TRANSP:TRANSPARENT
@@ -42328,8 +42425,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:official-lost-and-found-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
+DTSTART;VALUE=DATE:20271211
+DTEND;VALUE=DATE:20271212
 SUMMARY:Official Lost and Found Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:Official Lost and Found Day\, observed on December 11\, is a li
@@ -43134,14 +43231,18 @@ END:VEVENT
 BEGIN:VEVENT
 UID:pan-american-aviation-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261218
+DTSTART;VALUE=DATE:20271217
+DTEND;VALUE=DATE:20271218
 SUMMARY:Pan American Aviation Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:Pan American Aviation Day\, observed on December 17\, celebrate
- s a piece of technology or digital culture that's become part of everyday 
- life across the United States.\n\nhttps://todaycelebrates.com/holiday/pan-
- american-aviation-day/
+DESCRIPTION:Pan American Aviation Day shares December 17 with Wright Brothe
+ rs Day\, and for the same reason: Congress tied it to the anniversary of t
+ he first powered flight. Despite the name\, it has nothing to do with the 
+ airline — the statute's subject is aviation among the countries of the A
+ mericas\, which Congress in 1940 thought of as a way to pull the hemispher
+ e closer together. It is the quieter of the two December 17 observances by
+  a wide margin.\n\nhttps://todaycelebrates.com/holiday/pan-american-aviati
+ on-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/pan-american-aviation-day
  /
 CATEGORIES:Tech
@@ -45687,8 +45788,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:roast-chestnuts-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
+DTSTART;VALUE=DATE:20271214
+DTEND;VALUE=DATE:20271215
 SUMMARY:Roast Chestnuts Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:Roast Chestnuts Day is a food-focused observance celebrated acr
@@ -48109,8 +48210,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:stupid-toy-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
+DTSTART;VALUE=DATE:20271216
+DTEND;VALUE=DATE:20271217
 SUMMARY:Stupid Toy Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:Stupid Toy Day\, observed on December 16\, is a lighthearted\, 
@@ -52361,8 +52462,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:world-choral-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
+DTSTART;VALUE=DATE:20271213
+DTEND;VALUE=DATE:20271214
 SUMMARY:World Choral Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:World Choral Day is a music-focused observance on December 13\,
@@ -54735,8 +54836,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:world-techno-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
+DTSTART;VALUE=DATE:20271209
+DTEND;VALUE=DATE:20271210
 SUMMARY:World Techno Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:World Techno Day is a music-focused observance on December 9\, 
@@ -55104,8 +55205,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:worldwide-candle-lighting-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
+DTSTART;VALUE=DATE:20271213
+DTEND;VALUE=DATE:20271214
 SUMMARY:Worldwide Candle Lighting Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:Worldwide Candle Lighting Day\, observed on December 13\, encou
@@ -55122,14 +55223,18 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wright-brothers-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261218
+DTSTART;VALUE=DATE:20271217
+DTEND;VALUE=DATE:20271218
 SUMMARY:Wright Brothers Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:Wright Brothers Day\, observed on December 17\, celebrates a pi
- ece of technology or digital culture that's become part of everyday life a
- cross the United States.\n\nhttps://todaycelebrates.com/holiday/wright-bro
- thers-day/
+DESCRIPTION:Wright Brothers Day marks the morning of December 17\, 1903\, w
+ hen Orville and Wilbur Wright made four powered flights from the sand at K
+ ill Devil Hills\, North Carolina. Congress fixed the observance by joint r
+ esolution sixty years later\, on the anniversary itself\, and the Presiden
+ t is asked to proclaim it each year. It is not a day off: it is a day the 
+ federal government formally notices\, and the first flight it commemorates
+  lasted twelve seconds.\n\nhttps://todaycelebrates.com/holiday/wright-brot
+ hers-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/wright-brothers-day/
 CATEGORIES:Tech
 TRANSP:TRANSPARENT

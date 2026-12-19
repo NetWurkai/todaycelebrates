@@ -17,14 +17,17 @@ X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:national-ambrosia-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
+DTSTART;VALUE=DATE:20271212
+DTEND;VALUE=DATE:20271213
 SUMMARY:National Ambrosia Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:National Ambrosia Day is a food-focused observance celebrated a
- cross the United States on December 12\, giving fans of the dish or ingred
- ient an excuse to seek it out and share it with others.\n\nhttps://todayce
- lebrates.com/holiday/national-ambrosia-day/
+DESCRIPTION:National Ambrosia Day falls on December 12 and marks the fruit 
+ salad: in its plainest form\, oranges and shredded coconut with a little s
+ ugar. Who created the observance is not recorded anywhere worth citing\, a
+ nd neither\, it turns out\, is the dish's own invention. What can be docum
+ ented is the name\, which is far older than the dessert and was borrowed f
+ rom the food of the Greek gods.\n\nhttps://todaycelebrates.com/holiday/nat
+ ional-ambrosia-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-ambrosia-day/
 CATEGORIES:Food
 TRANSP:TRANSPARENT

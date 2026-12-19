@@ -13,14 +13,16 @@ X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:monkey-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
+DTSTART;VALUE=DATE:20271214
+DTEND;VALUE=DATE:20271215
 SUMMARY:Monkey Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:Monkey Day is a nature-focused observance on December 14\, cele
- brated across the United States to draw attention to the plant\, animal\, 
- or landscape at its center.\n\nhttps://todaycelebrates.com/holiday/monkey-
- day/
+DESCRIPTION:Monkey Day falls on December 14 and began as a joke. A Michigan
+  State University art student wrote the words on a friend's calendar in 20
+ 00\, his friends marked the date in costume\, and it stuck. Two and a half
+  decades later the day is used mostly to point attention and money at prim
+ ate sanctuaries — a borrowed purpose it wears reasonably well.\n\nhttps:
+ //todaycelebrates.com/holiday/monkey-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/monkey-day/
 CATEGORIES:Nature
 TRANSP:TRANSPARENT

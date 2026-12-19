@@ -17,13 +17,17 @@ X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:national-lager-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
+DTSTART;VALUE=DATE:20271210
+DTEND;VALUE=DATE:20271211
 SUMMARY:National Lager Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:National Lager Day is a drinks-focused observance on December 1
- 0\, celebrated by beer and craft-brewery fans across the United States.\n\
- nhttps://todaycelebrates.com/holiday/national-lager-day/
+DESCRIPTION:National Lager Day is marked on December 10 in the United State
+ s\, and that is very nearly the whole of what can be said about the day it
+ self: no founder\, sponsor or first year appears in any primary record. Th
+ e beer has a documented history\, and most of it turns out to be about col
+ d storage — lager takes its name from the German lagern\, to store. What
+  the word actually specifies is not color or strength but yeast.\n\nhttps:
+ //todaycelebrates.com/holiday/national-lager-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-lager-day/
 CATEGORIES:Beer
 TRANSP:TRANSPARENT

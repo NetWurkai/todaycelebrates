@@ -17,13 +17,14 @@ X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:national-cupcake-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
+DTSTART;VALUE=DATE:20271215
+DTEND;VALUE=DATE:20271216
 SUMMARY:National Cupcake Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:National Cupcake Day is a food-focused observance celebrated ac
- ross the United States on December 15\, giving fans of the dish or ingredi
- ent an excuse to seek it out and share it with others.\n\nhttps://todaycel
+DESCRIPTION:National Cupcake Day falls on December 15\, and nobody appears 
+ to have claimed it. There is no founding organization\, no proclamation an
+ d no first observance on record — which leaves the cake itself\, and tha
+ t has a documented history older than the word for it.\n\nhttps://todaycel
  ebrates.com/holiday/national-cupcake-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-cupcake-day/
 CATEGORIES:Food

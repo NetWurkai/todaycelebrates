@@ -17,14 +17,17 @@ X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:national-biscuits-and-gravy-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
+DTSTART;VALUE=DATE:20271214
+DTEND;VALUE=DATE:20271215
 SUMMARY:National Biscuits and Gravy Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:National Biscuits and Gravy Day is a food-focused observance ce
- lebrated across the United States on December 14\, giving fans of the dish
-  or ingredient an excuse to seek it out and share it with others.\n\nhttps
- ://todaycelebrates.com/holiday/national-biscuits-and-gravy-day/
+DESCRIPTION:National Biscuits and Gravy Day falls on December 14\, and no o
+ ne has established who named it or when. The dish is better documented tha
+ n the observance\, though not by much: biscuits under sausage gravy is a S
+ outhern and Appalachian breakfast whose written history is thin\, and most
+  of what circulates about its origin online traces back to sites citing on
+ e another.\n\nhttps://todaycelebrates.com/holiday/national-biscuits-and-gr
+ avy-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-biscuits-and-gra
  vy-day/
 CATEGORIES:Food
