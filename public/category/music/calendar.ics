@@ -115,9 +115,13 @@ DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Go Caroling Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:Go Caroling Day is a music-focused observance on December 20\, 
- celebrated by fans across the United States.\n\nhttps://todaycelebrates.co
- m/holiday/go-caroling-day/
+DESCRIPTION:Go Caroling Day falls on December 20 and asks for exactly what 
+ the name says. Who put it on the calendar is not recorded anywhere worth c
+ iting: the date appears only on holiday calendars\, none of which names a 
+ founder or a first year. The practice behind it\, on the other hand\, is a
+ mong the best-documented traditions in English music — and its history i
+ s considerably stranger than the Victorian card-front picture of it sugges
+ ts.\n\nhttps://todaycelebrates.com/holiday/go-caroling-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/go-caroling-day/
 CATEGORIES:Music
 TRANSP:TRANSPARENT
@@ -510,8 +514,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-emo-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
+DTSTART;VALUE=DATE:20271219
+DTEND;VALUE=DATE:20271220
 SUMMARY:National Emo Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:National Emo Day is a music-focused observance on December 19\,

@@ -11424,9 +11424,13 @@ DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Go Caroling Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:Go Caroling Day is a music-focused observance on December 20\, 
- celebrated by fans across the United States.\n\nhttps://todaycelebrates.co
- m/holiday/go-caroling-day/
+DESCRIPTION:Go Caroling Day falls on December 20 and asks for exactly what 
+ the name says. Who put it on the calendar is not recorded anywhere worth c
+ iting: the date appears only on holiday calendars\, none of which names a 
+ founder or a first year. The practice behind it\, on the other hand\, is a
+ mong the best-documented traditions in English music — and its history i
+ s considerably stranger than the Victorian card-front picture of it sugges
+ ts.\n\nhttps://todaycelebrates.com/holiday/go-caroling-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/go-caroling-day/
 CATEGORIES:Music
 TRANSP:TRANSPARENT
@@ -12635,8 +12639,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:holly-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
+DTSTART;VALUE=DATE:20271219
+DTEND;VALUE=DATE:20271220
 SUMMARY:Holly Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:Holly Day is a nature-focused observance on December 19\, celeb
@@ -16425,10 +16429,14 @@ DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:International Human Solidarity Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:International Human Solidarity Day\, observed on December 20\, 
- encourages people across the United States to pause and recognize the peop
- le and causes behind the day.\n\nhttps://todaycelebrates.com/holiday/inter
- national-human-solidarity-day/
+DESCRIPTION:International Human Solidarity Day falls on December 20\, and i
+ t is one of the few days on this calendar whose origin traces to a single 
+ document. The United Nations General Assembly proclaimed it on December 22
+ \, 2005\, during the first UN Decade for the Eradication of Poverty\, to p
+ romote solidarity as a practical basis for fighting poverty. What it lacks
+  is a central ceremony\, an annual theme\, or any official explanation for
+  the date.\n\nhttps://todaycelebrates.com/holiday/international-human-soli
+ darity-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/international-human-solid
  arity-day/
 CATEGORIES:Community
@@ -18980,8 +18988,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:look-for-an-evergreen-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
+DTSTART;VALUE=DATE:20271219
+DTEND;VALUE=DATE:20271220
 SUMMARY:Look for an Evergreen Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:Look for an Evergreen Day falls on December 19\, and like a goo
@@ -28242,8 +28250,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-emo-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
+DTSTART;VALUE=DATE:20271219
+DTEND;VALUE=DATE:20271220
 SUMMARY:National Emo Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:National Emo Day is a music-focused observance on December 19\,
@@ -30469,8 +30477,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-hard-candy-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
+DTSTART;VALUE=DATE:20271219
+DTEND;VALUE=DATE:20271220
 SUMMARY:National Hard Candy Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:National Hard Candy Day is marked on December 19\, and nothing 
@@ -37617,9 +37625,14 @@ DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:National Sangria Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:National Sangria Day is a drinks-focused observance on December
-  20\, celebrated by beer and craft-brewery fans across the United States.\
- n\nhttps://todaycelebrates.com/holiday/national-sangria-day/
+DESCRIPTION:National Sangria Day falls on December 20\, which is a strange 
+ date for a drink that belongs to summer\, and nobody can say why. No produ
+ cer\, trade body\, or government names itself as the founder\, and the dat
+ e appears only on calendar sites that cite one another. The drink itself i
+ s another matter entirely: in the European Union\, sangria is defined by l
+ aw\, down to the strength\, the permitted ingredients\, and who is allowed
+  to use the word on a label.\n\nhttps://todaycelebrates.com/holiday/nation
+ al-sangria-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-sangria-day/
 CATEGORIES:Beer
 TRANSP:TRANSPARENT
@@ -41691,27 +41704,6 @@ DESCRIPTION:National Workplace Napping Day\, observed on March 15\, encoura
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-workplace-nappin
  g-day/
 CATEGORIES:Health
-TRANSP:TRANSPARENT
-CLASS:PUBLIC
-SEQUENCE:0
-END:VEVENT
-BEGIN:VEVENT
-UID:national-wreaths-across-america-day-20261219@todaycelebrates.com
-DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
-SUMMARY:National Wreaths Across America Day
-DESCRIPTION:National Wreaths Across America Day falls on Saturday\, Decembe
- r 19\, 2026\, when volunteers lay balsam fir remembrance wreaths on vetera
- ns' graves at more than six thousand cemeteries\, monuments and memorials 
- across all fifty states and overseas. It began in 1992 with one Maine wrea
- th maker's unsold surplus and a call to Arlington National Cemetery. The d
- ate still moves\, because the organization announces it and the Senate des
- ignates it a year at a time.\n\nhttps://todaycelebrates.com/holiday/nation
- al-wreaths-across-america-day/
-URL;VALUE=URI:https://todaycelebrates.com/holiday/national-wreaths-across-a
- merica-day/
-CATEGORIES:Community
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 SEQUENCE:0
@@ -48351,21 +48343,6 @@ DESCRIPTION:Super Bowl Sunday is the day the National Football League plays
  y/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/super-bowl-sunday/
 CATEGORIES:Sports
-TRANSP:TRANSPARENT
-CLASS:PUBLIC
-SEQUENCE:0
-END:VEVENT
-BEGIN:VEVENT
-UID:super-saturday-20261219@todaycelebrates.com
-DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
-SUMMARY:Super Saturday
-DESCRIPTION:Super Saturday\, observed on December 19\, is a lighthearted ho
- liday celebrated across the United States.\n\nhttps://todaycelebrates.com/
- holiday/super-saturday/
-URL;VALUE=URI:https://todaycelebrates.com/holiday/super-saturday/
-CATEGORIES:Celebration
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 SEQUENCE:0

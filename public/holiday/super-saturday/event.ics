@@ -14,21 +14,6 @@ SOURCE;VALUE=URI:https://todaycelebrates.com/holiday/super-saturday/event.i
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:super-saturday-20261219@todaycelebrates.com
-DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
-SUMMARY:Super Saturday
-DESCRIPTION:Super Saturday\, observed on December 19\, is a lighthearted ho
- liday celebrated across the United States.\n\nhttps://todaycelebrates.com/
- holiday/super-saturday/
-URL;VALUE=URI:https://todaycelebrates.com/holiday/super-saturday/
-CATEGORIES:Celebration
-TRANSP:TRANSPARENT
-CLASS:PUBLIC
-SEQUENCE:0
-END:VEVENT
-BEGIN:VEVENT
 UID:super-saturday-20271218@todaycelebrates.com
 DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20271218

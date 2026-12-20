@@ -15,27 +15,6 @@ SOURCE;VALUE=URI:https://todaycelebrates.com/holiday/national-wreaths-acros
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:national-wreaths-across-america-day-20261219@todaycelebrates.com
-DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
-SUMMARY:National Wreaths Across America Day
-DESCRIPTION:National Wreaths Across America Day falls on Saturday\, Decembe
- r 19\, 2026\, when volunteers lay balsam fir remembrance wreaths on vetera
- ns' graves at more than six thousand cemeteries\, monuments and memorials 
- across all fifty states and overseas. It began in 1992 with one Maine wrea
- th maker's unsold surplus and a call to Arlington National Cemetery. The d
- ate still moves\, because the organization announces it and the Senate des
- ignates it a year at a time.\n\nhttps://todaycelebrates.com/holiday/nation
- al-wreaths-across-america-day/
-URL;VALUE=URI:https://todaycelebrates.com/holiday/national-wreaths-across-a
- merica-day/
-CATEGORIES:Community
-TRANSP:TRANSPARENT
-CLASS:PUBLIC
-SEQUENCE:0
-END:VEVENT
-BEGIN:VEVENT
 UID:national-wreaths-across-america-day-20271218@todaycelebrates.com
 DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20271218
