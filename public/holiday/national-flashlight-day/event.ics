@@ -21,10 +21,13 @@ DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:National Flashlight Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:National Flashlight Day\, observed on December 21\, celebrates 
- a piece of technology or digital culture that's become part of everyday li
- fe across the United States.\n\nhttps://todaycelebrates.com/holiday/nation
- al-flashlight-day/
+DESCRIPTION:National Flashlight Day falls on December 21\, the shortest day
+  of the year in the Northern Hemisphere\, which looks like a reason until 
+ you go looking for one. No founder\, sponsor or first observance is on rec
+ ord\, and nothing states why the date was chosen. The flashlight itself is
+  documented to the day: a patent granted January 10\, 1899\, for a device 
+ whose name was originally an honest description of how briefly it worked.\
+ n\nhttps://todaycelebrates.com/holiday/national-flashlight-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-flashlight-day/
 CATEGORIES:Tech
 TRANSP:TRANSPARENT

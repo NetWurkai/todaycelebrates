@@ -4155,8 +4155,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:international-human-solidarity-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
+DTSTART;VALUE=DATE:20271220
+DTEND;VALUE=DATE:20271221
 SUMMARY:International Human Solidarity Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:International Human Solidarity Day falls on December 20\, and i
