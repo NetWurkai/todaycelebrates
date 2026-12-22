@@ -51,9 +51,14 @@ DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:Abilities Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:Abilities Day\, observed on December 22\, encourages people acr
- oss the United States to pause and recognize the people and causes behind 
- the day.\n\nhttps://todaycelebrates.com/holiday/abilities-day/
+DESCRIPTION:Abilities Day is observed on December 22 and asks people to not
+ ice what someone with a disability can do rather than what they cannot. Wh
+ o started it\, and why December 22\, could not be established for this pag
+ e: no organization claims the day\, no proclamation establishes it\, and t
+ he only news report about it cites no source. What follows is the part tha
+ t can be sourced — the law\, the numbers\, and the language — set besi
+ de a plain account of the part that cannot.\n\nhttps://todaycelebrates.com
+ /holiday/abilities-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/abilities-day/
 CATEGORIES:Community
 TRANSP:TRANSPARENT
@@ -6542,8 +6547,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:crossword-puzzle-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261222
+DTSTART;VALUE=DATE:20271221
+DTEND;VALUE=DATE:20271222
 SUMMARY:Crossword Puzzle Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:Crossword Puzzle Day is a reading- and writing-focused observan
@@ -9527,25 +9532,6 @@ DESCRIPTION:First Contact Day\, observed on April 5\, is a lighthearted hol
  oliday/first-contact-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/first-contact-day/
 CATEGORIES:Celebration
-TRANSP:TRANSPARENT
-CLASS:PUBLIC
-SEQUENCE:0
-END:VEVENT
-BEGIN:VEVENT
-UID:first-day-of-winter-20261221@todaycelebrates.com
-DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261222
-SUMMARY:First Day of Winter
-DESCRIPTION:The first day of winter is not an observance anyone founded. It
-  is a moment that can be timed to the minute: in 2026 the December solstic
- e falls on December 21 at 20:50 Universal Time\, which is 3:50 p.m. Easter
- n Standard Time\, when the sun stands farthest south of the equator and th
- e Northern Hemisphere gets its shortest day. It is also the version of win
- ter that weather forecasters do not use\, having started counting three we
- eks earlier.\n\nhttps://todaycelebrates.com/holiday/first-day-of-winter/
-URL;VALUE=URI:https://todaycelebrates.com/holiday/first-day-of-winter/
-CATEGORIES:Nature
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 SEQUENCE:0
@@ -13395,8 +13381,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:humbug-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261222
+DTSTART;VALUE=DATE:20271221
+DTEND;VALUE=DATE:20271222
 SUMMARY:Humbug Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:Humbug Day\, observed on December 21\, is a lighthearted holida
@@ -26261,10 +26247,15 @@ DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:National Cookie Exchange Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:National Cookie Exchange Day is a food-focused observance celeb
- rated across the United States on December 22\, giving fans of the dish or
-  ingredient an excuse to seek it out and share it with others.\n\nhttps://
- todaycelebrates.com/holiday/national-cookie-exchange-day/
+DESCRIPTION:National Cookie Exchange Day falls on December 22 and marks a s
+ pecific piece of American holiday logistics: the party where each guest ba
+ kes one kind of cookie in quantity\, brings the lot\, and goes home with a
+ n assortment. The observance itself has no traceable founder. The practice
+  it names does have a documented history\, and it is not a commercial one 
+ — it belongs to the women's clubs\, church aid societies and home demons
+ tration clubs whose doings filled the social columns of small-town newspap
+ ers in the 1950s.\n\nhttps://todaycelebrates.com/holiday/national-cookie-e
+ xchange-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-cookie-exchange-
  day/
 CATEGORIES:Food
@@ -26987,10 +26978,14 @@ DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:National Date Nut Bread Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:National Date Nut Bread Day is a food-focused observance celebr
- ated across the United States on December 22\, giving fans of the dish or 
- ingredient an excuse to seek it out and share it with others.\n\nhttps://t
- odaycelebrates.com/holiday/national-date-nut-bread-day/
+DESCRIPTION:National Date Nut Bread Day falls on December 22 and belongs to
+  a dense\, dark loaf of chopped dates and walnuts\, leavened without yeast
+  and usually sliced thin. The observance has no traceable founder and no s
+ ponsor. Its main ingredient does have a documented and genuinely odd Ameri
+ can history: dates are not native to North America\, and the industry that
+  supplies them was assembled on purpose\, by federal plant collectors who 
+ shipped living palms home from Algeria and Iraq.\n\nhttps://todaycelebrate
+ s.com/holiday/national-date-nut-bread-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-date-nut-bread-d
  ay/
 CATEGORIES:Food
@@ -28853,8 +28848,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-flashlight-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261222
+DTSTART;VALUE=DATE:20271221
+DTEND;VALUE=DATE:20271222
 SUMMARY:National Flashlight Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:National Flashlight Day falls on December 21\, the shortest day
@@ -30412,8 +30407,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-hamburger-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261222
+DTSTART;VALUE=DATE:20271221
+DTEND;VALUE=DATE:20271222
 SUMMARY:National Hamburger Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:National Hamburger Day sits on December 21 on holiday calendars
@@ -30853,8 +30848,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-homeless-persons-memorial-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261222
+DTSTART;VALUE=DATE:20271221
+DTEND;VALUE=DATE:20271222
 SUMMARY:National Homeless Persons' Memorial Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:National Homeless Persons' Memorial Day\, observed on December 
@@ -55542,21 +55537,6 @@ DESCRIPTION:Yom Kippur\, the Day of Atonement\, falls on the tenth day of T
  pur/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/yom-kippur/
 CATEGORIES:Community
-TRANSP:TRANSPARENT
-CLASS:PUBLIC
-SEQUENCE:0
-END:VEVENT
-BEGIN:VEVENT
-UID:yule-20261221@todaycelebrates.com
-DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261222
-SUMMARY:Yule
-DESCRIPTION:Yule\, observed on December 21\, is a lighthearted holiday cele
- brated across the United States.\n\nhttps://todaycelebrates.com/holiday/yu
- le/
-URL;VALUE=URI:https://todaycelebrates.com/holiday/yule/
-CATEGORIES:Celebration
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 SEQUENCE:0

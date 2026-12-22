@@ -662,25 +662,6 @@ CLASS:PUBLIC
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
-UID:first-day-of-winter-20261221@todaycelebrates.com
-DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261222
-SUMMARY:First Day of Winter
-DESCRIPTION:The first day of winter is not an observance anyone founded. It
-  is a moment that can be timed to the minute: in 2026 the December solstic
- e falls on December 21 at 20:50 Universal Time\, which is 3:50 p.m. Easter
- n Standard Time\, when the sun stands farthest south of the equator and th
- e Northern Hemisphere gets its shortest day. It is also the version of win
- ter that weather forecasters do not use\, having started counting three we
- eks earlier.\n\nhttps://todaycelebrates.com/holiday/first-day-of-winter/
-URL;VALUE=URI:https://todaycelebrates.com/holiday/first-day-of-winter/
-CATEGORIES:Nature
-TRANSP:TRANSPARENT
-CLASS:PUBLIC
-SEQUENCE:0
-END:VEVENT
-BEGIN:VEVENT
 UID:first-day-of-winter-20271221@todaycelebrates.com
 DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20271221

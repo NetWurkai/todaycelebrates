@@ -11,21 +11,6 @@ SOURCE;VALUE=URI:https://todaycelebrates.com/holiday/yule/event.ics
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:yule-20261221@todaycelebrates.com
-DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261222
-SUMMARY:Yule
-DESCRIPTION:Yule\, observed on December 21\, is a lighthearted holiday cele
- brated across the United States.\n\nhttps://todaycelebrates.com/holiday/yu
- le/
-URL;VALUE=URI:https://todaycelebrates.com/holiday/yule/
-CATEGORIES:Celebration
-TRANSP:TRANSPARENT
-CLASS:PUBLIC
-SEQUENCE:0
-END:VEVENT
-BEGIN:VEVENT
 UID:yule-20271221@todaycelebrates.com
 DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20271221
