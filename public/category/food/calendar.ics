@@ -3533,8 +3533,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-cookie-exchange-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261222
-DTEND;VALUE=DATE:20261223
+DTSTART;VALUE=DATE:20271222
+DTEND;VALUE=DATE:20271223
 SUMMARY:National Cookie Exchange Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:National Cookie Exchange Day falls on December 22 and marks a s
@@ -3961,8 +3961,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-date-nut-bread-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261222
-DTEND;VALUE=DATE:20261223
+DTSTART;VALUE=DATE:20271222
+DTEND;VALUE=DATE:20271223
 SUMMARY:National Date Nut Bread Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:National Date Nut Bread Day falls on December 22 and belongs to
@@ -7495,10 +7495,12 @@ DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:National Pfeffernusse Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:National Pfeffernusse Day is a food-focused observance celebrat
- ed across the United States on December 23\, giving fans of the dish or in
- gredient an excuse to seek it out and share it with others.\n\nhttps://tod
- aycelebrates.com/holiday/national-pfeffernusse-day/
+DESCRIPTION:National Pfeffernusse Day falls on December 23\, and nobody can
+  say who started it or why that date. The cookie is far better documented 
+ than its holiday: a small\, hard\, iced spice cookie from the German ginge
+ rbread family\, carried to the American plains by Mennonite families who r
+ eached Kansas in the 1870s\, and still baked there by the handful every De
+ cember.\n\nhttps://todaycelebrates.com/holiday/national-pfeffernusse-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-pfeffernusse-day
  /
 CATEGORIES:Food
