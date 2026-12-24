@@ -9407,10 +9407,14 @@ DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:Feast of the Seven Fishes
 RRULE:FREQ=YEARLY
-DESCRIPTION:Feast of the Seven Fishes is a food-focused observance celebrat
- ed across the United States on December 24\, giving fans of the dish or in
- gredient an excuse to seek it out and share it with others.\n\nhttps://tod
- aycelebrates.com/holiday/feast-of-the-seven-fishes/
+DESCRIPTION:The Feast of the Seven Fishes is the Christmas Eve seafood dinn
+ er kept by many Italian American families\, and it is more American than i
+ ts name suggests. In Italy the night is la vigilia\, the vigil\, and a fis
+ h supper on it is a southern custom rather than a national one\; the Engli
+ sh name and the count of seven took shape among immigrant families in the 
+ United States. Why seven\, and who first said so\, nobody has been able to
+  document.\n\nhttps://todaycelebrates.com/holiday/feast-of-the-seven-fishe
+ s/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/feast-of-the-seven-fishes
  /
 CATEGORIES:Food
@@ -9439,8 +9443,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:festivus@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261223
-DTEND;VALUE=DATE:20261224
+DTSTART;VALUE=DATE:20271223
+DTEND;VALUE=DATE:20271224
 SUMMARY:Festivus
 RRULE:FREQ=YEARLY
 DESCRIPTION:Festivus falls on December 23\, and it has two documented origi
@@ -13369,8 +13373,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:humanlight@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261223
-DTEND;VALUE=DATE:20261224
+DTSTART;VALUE=DATE:20271223
+DTEND;VALUE=DATE:20271224
 SUMMARY:HumanLight
 RRULE:FREQ=YEARLY
 DESCRIPTION:HumanLight\, observed on December 23\, is a lighthearted holida
@@ -18674,9 +18678,13 @@ DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:Last-Minute Shopper's Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:Last-Minute Shopper's Day\, observed on December 24\, is a ligh
- thearted holiday celebrated across the United States.\n\nhttps://todaycele
- brates.com/holiday/last-minute-shoppers-day/
+DESCRIPTION:Last-Minute Shopper's Day has no founder\, no sponsor and no pr
+ oclamation that can be found\, so this page does not offer one. What Decem
+ ber 24 is\, in documented terms\, is the closing day of a shopping season 
+ that the Census Bureau\, the Postal Service and the retail industry all me
+ asure closely - and the day on which every postal deadline for Christmas d
+ elivery has already passed.\n\nhttps://todaycelebrates.com/holiday/last-mi
+ nute-shoppers-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/last-minute-shoppers-day/
 CATEGORIES:Celebration
 TRANSP:TRANSPARENT
@@ -21967,8 +21975,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-bake-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261223
-DTEND;VALUE=DATE:20261224
+DTSTART;VALUE=DATE:20271223
+DTEND;VALUE=DATE:20271224
 SUMMARY:National Bake Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:National Bake Day is a food-focused observance celebrated acros
@@ -25631,8 +25639,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-christmas-movie-marathon-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261223
-DTEND;VALUE=DATE:20261224
+DTSTART;VALUE=DATE:20271223
+DTEND;VALUE=DATE:20271224
 SUMMARY:National Christmas Movie Marathon Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:National Christmas Movie Marathon Day falls on December 23\, an
@@ -28178,10 +28186,13 @@ DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:National Eggnog Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:National Eggnog Day is a food-focused observance celebrated acr
- oss the United States on December 24\, giving fans of the dish or ingredie
- nt an excuse to seek it out and share it with others.\n\nhttps://todaycele
- brates.com/holiday/national-eggnog-day/
+DESCRIPTION:National Eggnog Day falls on December 24\, and the date is the 
+ only part of it anyone can document: no founder\, sponsor\, proclamation o
+ r first year can be traced for the observance. The drink is another matter
+ . Eggnog has a line back to the medieval posset\, a long career as hospita
+ l medicine\, a federal recipe of its own in the Code of Federal Regulation
+ s\, and one genuine riot.\n\nhttps://todaycelebrates.com/holiday/national-
+ eggnog-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-eggnog-day/
 CATEGORIES:Food
 TRANSP:TRANSPARENT
@@ -36005,8 +36016,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-pfeffernusse-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261223
-DTEND;VALUE=DATE:20261224
+DTSTART;VALUE=DATE:20271223
+DTEND;VALUE=DATE:20271224
 SUMMARY:National Pfeffernusse Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:National Pfeffernusse Day falls on December 23\, and nobody can

@@ -426,10 +426,14 @@ DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:Feast of the Seven Fishes
 RRULE:FREQ=YEARLY
-DESCRIPTION:Feast of the Seven Fishes is a food-focused observance celebrat
- ed across the United States on December 24\, giving fans of the dish or in
- gredient an excuse to seek it out and share it with others.\n\nhttps://tod
- aycelebrates.com/holiday/feast-of-the-seven-fishes/
+DESCRIPTION:The Feast of the Seven Fishes is the Christmas Eve seafood dinn
+ er kept by many Italian American families\, and it is more American than i
+ ts name suggests. In Italy the night is la vigilia\, the vigil\, and a fis
+ h supper on it is a southern custom rather than a national one\; the Engli
+ sh name and the count of seven took shape among immigrant families in the 
+ United States. Why seven\, and who first said so\, nobody has been able to
+  document.\n\nhttps://todaycelebrates.com/holiday/feast-of-the-seven-fishe
+ s/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/feast-of-the-seven-fishes
  /
 CATEGORIES:Food
@@ -1412,8 +1416,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-bake-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261223
-DTEND;VALUE=DATE:20261224
+DTSTART;VALUE=DATE:20271223
+DTEND;VALUE=DATE:20271224
 SUMMARY:National Bake Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:National Bake Day is a food-focused observance celebrated acros
@@ -4506,10 +4510,13 @@ DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:National Eggnog Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:National Eggnog Day is a food-focused observance celebrated acr
- oss the United States on December 24\, giving fans of the dish or ingredie
- nt an excuse to seek it out and share it with others.\n\nhttps://todaycele
- brates.com/holiday/national-eggnog-day/
+DESCRIPTION:National Eggnog Day falls on December 24\, and the date is the 
+ only part of it anyone can document: no founder\, sponsor\, proclamation o
+ r first year can be traced for the observance. The drink is another matter
+ . Eggnog has a line back to the medieval posset\, a long career as hospita
+ l medicine\, a federal recipe of its own in the Code of Federal Regulation
+ s\, and one genuine riot.\n\nhttps://todaycelebrates.com/holiday/national-
+ eggnog-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-eggnog-day/
 CATEGORIES:Food
 TRANSP:TRANSPARENT
@@ -7491,8 +7498,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-pfeffernusse-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261223
-DTEND;VALUE=DATE:20261224
+DTSTART;VALUE=DATE:20271223
+DTEND;VALUE=DATE:20271224
 SUMMARY:National Pfeffernusse Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:National Pfeffernusse Day falls on December 23\, and nobody can
