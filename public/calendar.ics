@@ -3916,9 +3916,13 @@ DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Boxing Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:Boxing Day\, observed on December 26\, is a lighthearted holida
- y celebrated across the United States.\n\nhttps://todaycelebrates.com/holi
- day/boxing-day/
+DESCRIPTION:Boxing Day falls on December 26 and is a statutory holiday acro
+ ss much of the Commonwealth\, though the statutes that create it almost ne
+ ver use the name. Where the box came from is genuinely disputed: reputable
+  accounts offer several explanations and settle on none. What is documente
+ d is the legal record\, which runs from an Act of Parliament dated May 187
+ 1 to a royal proclamation signed in July 2025 moving this year's holiday t
+ o Monday\, December 28.\n\nhttps://todaycelebrates.com/holiday/boxing-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/boxing-day/
 CATEGORIES:Celebration
 TRANSP:TRANSPARENT
@@ -5610,8 +5614,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:christmas-eve@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261224
-DTEND;VALUE=DATE:20261225
+DTSTART;VALUE=DATE:20271224
+DTEND;VALUE=DATE:20271225
 SUMMARY:Christmas Eve
 RRULE:FREQ=YEARLY
 DESCRIPTION:Christmas Eve is December 24\, and in much of the English-speak
@@ -9403,8 +9407,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:feast-of-the-seven-fishes@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261224
-DTEND;VALUE=DATE:20261225
+DTSTART;VALUE=DATE:20271224
+DTEND;VALUE=DATE:20271225
 SUMMARY:Feast of the Seven Fishes
 RRULE:FREQ=YEARLY
 DESCRIPTION:The Feast of the Seven Fishes is the Christmas Eve seafood dinn
@@ -18674,8 +18678,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:last-minute-shoppers-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261224
-DTEND;VALUE=DATE:20261225
+DTSTART;VALUE=DATE:20271224
+DTEND;VALUE=DATE:20271225
 SUMMARY:Last-Minute Shopper's Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:Last-Minute Shopper's Day has no founder\, no sponsor and no pr
@@ -28182,8 +28186,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-eggnog-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261224
-DTEND;VALUE=DATE:20261225
+DTSTART;VALUE=DATE:20271224
+DTEND;VALUE=DATE:20271225
 SUMMARY:National Eggnog Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:National Eggnog Day falls on December 24\, and the date is the 
@@ -32298,9 +32302,14 @@ DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:National Kiss the Cook Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:National Kiss the Cook Day\, observed on December 25\, is a lig
- hthearted holiday celebrated across the United States.\n\nhttps://todaycel
- ebrates.com/holiday/national-kiss-the-cook-day/
+DESCRIPTION:National Kiss the Cook Day shares December 25 with Christmas\, 
+ and the date is about the only thing anyone can establish about it. No org
+ anization claims the day\, nothing explains why it sits on the busiest hom
+ e-cooking day of the American year\, and the phrase printed on the apron h
+ as no traceable origin either. What can be documented is the cooking itsel
+ f: who in American households actually does it\, and the federal apparatus
+  built around the people who do.\n\nhttps://todaycelebrates.com/holiday/na
+ tional-kiss-the-cook-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-kiss-the-cook-da
  y/
 CATEGORIES:Celebration
@@ -37242,8 +37251,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-regifting-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261224
-DTEND;VALUE=DATE:20261225
+DTSTART;VALUE=DATE:20271224
+DTEND;VALUE=DATE:20271225
 SUMMARY:National Regifting Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:National Regifting Day\, observed on December 24\, is a lighthe
@@ -42419,9 +42428,13 @@ DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:No L Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:No L Day\, observed on December 25\, is a lighthearted holiday 
- celebrated across the United States.\n\nhttps://todaycelebrates.com/holida
- y/no-l-day/
+DESCRIPTION:No L Day falls on December 25 and exists entirely for the pun: 
+ take the L out of Noel and what is left is No L. Who first made that joke 
+ into an observance is recorded nowhere. The word it plays on\, though\, ha
+ s a well documented history\, running from a Latin adjective about birth t
+ o a collection of Cornish carols printed in the 1820s - where the carol ev
+ eryone reaches for on this date still had its L.\n\nhttps://todaycelebrate
+ s.com/holiday/no-l-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/no-l-day/
 CATEGORIES:Celebration
 TRANSP:TRANSPARENT
