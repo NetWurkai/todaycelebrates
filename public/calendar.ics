@@ -5593,8 +5593,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:christmas-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261225
-DTEND;VALUE=DATE:20261226
+DTSTART;VALUE=DATE:20271225
+DTEND;VALUE=DATE:20271226
 SUMMARY:Christmas Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:Christmas Day falls on December 25 and is at once a Christian f
@@ -23794,10 +23794,15 @@ DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:National Candy Cane Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:National Candy Cane Day is a food-focused observance celebrated
-  across the United States on December 26\, giving fans of the dish or ingr
- edient an excuse to seek it out and share it with others.\n\nhttps://today
- celebrates.com/holiday/national-candy-cane-day/
+DESCRIPTION:National Candy Cane Day falls on December 26\, by which point t
+ he candy's working season is already over. No founder\, sponsor\, proclama
+ tion or first year for the observance appears in any primary or reputable 
+ record\, and the reason for the date is not settled either - a 2023 piece 
+ in The Takeout looked for one and found no agreed explanation for why the 
+ day follows Christmas rather than leading up to it. The candy is better do
+ cumented than its holiday\, and the part of its history that can be proved
+  comes down to a Georgia factory and a priest's patent.\n\nhttps://todayce
+ lebrates.com/holiday/national-candy-cane-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-candy-cane-day/
 CATEGORIES:Food
 TRANSP:TRANSPARENT
@@ -32298,8 +32303,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-kiss-the-cook-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261225
-DTEND;VALUE=DATE:20261226
+DTSTART;VALUE=DATE:20271225
+DTEND;VALUE=DATE:20271226
 SUMMARY:National Kiss the Cook Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:National Kiss the Cook Day shares December 25 with Christmas\, 
@@ -40020,10 +40025,13 @@ DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:National Thank You Note Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:National Thank You Note Day\, observed on December 26\, encoura
- ges people across the United States to pause and recognize the people and 
- causes behind the day.\n\nhttps://todaycelebrates.com/holiday/national-tha
- nk-you-note-day/
+DESCRIPTION:National Thank You Note Day falls on December 26\, placed for t
+ he morning after the presents are opened. No founder\, sponsor\, proclamat
+ ion or first year for it could be traced to any primary or reputable sourc
+ e\, so this page offers none. What is documented is the etiquette the note
+  descends from\, the steep decline of the mail that used to carry it\, and
+  a study explaining why so few people write one.\n\nhttps://todaycelebrate
+ s.com/holiday/national-thank-you-note-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-thank-you-note-d
  ay/
 CATEGORIES:Community
@@ -41271,9 +41279,13 @@ DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:National Whiner's Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:National Whiner's Day\, observed on December 26\, is a lighthea
- rted holiday celebrated across the United States.\n\nhttps://todaycelebrat
- es.com/holiday/national-whiners-day/
+DESCRIPTION:National Whiner's Day falls on December 26 and has no verifiabl
+ e origin at all. A founder's name and the year 1986 circulate widely\, but
+  only on holiday-listing sites\, blogs and station posts\, with no primary
+  record\, news report or organizational page behind either\, so this page 
+ does not assert them. What can be sourced is the research on complaining -
+  including the finding that venting anger reliably makes it worse.\n\nhttp
+ s://todaycelebrates.com/holiday/national-whiners-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-whiners-day/
 CATEGORIES:Celebration
 TRANSP:TRANSPARENT
@@ -42424,8 +42436,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:no-l-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261225
-DTEND;VALUE=DATE:20261226
+DTSTART;VALUE=DATE:20271225
+DTEND;VALUE=DATE:20271226
 SUMMARY:No L Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:No L Day falls on December 25 and exists entirely for the pun: 
