@@ -3912,8 +3912,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:boxing-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261226
-DTEND;VALUE=DATE:20261227
+DTSTART;VALUE=DATE:20271226
+DTEND;VALUE=DATE:20271227
 SUMMARY:Boxing Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:Boxing Day falls on December 26 and is a statutory holiday acro
@@ -19305,9 +19305,13 @@ DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:Make Cut Out Snowflakes Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:Make Cut Out Snowflakes Day\, observed on December 27\, is a li
- ghthearted\, family-friendly day celebrated across the United States.\n\nh
- ttps://todaycelebrates.com/holiday/make-cut-out-snowflakes-day/
+DESCRIPTION:Make Cut Out Snowflakes Day falls on December 27 and asks for n
+ othing but scissors\, paper and a fold. No founder\, sponsor or first year
+  for the day appears in any source this site will cite\, and the craft's o
+ wn history is no better documented. The physics behind the fold\, though\,
+  is exact\, and it settles a question most people get wrong with the first
+  cut: the number is six.\n\nhttps://todaycelebrates.com/holiday/make-cut-o
+ ut-snowflakes-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/make-cut-out-snowflakes-d
  ay/
 CATEGORIES:Kids & Family
@@ -23790,8 +23794,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-candy-cane-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261226
-DTEND;VALUE=DATE:20261227
+DTSTART;VALUE=DATE:20271226
+DTEND;VALUE=DATE:20271227
 SUMMARY:National Candy Cane Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:National Candy Cane Day falls on December 26\, by which point t
@@ -29384,10 +29388,13 @@ DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:National Fruitcake Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:National Fruitcake Day is a food-focused observance celebrated 
- across the United States on December 27\, giving fans of the dish or ingre
- dient an excuse to seek it out and share it with others.\n\nhttps://todayc
- elebrates.com/holiday/national-fruitcake-day/
+DESCRIPTION:National Fruitcake Day falls on December 27\, two days after th
+ e cake it honors has finished its annual circuit of American mantelpieces.
+  No founder\, sponsor\, proclamation or first year for the day turns up in
+  any source this site will cite\, so this page offers none. What is docume
+ nted is the cake itself\, including the two small Southern towns that have
+  been mailing their recipes since 1896 and 1910.\n\nhttps://todaycelebrate
+ s.com/holiday/national-fruitcake-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-fruitcake-day/
 CATEGORIES:Food
 TRANSP:TRANSPARENT
@@ -40021,8 +40028,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-thank-you-note-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261226
-DTEND;VALUE=DATE:20261227
+DTSTART;VALUE=DATE:20271226
+DTEND;VALUE=DATE:20271227
 SUMMARY:National Thank You Note Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:National Thank You Note Day falls on December 26\, placed for t
@@ -41275,8 +41282,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-whiners-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261226
-DTEND;VALUE=DATE:20261227
+DTSTART;VALUE=DATE:20271226
+DTEND;VALUE=DATE:20271227
 SUMMARY:National Whiner's Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:National Whiner's Day falls on December 26 and has no verifiabl
@@ -51623,10 +51630,14 @@ DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:Visit the Zoo Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:Visit the Zoo Day is a nature-focused observance on December 27
- \, celebrated across the United States to draw attention to the plant\, an
- imal\, or landscape at its center.\n\nhttps://todaycelebrates.com/holiday/
- visit-the-zoo-day/
+DESCRIPTION:Visit the Zoo Day falls on December 27\, which across most of t
+ he United States means a cold-weather visit\, and cold weather changes whi
+ ch animals you will actually see. No founder\, sponsor\, proclamation or f
+ irst year for the day appears in any source this site will cite\, so this 
+ page offers none. What is documented is the institution: America's first z
+ oo was chartered in 1859\, and the century that followed was spent rebuild
+ ing the zoo around the animal instead of the cage.\n\nhttps://todaycelebra
+ tes.com/holiday/visit-the-zoo-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/visit-the-zoo-day/
 CATEGORIES:Nature
 TRANSP:TRANSPARENT
