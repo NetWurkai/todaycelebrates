@@ -2980,10 +2980,14 @@ DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:National Chocolate Candy Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:National Chocolate Candy Day is a food-focused observance celeb
- rated across the United States on December 28\, giving fans of the dish or
-  ingredient an excuse to seek it out and share it with others.\n\nhttps://
- todaycelebrates.com/holiday/national-chocolate-candy-day/
+DESCRIPTION:National Chocolate Candy Day falls on December 28\, and no conf
+ ectioner\, trade body or government agency designates it\; the date is car
+ ried by listing sites alone. The business the name points at is documented
+  closely\, much of it by the company's own archivists: an American caramel
+  maker worked out how to mass-produce milk chocolate from fresh milk\, pri
+ ced it at a nickel\, and four decades later was pressing four-ounce Army r
+ ation bars into their molds by hand.\n\nhttps://todaycelebrates.com/holida
+ y/national-chocolate-candy-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-chocolate-candy-
  day/
 CATEGORIES:Food
@@ -5018,8 +5022,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-fruitcake-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261227
-DTEND;VALUE=DATE:20261228
+DTSTART;VALUE=DATE:20271227
+DTEND;VALUE=DATE:20271228
 SUMMARY:National Fruitcake Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:National Fruitcake Day falls on December 27\, two days after th
