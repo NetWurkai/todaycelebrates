@@ -4689,8 +4689,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:call-a-friend-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261228
-DTEND;VALUE=DATE:20261229
+DTSTART;VALUE=DATE:20271228
+DTEND;VALUE=DATE:20271229
 SUMMARY:Call a Friend Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:Call a Friend Day\, observed on December 28\, encourages people
@@ -12684,8 +12684,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:holy-innocents-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261228
-DTEND;VALUE=DATE:20261229
+DTSTART;VALUE=DATE:20271228
+DTEND;VALUE=DATE:20271229
 SUMMARY:Holy Innocents' Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:Holy Innocents' Day falls on December 28\, inside the octave of
@@ -23944,8 +23944,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-card-playing-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261228
-DTEND;VALUE=DATE:20261229
+DTSTART;VALUE=DATE:20271228
+DTEND;VALUE=DATE:20271229
 SUMMARY:National Card Playing Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:National Card Playing Day is marked on December 28\, and nothin
@@ -25251,8 +25251,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-chocolate-candy-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261228
-DTEND;VALUE=DATE:20261229
+DTSTART;VALUE=DATE:20271228
+DTEND;VALUE=DATE:20271229
 SUMMARY:National Chocolate Candy Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:National Chocolate Candy Day falls on December 28\, and no conf
@@ -27848,8 +27848,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-download-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261228
-DTEND;VALUE=DATE:20261229
+DTSTART;VALUE=DATE:20271228
+DTEND;VALUE=DATE:20271229
 SUMMARY:National Download Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:National Download Day\, observed on December 28\, celebrates a 
@@ -35808,10 +35808,13 @@ DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:National Pepper Pot Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:National Pepper Pot Day is a food-focused observance celebrated
-  across the United States on December 29\, giving fans of the dish or ingr
- edient an excuse to seek it out and share it with others.\n\nhttps://today
- celebrates.com/holiday/national-pepper-pot-day/
+DESCRIPTION:National Pepper Pot Day falls on December 29 and marks a dish w
+ ith a documented past and a holiday with none. Philadelphia pepper pot is 
+ a thick\, heavily peppered tripe soup that reached the city from the Carib
+ bean in the mid-eighteenth century and was sold in markets and on street c
+ orners\, largely by Black women\, through much of the nineteenth. The obse
+ rvance itself has no founder\, sponsor\, or first year on record.\n\nhttps
+ ://todaycelebrates.com/holiday/national-pepper-pot-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-pepper-pot-day/
 CATEGORIES:Food
 TRANSP:TRANSPARENT
@@ -44506,8 +44509,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:pledge-of-allegiance-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261228
-DTEND;VALUE=DATE:20261229
+DTSTART;VALUE=DATE:20271228
+DTEND;VALUE=DATE:20271229
 SUMMARY:Pledge of Allegiance Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:Pledge of Allegiance Day\, observed on December 28\, is a light
@@ -48047,9 +48050,12 @@ DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Still Need to Do Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:Still Need to Do Day\, observed on December 29\, is a lighthear
- ted holiday celebrated across the United States.\n\nhttps://todaycelebrate
- s.com/holiday/still-need-to-do-day/
+DESCRIPTION:Still Need to Do Day falls on December 29\, two days before the
+  year's deadlines land\, and nothing documented sits behind it. No founder
+ \, sponsor\, or first year appears in any primary or reputable record\, on
+ ly aggregator listings copying one another. What is documented is the subj
+ ect: what an unfinished task does to attention\, and what stops it.\n\nhtt
+ ps://todaycelebrates.com/holiday/still-need-to-do-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/still-need-to-do-day/
 CATEGORIES:Celebration
 TRANSP:TRANSPARENT
@@ -50443,9 +50449,12 @@ DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Tick Tock Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:Tick Tock Day\, observed on December 29\, is a lighthearted hol
- iday celebrated across the United States.\n\nhttps://todaycelebrates.com/h
- oliday/tick-tock-day/
+DESCRIPTION:Tick Tock Day falls on December 29 and is one of the rare inven
+ ted holidays with a named owner. Thomas and Ruth Roy of Lebanon County\, P
+ ennsylvania\, list it on their own Wellcat Holidays page among dozens of o
+ bservances they created and claim copyright in\, and their entry for it is
+  three lines long. What no source gives is the year they invented it.\n\nh
+ ttps://todaycelebrates.com/holiday/tick-tock-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/tick-tock-day/
 CATEGORIES:Celebration
 TRANSP:TRANSPARENT
