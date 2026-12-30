@@ -2413,10 +2413,12 @@ DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Bacon Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:Bacon Day is a food-focused observance celebrated across the Un
- ited States on December 30\, giving fans of the dish or ingredient an excu
- se to seek it out and share it with others.\n\nhttps://todaycelebrates.com
- /holiday/bacon-day/
+DESCRIPTION:Bacon Day falls on December 30\, and no one can say who put it 
+ there. No founder\, sponsor\, proclamation or first year survives in any r
+ eliable record\, and the phrase has never appeared in a federal document o
+ f any kind. What can be sourced is the law\, because bacon is one of the m
+ ost tightly regulated words in the American meat case.\n\nhttps://todaycel
+ ebrates.com/holiday/bacon-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/bacon-day/
 CATEGORIES:Food
 TRANSP:TRANSPARENT
@@ -9055,9 +9057,14 @@ DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Falling Needles Family Fest Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:Falling Needles Family Fest Day\, observed on December 30\, is 
- a lighthearted holiday celebrated across the United States.\n\nhttps://tod
- aycelebrates.com/holiday/falling-needles-family-fest-day/
+DESCRIPTION:Falling Needles Family Fest Day falls on December 30 and is one
+  of the rare invented holidays whose author is known\, living and happy to
+  say so. Thomas and Ruth Roy of Lebanon County\, Pennsylvania created it a
+ nd copyright it\, and the instruction is to gather the family around a Chr
+ istmas tree nobody has watered since before Christmas and watch the needle
+ s come down. The joke rests on something real\, and rarer than holiday-saf
+ ety copy suggests.\n\nhttps://todaycelebrates.com/holiday/falling-needles-
+ family-fest-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/falling-needles-family-fe
  st-day/
 CATEGORIES:Celebration
@@ -22432,10 +22439,13 @@ DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:National Bicarbonate of Soda Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:National Bicarbonate of Soda Day is a food-focused observance c
- elebrated across the United States on December 30\, giving fans of the dis
- h or ingredient an excuse to seek it out and share it with others.\n\nhttp
- s://todaycelebrates.com/holiday/national-bicarbonate-of-soda-day/
+DESCRIPTION:National Bicarbonate of Soda Day is marked on December 30\, and
+  nothing on record says why: no founder\, sponsor or first year turns up i
+ n the Federal Register\, the Library of Congress catalog\, the newspaper a
+ rchives or the holiday registries that publish their own authorship. The c
+ ompound is far better documented than its holiday\, and that is what this 
+ page is about.\n\nhttps://todaycelebrates.com/holiday/national-bicarbonate
+ -of-soda-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-bicarbonate-of-s
  oda-day/
 CATEGORIES:Food
@@ -35804,8 +35814,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-pepper-pot-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261229
-DTEND;VALUE=DATE:20261230
+DTSTART;VALUE=DATE:20271229
+DTEND;VALUE=DATE:20271230
 SUMMARY:National Pepper Pot Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:National Pepper Pot Day falls on December 29 and marks a dish w
@@ -48046,8 +48056,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:still-need-to-do-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261229
-DTEND;VALUE=DATE:20261230
+DTSTART;VALUE=DATE:20271229
+DTEND;VALUE=DATE:20271230
 SUMMARY:Still Need to Do Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:Still Need to Do Day falls on December 29\, two days before the
@@ -50445,8 +50455,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tick-tock-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261229
-DTEND;VALUE=DATE:20261230
+DTSTART;VALUE=DATE:20271229
+DTEND;VALUE=DATE:20271230
 SUMMARY:Tick Tock Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:Tick Tock Day falls on December 29 and is one of the rare inven
