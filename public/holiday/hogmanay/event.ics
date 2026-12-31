@@ -17,9 +17,13 @@ DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Hogmanay
 RRULE:FREQ=YEARLY
-DESCRIPTION:Hogmanay\, observed on December 31\, is a lighthearted holiday 
- celebrated across the United States.\n\nhttps://todaycelebrates.com/holida
- y/hogmanay/
+DESCRIPTION:Hogmanay is the Scottish name for December 31 and for the celeb
+ ration that runs into January 1 and 2. It is larger in Scotland than Chris
+ tmas for a reason that is documented rather than folkloric: the Parliament
+  of Scotland made keeping Yule illegal in 1640\, and Christmas Day did not
+  become a public holiday there until 1958. The word's own origin\, by cont
+ rast\, has never been settled.\n\nhttps://todaycelebrates.com/holiday/hogm
+ anay/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/hogmanay/
 CATEGORIES:Celebration
 TRANSP:TRANSPARENT

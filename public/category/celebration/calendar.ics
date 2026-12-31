@@ -3496,8 +3496,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:falling-needles-family-fest-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261230
-DTEND;VALUE=DATE:20261231
+DTSTART;VALUE=DATE:20271230
+DTEND;VALUE=DATE:20271231
 SUMMARY:Falling Needles Family Fest Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:Falling Needles Family Fest Day falls on December 30 and is one
@@ -4886,9 +4886,13 @@ DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Hogmanay
 RRULE:FREQ=YEARLY
-DESCRIPTION:Hogmanay\, observed on December 31\, is a lighthearted holiday 
- celebrated across the United States.\n\nhttps://todaycelebrates.com/holida
- y/hogmanay/
+DESCRIPTION:Hogmanay is the Scottish name for December 31 and for the celeb
+ ration that runs into January 1 and 2. It is larger in Scotland than Chris
+ tmas for a reason that is documented rather than folkloric: the Parliament
+  of Scotland made keeping Yule illegal in 1640\, and Christmas Day did not
+  become a public holiday there until 1958. The word's own origin\, by cont
+ rast\, has never been settled.\n\nhttps://todaycelebrates.com/holiday/hogm
+ anay/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/hogmanay/
 CATEGORIES:Celebration
 TRANSP:TRANSPARENT
@@ -16999,8 +17003,13 @@ DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:World Peace Meditation Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:World Peace Meditation Day\, observed on December 31\, is a lig
- hthearted holiday celebrated across the United States.\n\nhttps://todaycel
+DESCRIPTION:World Peace Meditation Day falls on December 31 and\, unusually
+  for a day of this kind\, has a traceable origin — just not under this n
+ ame. The Quartus Foundation\, founded in 1981 by John Randolph Price and J
+ an Price\, set the observance at noon Greenwich Mean Time on December 31\,
+  1986\, and called it World Healing Day\, the World Instant of Cooperation
+  and World Peace Day. No source consulted for this page\, the founders' ow
+ n included\, uses the name World Peace Meditation Day.\n\nhttps://todaycel
  ebrates.com/holiday/world-peace-meditation-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/world-peace-meditation-da
  y/
