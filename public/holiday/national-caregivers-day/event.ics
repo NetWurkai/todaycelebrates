@@ -158,4 +158,20 @@ TRANSP:TRANSPARENT
 CLASS:PUBLIC
 SEQUENCE:0
 END:VEVENT
+BEGIN:VEVENT
+UID:national-caregivers-day-20360215@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20360215
+DTEND;VALUE=DATE:20360216
+SUMMARY:National Caregivers Day
+DESCRIPTION:National Caregivers Day\, observed on February 19\, encourages 
+ people across the United States to pause and recognize the people and caus
+ es behind the day.\n\nhttps://todaycelebrates.com/holiday/national-caregiv
+ ers-day/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/national-caregivers-day/
+CATEGORIES:Community
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
 END:VCALENDAR

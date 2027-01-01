@@ -145,4 +145,19 @@ TRANSP:TRANSPARENT
 CLASS:PUBLIC
 SEQUENCE:0
 END:VEVENT
+BEGIN:VEVENT
+UID:tu-bishvat-20360213@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20360213
+DTEND;VALUE=DATE:20360214
+SUMMARY:Tu BiShvat
+DESCRIPTION:Tu BiShvat\, observed on January 23\, encourages people across 
+ the United States to pause and recognize the people and causes behind the 
+ day.\n\nhttps://todaycelebrates.com/holiday/tu-bishvat/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/tu-bishvat/
+CATEGORIES:Community
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
 END:VCALENDAR

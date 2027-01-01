@@ -158,4 +158,20 @@ TRANSP:TRANSPARENT
 CLASS:PUBLIC
 SEQUENCE:0
 END:VEVENT
+BEGIN:VEVENT
+UID:the-first-day-of-summer-20360620@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20360620
+DTEND;VALUE=DATE:20360621
+SUMMARY:The First Day of Summer
+DESCRIPTION:The First Day of Summer is a nature-focused observance on June 
+ 21\, celebrated across the United States to draw attention to the plant\, 
+ animal\, or landscape at its center.\n\nhttps://todaycelebrates.com/holida
+ y/the-first-day-of-summer/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/the-first-day-of-summer/
+CATEGORIES:Nature
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
 END:VCALENDAR

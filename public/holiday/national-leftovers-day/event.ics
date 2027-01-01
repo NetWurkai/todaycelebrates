@@ -158,4 +158,20 @@ TRANSP:TRANSPARENT
 CLASS:PUBLIC
 SEQUENCE:0
 END:VEVENT
+BEGIN:VEVENT
+UID:national-leftovers-day-20361128@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20361128
+DTEND;VALUE=DATE:20361129
+SUMMARY:National Leftovers Day
+DESCRIPTION:National Leftovers Day is a food-focused observance celebrated 
+ across the United States on November 27\, giving fans of the dish or ingre
+ dient an excuse to seek it out and share it with others.\n\nhttps://todayc
+ elebrates.com/holiday/national-leftovers-day/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/national-leftovers-day/
+CATEGORIES:Food
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
 END:VCALENDAR

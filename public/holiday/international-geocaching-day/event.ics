@@ -167,4 +167,21 @@ TRANSP:TRANSPARENT
 CLASS:PUBLIC
 SEQUENCE:0
 END:VEVENT
+BEGIN:VEVENT
+UID:international-geocaching-day-20360816@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20360816
+DTEND;VALUE=DATE:20360817
+SUMMARY:International Geocaching Day
+DESCRIPTION:International Geocaching Day is a nature-focused observance on 
+ August 21\, celebrated across the United States to draw attention to the p
+ lant\, animal\, or landscape at its center.\n\nhttps://todaycelebrates.com
+ /holiday/international-geocaching-day/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/international-geocaching-
+ day/
+CATEGORIES:Nature
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
 END:VCALENDAR

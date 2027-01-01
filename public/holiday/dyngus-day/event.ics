@@ -145,4 +145,19 @@ TRANSP:TRANSPARENT
 CLASS:PUBLIC
 SEQUENCE:0
 END:VEVENT
+BEGIN:VEVENT
+UID:dyngus-day-20360414@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20360414
+DTEND;VALUE=DATE:20360415
+SUMMARY:Dyngus Day
+DESCRIPTION:Dyngus Day\, observed on March 29\, is a lighthearted holiday c
+ elebrated across the United States.\n\nhttps://todaycelebrates.com/holiday
+ /dyngus-day/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/dyngus-day/
+CATEGORIES:Celebration
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
 END:VCALENDAR

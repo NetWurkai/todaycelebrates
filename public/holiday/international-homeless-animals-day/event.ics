@@ -167,4 +167,21 @@ TRANSP:TRANSPARENT
 CLASS:PUBLIC
 SEQUENCE:0
 END:VEVENT
+BEGIN:VEVENT
+UID:international-homeless-animals-day-20360816@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20360816
+DTEND;VALUE=DATE:20360817
+SUMMARY:International Homeless Animals' Day
+DESCRIPTION:International Homeless Animals' Day is a nature-focused observa
+ nce on August 21\, celebrated across the United States to draw attention t
+ o the plant\, animal\, or landscape at its center.\n\nhttps://todaycelebra
+ tes.com/holiday/international-homeless-animals-day/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/international-homeless-an
+ imals-day/
+CATEGORIES:Nature
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
 END:VCALENDAR

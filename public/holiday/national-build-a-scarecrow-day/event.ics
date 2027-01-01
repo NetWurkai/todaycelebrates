@@ -158,4 +158,20 @@ TRANSP:TRANSPARENT
 CLASS:PUBLIC
 SEQUENCE:0
 END:VEVENT
+BEGIN:VEVENT
+UID:national-build-a-scarecrow-day-20360706@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20360706
+DTEND;VALUE=DATE:20360707
+SUMMARY:National Build a Scarecrow Day
+DESCRIPTION:National Build a Scarecrow Day\, observed on July 4\, is a ligh
+ thearted holiday celebrated across the United States.\n\nhttps://todaycele
+ brates.com/holiday/national-build-a-scarecrow-day/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/national-build-a-scarecro
+ w-day/
+CATEGORIES:Celebration
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
 END:VCALENDAR

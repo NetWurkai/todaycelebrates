@@ -167,4 +167,21 @@ TRANSP:TRANSPARENT
 CLASS:PUBLIC
 SEQUENCE:0
 END:VEVENT
+BEGIN:VEVENT
+UID:hospital-admitting-clerks-day-20360404@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20360404
+DTEND;VALUE=DATE:20360405
+SUMMARY:Hospital Admitting Clerks Day
+DESCRIPTION:Hospital Admitting Clerks Day\, observed on April 2\, encourage
+ s people across the United States to pause and recognize the people and ca
+ uses behind the day.\n\nhttps://todaycelebrates.com/holiday/hospital-admit
+ ting-clerks-day/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/hospital-admitting-clerks
+ -day/
+CATEGORIES:Community
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
 END:VCALENDAR

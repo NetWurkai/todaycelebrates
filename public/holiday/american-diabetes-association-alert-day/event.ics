@@ -167,4 +167,21 @@ TRANSP:TRANSPARENT
 CLASS:PUBLIC
 SEQUENCE:0
 END:VEVENT
+BEGIN:VEVENT
+UID:american-diabetes-association-alert-day-20360325@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20360325
+DTEND;VALUE=DATE:20360326
+SUMMARY:American Diabetes Association Alert Day
+DESCRIPTION:American Diabetes Association Alert Day\, observed on March 23\
+ , encourages people across the United States to focus on health and wellbe
+ ing.\n\nhttps://todaycelebrates.com/holiday/american-diabetes-association-
+ alert-day/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/american-diabetes-associa
+ tion-alert-day/
+CATEGORIES:Health
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
 END:VCALENDAR

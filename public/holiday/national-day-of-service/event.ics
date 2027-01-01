@@ -158,4 +158,20 @@ TRANSP:TRANSPARENT
 CLASS:PUBLIC
 SEQUENCE:0
 END:VEVENT
+BEGIN:VEVENT
+UID:national-day-of-service-20360121@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20360121
+DTEND;VALUE=DATE:20360122
+SUMMARY:National Day of Service
+DESCRIPTION:National Day of Service\, observed on January 18\, encourages p
+ eople across the United States to pause and recognize the people and cause
+ s behind the day.\n\nhttps://todaycelebrates.com/holiday/national-day-of-s
+ ervice/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/national-day-of-service/
+CATEGORIES:Community
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
 END:VCALENDAR

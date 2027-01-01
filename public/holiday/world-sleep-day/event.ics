@@ -148,4 +148,19 @@ TRANSP:TRANSPARENT
 CLASS:PUBLIC
 SEQUENCE:0
 END:VEVENT
+BEGIN:VEVENT
+UID:world-sleep-day-20360314@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20360314
+DTEND;VALUE=DATE:20360315
+SUMMARY:World Sleep Day
+DESCRIPTION:World Sleep Day\, observed on March 19\, encourages people acro
+ ss the United States to focus on health and wellbeing.\n\nhttps://todaycel
+ ebrates.com/holiday/world-sleep-day/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/world-sleep-day/
+CATEGORIES:Health
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
 END:VCALENDAR

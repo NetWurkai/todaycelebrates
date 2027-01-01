@@ -167,4 +167,21 @@ TRANSP:TRANSPARENT
 CLASS:PUBLIC
 SEQUENCE:0
 END:VEVENT
+BEGIN:VEVENT
+UID:national-blood-donor-month-20360101@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20360101
+DTEND;VALUE=DATE:20360201
+SUMMARY:National Blood Donor Month
+DESCRIPTION:January is National Blood Donor Month. President Richard Nixon 
+ proclaimed the first one\, for January 1970\, on December 31\, 1969\, to p
+ ay tribute to voluntary blood donors and encourage new donors to join.\n\n
+ https://todaycelebrates.com/holiday/national-blood-donor-month/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/national-blood-donor-mont
+ h/
+CATEGORIES:Health
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
 END:VCALENDAR

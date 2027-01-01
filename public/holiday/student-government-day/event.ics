@@ -149,4 +149,19 @@ TRANSP:TRANSPARENT
 CLASS:PUBLIC
 SEQUENCE:0
 END:VEVENT
+BEGIN:VEVENT
+UID:student-government-day-20360404@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20360404
+DTEND;VALUE=DATE:20360405
+SUMMARY:Student Government Day
+DESCRIPTION:Student Government Day\, observed on April 2\, is a lighthearte
+ d\, family-friendly day celebrated across the United States.\n\nhttps://to
+ daycelebrates.com/holiday/student-government-day/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/student-government-day/
+CATEGORIES:Kids & Family
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
 END:VCALENDAR

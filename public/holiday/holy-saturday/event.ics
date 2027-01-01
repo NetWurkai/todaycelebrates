@@ -148,4 +148,19 @@ TRANSP:TRANSPARENT
 CLASS:PUBLIC
 SEQUENCE:0
 END:VEVENT
+BEGIN:VEVENT
+UID:holy-saturday-20360412@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20360412
+DTEND;VALUE=DATE:20360413
+SUMMARY:Holy Saturday
+DESCRIPTION:Holy Saturday\, observed on March 27\, encourages people across
+  the United States to pause and recognize the people and causes behind the
+  day.\n\nhttps://todaycelebrates.com/holiday/holy-saturday/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/holy-saturday/
+CATEGORIES:Community
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
 END:VCALENDAR

@@ -203,4 +203,25 @@ TRANSP:TRANSPARENT
 CLASS:PUBLIC
 SEQUENCE:0
 END:VEVENT
+BEGIN:VEVENT
+UID:national-teacher-appreciation-day-20360506@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20360506
+DTEND;VALUE=DATE:20360507
+SUMMARY:National Teacher Appreciation Day
+DESCRIPTION:National Teacher Appreciation Day falls on the Tuesday of the f
+ irst full week of May\, in the middle of National Teacher Appreciation Wee
+ k. It reached that spot in the calendar only in 1985\, after four decades 
+ of false starts\, two single-year acts of Congress\, and a stretch in Marc
+ h that almost nobody remembers. The National Education Association\, which
+  sets the date\, opens its own account of the day by conceding that the or
+ igins are murky.\n\nhttps://todaycelebrates.com/holiday/national-teacher-a
+ ppreciation-day/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/national-teacher-apprecia
+ tion-day/
+CATEGORIES:Kids & Family
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
 END:VCALENDAR

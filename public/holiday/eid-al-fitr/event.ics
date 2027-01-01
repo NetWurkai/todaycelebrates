@@ -147,4 +147,19 @@ TRANSP:TRANSPARENT
 CLASS:PUBLIC
 SEQUENCE:0
 END:VEVENT
+BEGIN:VEVENT
+UID:eid-al-fitr-20361119@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20361119
+DTEND;VALUE=DATE:20361120
+SUMMARY:Eid al-Fitr
+DESCRIPTION:Eid al-Fitr\, observed on March 10\, encourages people across t
+ he United States to pause and recognize the people and causes behind the d
+ ay.\n\nhttps://todaycelebrates.com/holiday/eid-al-fitr/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/eid-al-fitr/
+CATEGORIES:Community
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
 END:VCALENDAR

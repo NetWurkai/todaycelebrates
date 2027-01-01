@@ -167,4 +167,21 @@ TRANSP:TRANSPARENT
 CLASS:PUBLIC
 SEQUENCE:0
 END:VEVENT
+BEGIN:VEVENT
+UID:canadian-thanksgiving-day-20361013@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20361013
+DTEND;VALUE=DATE:20361014
+SUMMARY:Canadian Thanksgiving Day
+DESCRIPTION:Canadian Thanksgiving falls on the second Monday of October\, e
+ arlier than its U.S. counterpart\, and is traditionally a time for family 
+ gatherings and a harvest meal.\n\nhttps://todaycelebrates.com/holiday/cana
+ dian-thanksgiving-day/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/canadian-thanksgiving-day
+ /
+CATEGORIES:Celebration
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
 END:VCALENDAR

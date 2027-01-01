@@ -185,4 +185,23 @@ TRANSP:TRANSPARENT
 CLASS:PUBLIC
 SEQUENCE:0
 END:VEVENT
+BEGIN:VEVENT
+UID:oktoberfest-starts-in-germany-20360920@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20360920
+DTEND;VALUE=DATE:20360921
+SUMMARY:Oktoberfest (starts in Germany)
+DESCRIPTION:Oktoberfest begins in September\, which is the first thing wort
+ h knowing about it. The festival opens on the Theresienwiese in Munich on 
+ the first Saturday after September 15 and runs to the first Sunday in Octo
+ ber — a window the city moved earlier in 1872 to catch better weather. T
+ he name stayed where the calendar used to be.\n\nhttps://todaycelebrates.c
+ om/holiday/oktoberfest-starts-in-germany/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/oktoberfest-starts-in-ger
+ many/
+CATEGORIES:Celebration
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
 END:VCALENDAR

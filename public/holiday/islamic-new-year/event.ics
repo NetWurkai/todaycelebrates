@@ -149,4 +149,19 @@ TRANSP:TRANSPARENT
 CLASS:PUBLIC
 SEQUENCE:0
 END:VEVENT
+BEGIN:VEVENT
+UID:islamic-new-year-20360228@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20360228
+DTEND;VALUE=DATE:20360229
+SUMMARY:Islamic New Year
+DESCRIPTION:Islamic New Year\, observed on June 6\, encourages people acros
+ s the United States to pause and recognize the people and causes behind th
+ e day.\n\nhttps://todaycelebrates.com/holiday/islamic-new-year/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/islamic-new-year/
+CATEGORIES:Community
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
 END:VCALENDAR

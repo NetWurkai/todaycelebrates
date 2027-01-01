@@ -167,4 +167,21 @@ TRANSP:TRANSPARENT
 CLASS:PUBLIC
 SEQUENCE:0
 END:VEVENT
+BEGIN:VEVENT
+UID:education-and-sharing-day-20360408@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20360408
+DTEND;VALUE=DATE:20360409
+SUMMARY:Education and Sharing Day
+DESCRIPTION:Education and Sharing Day\, observed on April 18\, encourages p
+ eople across the United States to pause and recognize the people and cause
+ s behind the day.\n\nhttps://todaycelebrates.com/holiday/education-and-sha
+ ring-day/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/education-and-sharing-day
+ /
+CATEGORIES:Community
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
 END:VCALENDAR

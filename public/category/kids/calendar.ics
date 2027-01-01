@@ -157,6 +157,22 @@ CLASS:PUBLIC
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
+UID:absolutely-incredible-kid-day-20360320@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20360320
+DTEND;VALUE=DATE:20360321
+SUMMARY:Absolutely Incredible Kid Day
+DESCRIPTION:Absolutely Incredible Kid Day\, observed on March 18\, is a lig
+ hthearted\, family-friendly day celebrated across the United States.\n\nht
+ tps://todaycelebrates.com/holiday/absolutely-incredible-kid-day/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/absolutely-incredible-kid
+ -day/
+CATEGORIES:Kids & Family
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
 UID:americas-kids-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20270627
@@ -1623,6 +1639,27 @@ CLASS:PUBLIC
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
+UID:national-grandparents-day-20360907@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20360907
+DTEND;VALUE=DATE:20360908
+SUMMARY:National Grandparents Day
+DESCRIPTION:National Grandparents Day falls on the first Sunday in Septembe
+ r after Labor Day\, which makes it one of the few American observances who
+ se date is set by statute rather than by custom. It exists because of a de
+ cade-long campaign by Marian McQuade\, a West Virginia woman with 15 child
+ ren and 43 grandchildren who thought the country's oldest generation was b
+ eing left alone. The usual version of the story credits a single 1978 sign
+ ature\; the paper trail is two steps\, a year apart.\n\nhttps://todayceleb
+ rates.com/holiday/national-grandparents-day/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/national-grandparents-day
+ /
+CATEGORIES:Kids & Family
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
 UID:national-kids-and-pets-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20270426
@@ -2280,6 +2317,27 @@ CLASS:PUBLIC
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
+UID:national-teacher-appreciation-day-20360506@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20360506
+DTEND;VALUE=DATE:20360507
+SUMMARY:National Teacher Appreciation Day
+DESCRIPTION:National Teacher Appreciation Day falls on the Tuesday of the f
+ irst full week of May\, in the middle of National Teacher Appreciation Wee
+ k. It reached that spot in the calendar only in 1985\, after four decades 
+ of false starts\, two single-year acts of Congress\, and a stretch in Marc
+ h that almost nobody remembers. The National Education Association\, which
+  sets the date\, opens its own account of the day by conceding that the or
+ igins are murky.\n\nhttps://todaycelebrates.com/holiday/national-teacher-a
+ ppreciation-day/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/national-teacher-apprecia
+ tion-day/
+CATEGORIES:Kids & Family
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
 UID:national-teacher-appreciation-week-20270503@todaycelebrates.com
 DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20270503
@@ -2436,6 +2494,25 @@ UID:national-teacher-appreciation-week-20350507@todaycelebrates.com
 DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20350507
 DTEND;VALUE=DATE:20350508
+SUMMARY:National Teacher Appreciation Week
+DESCRIPTION:National Teacher Appreciation Week runs Monday through Friday o
+ f the first full week of May\, with National Teacher Appreciation Day on t
+ he Tuesday. The National Education Association established the week in 198
+ 5\, in the same decision that moved the single day out of March. The date 
+ on this page is the Monday the week opens.\n\nhttps://todaycelebrates.com/
+ holiday/national-teacher-appreciation-week/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/national-teacher-apprecia
+ tion-week/
+CATEGORIES:Kids & Family
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:national-teacher-appreciation-week-20360505@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20360505
+DTEND;VALUE=DATE:20360506
 SUMMARY:National Teacher Appreciation Week
 DESCRIPTION:National Teacher Appreciation Week runs Monday through Friday o
  f the first full week of May\, with National Teacher Appreciation Day on t
@@ -2991,6 +3068,21 @@ UID:student-government-day-20350406@todaycelebrates.com
 DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20350406
 DTEND;VALUE=DATE:20350407
+SUMMARY:Student Government Day
+DESCRIPTION:Student Government Day\, observed on April 2\, is a lighthearte
+ d\, family-friendly day celebrated across the United States.\n\nhttps://to
+ daycelebrates.com/holiday/student-government-day/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/student-government-day/
+CATEGORIES:Kids & Family
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:student-government-day-20360404@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20360404
+DTEND;VALUE=DATE:20360405
 SUMMARY:Student Government Day
 DESCRIPTION:Student Government Day\, observed on April 2\, is a lighthearte
  d\, family-friendly day celebrated across the United States.\n\nhttps://to

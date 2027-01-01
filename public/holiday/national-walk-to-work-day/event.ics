@@ -158,4 +158,20 @@ TRANSP:TRANSPARENT
 CLASS:PUBLIC
 SEQUENCE:0
 END:VEVENT
+BEGIN:VEVENT
+UID:national-walk-to-work-day-20360404@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20360404
+DTEND;VALUE=DATE:20360405
+SUMMARY:National Walk to Work Day
+DESCRIPTION:National Walk to Work Day\, observed on April 2\, encourages pe
+ ople across the United States to focus on health and wellbeing.\n\nhttps:/
+ /todaycelebrates.com/holiday/national-walk-to-work-day/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/national-walk-to-work-day
+ /
+CATEGORIES:Health
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
 END:VCALENDAR

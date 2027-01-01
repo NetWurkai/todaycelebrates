@@ -148,4 +148,19 @@ TRANSP:TRANSPARENT
 CLASS:PUBLIC
 SEQUENCE:0
 END:VEVENT
+BEGIN:VEVENT
+UID:maundy-thursday-20360410@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20360410
+DTEND;VALUE=DATE:20360411
+SUMMARY:Maundy Thursday
+DESCRIPTION:Maundy Thursday\, observed on March 25\, encourages people acro
+ ss the United States to pause and recognize the people and causes behind t
+ he day.\n\nhttps://todaycelebrates.com/holiday/maundy-thursday/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/maundy-thursday/
+CATEGORIES:Community
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
 END:VCALENDAR

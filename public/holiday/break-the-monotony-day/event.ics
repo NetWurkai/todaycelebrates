@@ -149,4 +149,19 @@ TRANSP:TRANSPARENT
 CLASS:PUBLIC
 SEQUENCE:0
 END:VEVENT
+BEGIN:VEVENT
+UID:break-the-monotony-day-20360816@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20360816
+DTEND;VALUE=DATE:20360817
+SUMMARY:Break The Monotony Day
+DESCRIPTION:Break The Monotony Day\, observed on August 21\, is a lighthear
+ ted holiday celebrated across the United States.\n\nhttps://todaycelebrate
+ s.com/holiday/break-the-monotony-day/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/break-the-monotony-day/
+CATEGORIES:Celebration
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
 END:VCALENDAR

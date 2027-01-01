@@ -260,6 +260,26 @@ CLASS:PUBLIC
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
+UID:autumnal-equinox-20360922@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20360922
+DTEND;VALUE=DATE:20360923
+SUMMARY:Autumnal Equinox
+DESCRIPTION:The autumnal equinox is a moment rather than a day: the instant
+  the center of the Sun crosses the plane of Earth's equator heading south\
+ , which begins astronomical autumn in the Northern Hemisphere and spring s
+ outh of the equator. The U.S. Naval Observatory puts the 2026 equinox at S
+ eptember 23 at 00:05 Universal Time\, which is the evening of September 22
+  across the United States. Its name promises equal day and night\, and tha
+ t is the one thing it does not quite deliver.\n\nhttps://todaycelebrates.c
+ om/holiday/autumnal-equinox/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/autumnal-equinox/
+CATEGORIES:Nature
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
 UID:barn-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20270711
@@ -610,6 +630,22 @@ CLASS:PUBLIC
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
+UID:earth-hour-20360329@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20360329
+DTEND;VALUE=DATE:20360330
+SUMMARY:Earth Hour
+DESCRIPTION:Earth Hour is a nature-focused observance on March 27\, celebra
+ ted across the United States to draw attention to the plant\, animal\, or 
+ landscape at its center.\n\nhttps://todaycelebrates.com/holiday/earth-hour
+ /
+URL;VALUE=URI:https://todaycelebrates.com/holiday/earth-hour/
+CATEGORIES:Nature
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
 UID:earths-rotation-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20270108
@@ -818,6 +854,25 @@ UID:first-day-of-winter-20351221@todaycelebrates.com
 DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20351221
 DTEND;VALUE=DATE:20351222
+SUMMARY:First Day of Winter
+DESCRIPTION:The first day of winter is not an observance anyone founded. It
+  is a moment that can be timed to the minute: in 2026 the December solstic
+ e falls on December 21 at 20:50 Universal Time\, which is 3:50 p.m. Easter
+ n Standard Time\, when the sun stands farthest south of the equator and th
+ e Northern Hemisphere gets its shortest day. It is also the version of win
+ ter that weather forecasters do not use\, having started counting three we
+ eks earlier.\n\nhttps://todaycelebrates.com/holiday/first-day-of-winter/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/first-day-of-winter/
+CATEGORIES:Nature
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:first-day-of-winter-20361221@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20361221
+DTEND;VALUE=DATE:20361222
 SUMMARY:First Day of Winter
 DESCRIPTION:The first day of winter is not an observance anyone founded. It
   is a moment that can be timed to the minute: in 2026 the December solstic
@@ -1302,6 +1357,23 @@ CLASS:PUBLIC
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
+UID:international-geocaching-day-20360816@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20360816
+DTEND;VALUE=DATE:20360817
+SUMMARY:International Geocaching Day
+DESCRIPTION:International Geocaching Day is a nature-focused observance on 
+ August 21\, celebrated across the United States to draw attention to the p
+ lant\, animal\, or landscape at its center.\n\nhttps://todaycelebrates.com
+ /holiday/international-geocaching-day/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/international-geocaching-
+ day/
+CATEGORIES:Nature
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
 UID:international-homeless-animals-day-20270821@todaycelebrates.com
 DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20270821
@@ -1442,6 +1514,23 @@ UID:international-homeless-animals-day-20350818@todaycelebrates.com
 DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20350818
 DTEND;VALUE=DATE:20350819
+SUMMARY:International Homeless Animals' Day
+DESCRIPTION:International Homeless Animals' Day is a nature-focused observa
+ nce on August 21\, celebrated across the United States to draw attention t
+ o the plant\, animal\, or landscape at its center.\n\nhttps://todaycelebra
+ tes.com/holiday/international-homeless-animals-day/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/international-homeless-an
+ imals-day/
+CATEGORIES:Nature
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:international-homeless-animals-day-20360816@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20360816
+DTEND;VALUE=DATE:20360817
 SUMMARY:International Homeless Animals' Day
 DESCRIPTION:International Homeless Animals' Day is a nature-focused observa
  nce on August 21\, celebrated across the United States to draw attention t
@@ -2913,6 +3002,22 @@ UID:the-first-day-of-summer-20350621@todaycelebrates.com
 DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20350621
 DTEND;VALUE=DATE:20350622
+SUMMARY:The First Day of Summer
+DESCRIPTION:The First Day of Summer is a nature-focused observance on June 
+ 21\, celebrated across the United States to draw attention to the plant\, 
+ animal\, or landscape at its center.\n\nhttps://todaycelebrates.com/holida
+ y/the-first-day-of-summer/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/the-first-day-of-summer/
+CATEGORIES:Nature
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:the-first-day-of-summer-20360620@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20360620
+DTEND;VALUE=DATE:20360621
 SUMMARY:The First Day of Summer
 DESCRIPTION:The First Day of Summer is a nature-focused observance on June 
  21\, celebrated across the United States to draw attention to the plant\, 

@@ -145,4 +145,19 @@ TRANSP:TRANSPARENT
 CLASS:PUBLIC
 SEQUENCE:0
 END:VEVENT
+BEGIN:VEVENT
+UID:naw-ruz-20360320@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20360320
+DTEND;VALUE=DATE:20360321
+SUMMARY:Naw-Ruz
+DESCRIPTION:Naw-Ruz\, observed on March 21\, encourages people across the U
+ nited States to pause and recognize the people and causes behind the day.\
+ n\nhttps://todaycelebrates.com/holiday/naw-ruz/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/naw-ruz/
+CATEGORIES:Community
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
 END:VCALENDAR

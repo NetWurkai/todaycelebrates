@@ -167,4 +167,21 @@ TRANSP:TRANSPARENT
 CLASS:PUBLIC
 SEQUENCE:0
 END:VEVENT
+BEGIN:VEVENT
+UID:black-history-month-20360201@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20360201
+DTEND;VALUE=DATE:20360301
+SUMMARY:Black History Month
+DESCRIPTION:February is Black History Month. It grew out of Negro History W
+ eek\, which Carter G. Woodson and the Association for the Study of Negro L
+ ife and History announced in 1925 and first held in February 1926\, and be
+ came a full month in 1976\, the nation's bicentennial.\n\nhttps://todaycel
+ ebrates.com/holiday/black-history-month/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/black-history-month/
+CATEGORIES:Community
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
 END:VCALENDAR

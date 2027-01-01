@@ -154,4 +154,20 @@ TRANSP:TRANSPARENT
 CLASS:PUBLIC
 SEQUENCE:0
 END:VEVENT
+BEGIN:VEVENT
+UID:lent-20360227@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20360227
+DTEND;VALUE=DATE:20360411
+SUMMARY:Lent
+DESCRIPTION:Lent is a season of prayer\, fasting and almsgiving that prepar
+ es Christians for Easter. In the Catholic calendar it begins on Ash Wednes
+ day and ends at sundown on Holy Thursday.\n\nhttps://todaycelebrates.com/h
+ oliday/lent/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/lent/
+CATEGORIES:Community
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
 END:VCALENDAR

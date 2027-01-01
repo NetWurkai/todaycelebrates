@@ -145,4 +145,19 @@ TRANSP:TRANSPARENT
 CLASS:PUBLIC
 SEQUENCE:0
 END:VEVENT
+BEGIN:VEVENT
+UID:ostara-20360319@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20360319
+DTEND;VALUE=DATE:20360320
+SUMMARY:Ostara
+DESCRIPTION:Ostara\, observed on March 20\, is a lighthearted holiday celeb
+ rated across the United States.\n\nhttps://todaycelebrates.com/holiday/ost
+ ara/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/ostara/
+CATEGORIES:Celebration
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
 END:VCALENDAR

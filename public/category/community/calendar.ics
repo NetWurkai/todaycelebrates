@@ -215,6 +215,26 @@ CLASS:PUBLIC
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
+UID:administrative-professionals-day-20360423@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20360423
+DTEND;VALUE=DATE:20360424
+SUMMARY:Administrative Professionals Day
+DESCRIPTION:Administrative Professionals Day falls in late April — April 
+ 22 in 2026 and April 21 in 2027\, the dates the International Association 
+ of Administrative Professionals publishes. IAAP says on its own site that 
+ the day was started by IAAP in 1952\, which makes it one of the few workpl
+ ace observances still run by the body that created it. Its instruction to 
+ anyone marking it is blunter than most: skip the flowers.\n\nhttps://today
+ celebrates.com/holiday/administrative-professionals-day/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/administrative-profession
+ als-day/
+CATEGORIES:Community
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
 UID:alamo-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20270306
@@ -392,6 +412,21 @@ UID:american-family-day-20350805@todaycelebrates.com
 DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20350805
 DTEND;VALUE=DATE:20350806
+SUMMARY:American Family Day
+DESCRIPTION:American Family Day\, observed on August 1\, encourages people 
+ across the United States to pause and recognize the people and causes behi
+ nd the day.\n\nhttps://todaycelebrates.com/holiday/american-family-day/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/american-family-day/
+CATEGORIES:Community
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:american-family-day-20360803@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20360803
+DTEND;VALUE=DATE:20360804
 SUMMARY:American Family Day
 DESCRIPTION:American Family Day\, observed on August 1\, encourages people 
  across the United States to pause and recognize the people and causes behi
@@ -638,6 +673,21 @@ CLASS:PUBLIC
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
+UID:armed-forces-day-20360517@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20360517
+DTEND;VALUE=DATE:20360518
+SUMMARY:Armed Forces Day
+DESCRIPTION:Armed Forces Day\, observed on May 15\, encourages people acros
+ s the United States to pause and recognize the people and causes behind th
+ e day.\n\nhttps://todaycelebrates.com/holiday/armed-forces-day/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/armed-forces-day/
+CATEGORIES:Community
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
 UID:armenian-appreciation-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20270403
@@ -844,6 +894,25 @@ UID:ash-wednesday-20350207@todaycelebrates.com
 DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20350207
 DTEND;VALUE=DATE:20350208
+SUMMARY:Ash Wednesday
+DESCRIPTION:Ash Wednesday opens Lent\, the forty-day season of prayer\, fas
+ ting and almsgiving that ends at sundown on Holy Thursday. It is the day C
+ atholics and\, increasingly\, Protestants receive a mark of ash on the for
+ ehead — ash made by burning the palms blessed on the previous year's Pal
+ m Sunday. In the United States it is not a holy day of obligation\, which 
+ makes the size of the crowds it draws one of the more interesting things a
+ bout it.\n\nhttps://todaycelebrates.com/holiday/ash-wednesday/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/ash-wednesday/
+CATEGORIES:Community
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:ash-wednesday-20360227@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20360227
+DTEND;VALUE=DATE:20360228
 SUMMARY:Ash Wednesday
 DESCRIPTION:Ash Wednesday opens Lent\, the forty-day season of prayer\, fas
  ting and almsgiving that ends at sundown on Holy Thursday. It is the day C
@@ -1203,6 +1272,24 @@ CLASS:PUBLIC
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
+UID:buy-nothing-day-20361128@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20361128
+DTEND;VALUE=DATE:20361129
+SUMMARY:Buy Nothing Day
+DESCRIPTION:Buy Nothing Day falls on the Friday after Thanksgiving in the U
+ nited States and Canada\, which is to say it is deliberately pinned to one
+  of the busiest shopping days of the year. The ask is a single thing: twen
+ ty-four hours of buying nothing at all. It is one of the few days on the c
+ alendar built as an argument against the day it shares.\n\nhttps://todayce
+ lebrates.com/holiday/buy-nothing-day/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/buy-nothing-day/
+CATEGORIES:Community
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
 UID:call-a-friend-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20271228
@@ -1530,6 +1617,22 @@ CLASS:PUBLIC
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
+UID:companies-that-care-day-20360320@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20360320
+DTEND;VALUE=DATE:20360321
+SUMMARY:Companies That Care Day
+DESCRIPTION:Companies That Care Day\, observed on March 18\, encourages peo
+ ple across the United States to pause and recognize the people and causes 
+ behind the day.\n\nhttps://todaycelebrates.com/holiday/companies-that-care
+ -day/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/companies-that-care-day/
+CATEGORIES:Community
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
 UID:cousins-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20270724
@@ -1736,6 +1839,21 @@ CLASS:PUBLIC
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
+UID:easter-monday-20360414@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20360414
+DTEND;VALUE=DATE:20360415
+SUMMARY:Easter Monday
+DESCRIPTION:Easter Monday\, observed on March 29\, encourages people across
+  the United States to pause and recognize the people and causes behind the
+  day.\n\nhttps://todaycelebrates.com/holiday/easter-monday/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/easter-monday/
+CATEGORIES:Community
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
 UID:easter-sunday-20270328@todaycelebrates.com
 DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20270328
@@ -1907,6 +2025,25 @@ CLASS:PUBLIC
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
+UID:easter-sunday-20360413@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20360413
+DTEND;VALUE=DATE:20360414
+SUMMARY:Easter Sunday
+DESCRIPTION:Easter Sunday is the central feast of the Christian year\, mark
+ ing the resurrection of Jesus\, and it is the one major American holiday w
+ hose date is computed rather than looked up: it can land anywhere from Mar
+ ch 22 to April 25. Much of the folklore attached to it\, including the sto
+ ry about a pagan goddess named Eostre and her sacred hare\, does not survi
+ ve a look at the sources.\n\nhttps://todaycelebrates.com/holiday/easter-su
+ nday/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/easter-sunday/
+CATEGORIES:Community
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
 UID:education-and-sharing-day-20270418@todaycelebrates.com
 DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20270418
@@ -2060,6 +2197,23 @@ CLASS:PUBLIC
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
+UID:education-and-sharing-day-20360408@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20360408
+DTEND;VALUE=DATE:20360409
+SUMMARY:Education and Sharing Day
+DESCRIPTION:Education and Sharing Day\, observed on April 18\, encourages p
+ eople across the United States to pause and recognize the people and cause
+ s behind the day.\n\nhttps://todaycelebrates.com/holiday/education-and-sha
+ ring-day/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/education-and-sharing-day
+ /
+CATEGORIES:Community
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
 UID:eid-al-fitr-20270309@todaycelebrates.com
 DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20270309
@@ -2184,6 +2338,21 @@ UID:eid-al-fitr-20351201@todaycelebrates.com
 DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20351201
 DTEND;VALUE=DATE:20351202
+SUMMARY:Eid al-Fitr
+DESCRIPTION:Eid al-Fitr\, observed on March 10\, encourages people across t
+ he United States to pause and recognize the people and causes behind the d
+ ay.\n\nhttps://todaycelebrates.com/holiday/eid-al-fitr/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/eid-al-fitr/
+CATEGORIES:Community
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:eid-al-fitr-20361119@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20361119
+DTEND;VALUE=DATE:20361120
 SUMMARY:Eid al-Fitr
 DESCRIPTION:Eid al-Fitr\, observed on March 10\, encourages people across t
  he United States to pause and recognize the people and causes behind the d
@@ -2608,6 +2777,25 @@ CLASS:PUBLIC
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
+UID:givingtuesday-20361202@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20361202
+DTEND;VALUE=DATE:20361203
+SUMMARY:GivingTuesday
+DESCRIPTION:GivingTuesday falls on the Tuesday after Thanksgiving\, which i
+ n 2026 is December 1. It was built in 2012 by a small team at a New York c
+ ultural institution who wanted to know what would happen if the branding d
+ iscipline behind Black Friday were pointed at charitable giving instead. T
+ he answer turned out to be large enough that the project outgrew its paren
+ t organization and became an independent nonprofit seven years later.\n\nh
+ ttps://todaycelebrates.com/holiday/givingtuesday/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/givingtuesday/
+CATEGORIES:Community
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
 UID:global-community-engagement-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20270128
@@ -2846,6 +3034,25 @@ CLASS:PUBLIC
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
+UID:good-friday-20360411@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20360411
+DTEND;VALUE=DATE:20360412
+SUMMARY:Good Friday
+DESCRIPTION:Good Friday is the Friday before Easter\, the day Christians co
+ mmemorate the crucifixion and death of Jesus\, and the one day in the year
+  on which the Catholic Church celebrates no Mass. It is not a federal holi
+ day in the United States\, although the stock exchanges close for it and e
+ leven states treat it as a holiday of some kind — which makes it one of 
+ the harder days on the American calendar to sum up in a sentence.\n\nhttps
+ ://todaycelebrates.com/holiday/good-friday/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/good-friday/
+CATEGORIES:Community
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
 UID:good-wednesday-20270324@todaycelebrates.com
 DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20270324
@@ -2970,6 +3177,21 @@ UID:good-wednesday-20350321@todaycelebrates.com
 DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20350321
 DTEND;VALUE=DATE:20350322
+SUMMARY:Good Wednesday
+DESCRIPTION:Good Wednesday\, observed on March 24\, encourages people acros
+ s the United States to pause and recognize the people and causes behind th
+ e day.\n\nhttps://todaycelebrates.com/holiday/good-wednesday/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/good-wednesday/
+CATEGORIES:Community
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:good-wednesday-20360409@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20360409
+DTEND;VALUE=DATE:20360410
 SUMMARY:Good Wednesday
 DESCRIPTION:Good Wednesday\, observed on March 24\, encourages people acros
  s the United States to pause and recognize the people and causes behind th
@@ -3166,6 +3388,21 @@ CLASS:PUBLIC
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
+UID:holy-saturday-20360412@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20360412
+DTEND;VALUE=DATE:20360413
+SUMMARY:Holy Saturday
+DESCRIPTION:Holy Saturday\, observed on March 27\, encourages people across
+  the United States to pause and recognize the people and causes behind the
+  day.\n\nhttps://todaycelebrates.com/holiday/holy-saturday/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/holy-saturday/
+CATEGORIES:Community
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
 UID:holy-tuesday-20270323@todaycelebrates.com
 DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20270323
@@ -3290,6 +3527,21 @@ UID:holy-tuesday-20350320@todaycelebrates.com
 DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20350320
 DTEND;VALUE=DATE:20350321
+SUMMARY:Holy Tuesday
+DESCRIPTION:Holy Tuesday\, observed on March 23\, encourages people across 
+ the United States to pause and recognize the people and causes behind the 
+ day.\n\nhttps://todaycelebrates.com/holiday/holy-tuesday/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/holy-tuesday/
+CATEGORIES:Community
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:holy-tuesday-20360408@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20360408
+DTEND;VALUE=DATE:20360409
 SUMMARY:Holy Tuesday
 DESCRIPTION:Holy Tuesday\, observed on March 23\, encourages people across 
  the United States to pause and recognize the people and causes behind the 
@@ -3441,6 +3693,23 @@ UID:hospital-admitting-clerks-day-20350406@todaycelebrates.com
 DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20350406
 DTEND;VALUE=DATE:20350407
+SUMMARY:Hospital Admitting Clerks Day
+DESCRIPTION:Hospital Admitting Clerks Day\, observed on April 2\, encourage
+ s people across the United States to pause and recognize the people and ca
+ uses behind the day.\n\nhttps://todaycelebrates.com/holiday/hospital-admit
+ ting-clerks-day/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/hospital-admitting-clerks
+ -day/
+CATEGORIES:Community
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:hospital-admitting-clerks-day-20360404@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20360404
+DTEND;VALUE=DATE:20360405
 SUMMARY:Hospital Admitting Clerks Day
 DESCRIPTION:Hospital Admitting Clerks Day\, observed on April 2\, encourage
  s people across the United States to pause and recognize the people and ca
@@ -3867,6 +4136,23 @@ UID:international-day-of-cooperatives-20350707@todaycelebrates.com
 DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20350707
 DTEND;VALUE=DATE:20350708
+SUMMARY:International Day of Cooperatives
+DESCRIPTION:International Day of Cooperatives\, observed on July 3\, encour
+ ages people across the United States to pause and recognize the people and
+  causes behind the day.\n\nhttps://todaycelebrates.com/holiday/internation
+ al-day-of-cooperatives/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/international-day-of-coop
+ eratives/
+CATEGORIES:Community
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:international-day-of-cooperatives-20360705@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20360705
+DTEND;VALUE=DATE:20360706
 SUMMARY:International Day of Cooperatives
 DESCRIPTION:International Day of Cooperatives\, observed on July 3\, encour
  ages people across the United States to pause and recognize the people and
@@ -4585,6 +4871,21 @@ CLASS:PUBLIC
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
+UID:islamic-new-year-20360228@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20360228
+DTEND;VALUE=DATE:20360229
+SUMMARY:Islamic New Year
+DESCRIPTION:Islamic New Year\, observed on June 6\, encourages people acros
+ s the United States to pause and recognize the people and causes behind th
+ e day.\n\nhttps://todaycelebrates.com/holiday/islamic-new-year/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/islamic-new-year/
+CATEGORIES:Community
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
 UID:iwo-jima-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20270219
@@ -4934,6 +5235,28 @@ CLASS:PUBLIC
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
+UID:martin-luther-king-jr-day-20360121@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20360121
+DTEND;VALUE=DATE:20360122
+SUMMARY:Martin Luther King\, Jr. Day
+DESCRIPTION:The federal holiday on the third Monday in January is\, in the 
+ statute\, the Birthday of Martin Luther King\, Jr. — though almost every
+ one says Martin Luther King\, Jr. Day. It took fifteen years to create: a 
+ bill was introduced four days after King was killed in 1968 and died witho
+ ut a vote\, and the law establishing the holiday was not signed until Nove
+ mber 2\, 1983. Since 1994 federal law has also pointed the day toward comm
+ unity service\, which makes it one of the few American holidays with an in
+ struction attached.\n\nhttps://todaycelebrates.com/holiday/martin-luther-k
+ ing-jr-day/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/martin-luther-king-jr-day
+ /
+CATEGORIES:Community
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
 UID:maundy-thursday-20270325@todaycelebrates.com
 DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20270325
@@ -5058,6 +5381,21 @@ UID:maundy-thursday-20350322@todaycelebrates.com
 DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20350322
 DTEND;VALUE=DATE:20350323
+SUMMARY:Maundy Thursday
+DESCRIPTION:Maundy Thursday\, observed on March 25\, encourages people acro
+ ss the United States to pause and recognize the people and causes behind t
+ he day.\n\nhttps://todaycelebrates.com/holiday/maundy-thursday/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/maundy-thursday/
+CATEGORIES:Community
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:maundy-thursday-20360410@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20360410
+DTEND;VALUE=DATE:20360411
 SUMMARY:Maundy Thursday
 DESCRIPTION:Maundy Thursday\, observed on March 25\, encourages people acro
  ss the United States to pause and recognize the people and causes behind t
@@ -5225,6 +5563,25 @@ UID:memorial-day-20350528@todaycelebrates.com
 DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20350528
 DTEND;VALUE=DATE:20350529
+SUMMARY:Memorial Day
+DESCRIPTION:Memorial Day falls on the last Monday in May and honors America
+ ns who died in military service — which is the distinction that matters\
+ , because Veterans Day honors everyone who served. It began as Decoration 
+ Day\, a Civil War observance of strewing flowers on graves\, and carried b
+ oth names for most of a century. Where it started first is genuinely dispu
+ ted\, and the federal government's own answer is not the only credible one
+ .\n\nhttps://todaycelebrates.com/holiday/memorial-day/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/memorial-day/
+CATEGORIES:Community
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:memorial-day-20360526@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20360526
+DTEND;VALUE=DATE:20360527
 SUMMARY:Memorial Day
 DESCRIPTION:Memorial Day falls on the last Monday in May and honors America
  ns who died in military service — which is the distinction that matters\
@@ -5504,6 +5861,22 @@ CLASS:PUBLIC
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
+UID:national-adoption-day-20361122@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20361122
+DTEND;VALUE=DATE:20361123
+SUMMARY:National Adoption Day
+DESCRIPTION:National Adoption Day\, observed on November 21\, encourages pe
+ ople across the United States to pause and recognize the people and causes
+  behind the day.\n\nhttps://todaycelebrates.com/holiday/national-adoption-
+ day/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/national-adoption-day/
+CATEGORIES:Community
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
 UID:national-airborne-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20270816
@@ -5738,6 +6111,22 @@ UID:national-caregivers-day-20350216@todaycelebrates.com
 DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20350216
 DTEND;VALUE=DATE:20350217
+SUMMARY:National Caregivers Day
+DESCRIPTION:National Caregivers Day\, observed on February 19\, encourages 
+ people across the United States to pause and recognize the people and caus
+ es behind the day.\n\nhttps://todaycelebrates.com/holiday/national-caregiv
+ ers-day/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/national-caregivers-day/
+CATEGORIES:Community
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:national-caregivers-day-20360215@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20360215
+DTEND;VALUE=DATE:20360216
 SUMMARY:National Caregivers Day
 DESCRIPTION:National Caregivers Day\, observed on February 19\, encourages 
  people across the United States to pause and recognize the people and caus
@@ -6006,6 +6395,22 @@ UID:national-day-of-service-20350115@todaycelebrates.com
 DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20350115
 DTEND;VALUE=DATE:20350116
+SUMMARY:National Day of Service
+DESCRIPTION:National Day of Service\, observed on January 18\, encourages p
+ eople across the United States to pause and recognize the people and cause
+ s behind the day.\n\nhttps://todaycelebrates.com/holiday/national-day-of-s
+ ervice/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/national-day-of-service/
+CATEGORIES:Community
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:national-day-of-service-20360121@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20360121
+DTEND;VALUE=DATE:20360122
 SUMMARY:National Day of Service
 DESCRIPTION:National Day of Service\, observed on January 18\, encourages p
  eople across the United States to pause and recognize the people and cause
@@ -6528,6 +6933,23 @@ CLASS:PUBLIC
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
+UID:national-medical-dosimetrist-day-20360820@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20360820
+DTEND;VALUE=DATE:20360821
+SUMMARY:National Medical Dosimetrist Day
+DESCRIPTION:National Medical Dosimetrist Day\, observed on August 18\, enco
+ urages people across the United States to pause and recognize the people a
+ nd causes behind the day.\n\nhttps://todaycelebrates.com/holiday/national-
+ medical-dosimetrist-day/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/national-medical-dosimetr
+ ist-day/
+CATEGORIES:Community
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
 UID:national-minority-donor-awareness-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20270801
@@ -6706,6 +7128,21 @@ UID:national-night-out-20350807@todaycelebrates.com
 DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20350807
 DTEND;VALUE=DATE:20350808
+SUMMARY:National Night Out
+DESCRIPTION:National Night Out\, observed on August 3\, encourages people a
+ cross the United States to pause and recognize the people and causes behin
+ d the day.\n\nhttps://todaycelebrates.com/holiday/national-night-out/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/national-night-out/
+CATEGORIES:Community
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:national-night-out-20360805@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20360805
+DTEND;VALUE=DATE:20360806
 SUMMARY:National Night Out
 DESCRIPTION:National Night Out\, observed on August 3\, encourages people a
  cross the United States to pause and recognize the people and causes behin
@@ -7245,6 +7682,27 @@ CLASS:PUBLIC
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
+UID:national-wreaths-across-america-day-20361220@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20361220
+DTEND;VALUE=DATE:20361221
+SUMMARY:National Wreaths Across America Day
+DESCRIPTION:National Wreaths Across America Day falls on Saturday\, Decembe
+ r 19\, 2026\, when volunteers lay balsam fir remembrance wreaths on vetera
+ ns' graves at more than six thousand cemeteries\, monuments and memorials 
+ across all fifty states and overseas. It began in 1992 with one Maine wrea
+ th maker's unsold surplus and a call to Arlington National Cemetery. The d
+ ate still moves\, because the organization announces it and the Senate des
+ ignates it a year at a time.\n\nhttps://todaycelebrates.com/holiday/nation
+ al-wreaths-across-america-day/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/national-wreaths-across-a
+ merica-day/
+CATEGORIES:Community
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
 UID:naw-ruz-20270321@todaycelebrates.com
 DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20270321
@@ -7369,6 +7827,21 @@ UID:naw-ruz-20350321@todaycelebrates.com
 DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20350321
 DTEND;VALUE=DATE:20350322
+SUMMARY:Naw-Ruz
+DESCRIPTION:Naw-Ruz\, observed on March 21\, encourages people across the U
+ nited States to pause and recognize the people and causes behind the day.\
+ n\nhttps://todaycelebrates.com/holiday/naw-ruz/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/naw-ruz/
+CATEGORIES:Community
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:naw-ruz-20360320@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20360320
+DTEND;VALUE=DATE:20360321
 SUMMARY:Naw-Ruz
 DESCRIPTION:Naw-Ruz\, observed on March 21\, encourages people across the U
  nited States to pause and recognize the people and causes behind the day.\
@@ -7554,6 +8027,21 @@ UID:palm-sunday-20350318@todaycelebrates.com
 DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20350318
 DTEND;VALUE=DATE:20350319
+SUMMARY:Palm Sunday
+DESCRIPTION:Palm Sunday\, observed on March 21\, encourages people across t
+ he United States to pause and recognize the people and causes behind the d
+ ay.\n\nhttps://todaycelebrates.com/holiday/palm-sunday/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/palm-sunday/
+CATEGORIES:Community
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:palm-sunday-20360406@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20360406
+DTEND;VALUE=DATE:20360407
 SUMMARY:Palm Sunday
 DESCRIPTION:Palm Sunday\, observed on March 21\, encourages people across t
  he United States to pause and recognize the people and causes behind the d
@@ -7779,6 +8267,28 @@ CLASS:PUBLIC
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
+UID:passover-20360412@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20360412
+DTEND;VALUE=DATE:20360413
+SUMMARY:Passover
+DESCRIPTION:Passover begins on 15 Nisan and retells the Exodus from Egypt a
+ t a ritual meal\, the seder\, held in the home rather than the synagogue. 
+ Because a day in the Hebrew calendar begins at sundown\, the first seder f
+ alls on the evening before the Gregorian date of the first day — a disti
+ nction worth holding on to when reading any calendar\, including this one.
+  It runs seven days in Israel and for most Reform Jews and eight in tradit
+ ional Diaspora practice\, and it is the most widely kept Jewish observance
+  in the United States: six in ten American Jews told Pew they had held or 
+ attended a seder in the previous year.\n\nhttps://todaycelebrates.com/holi
+ day/passover/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/passover/
+CATEGORIES:Community
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
 UID:patriots-day-20270419@todaycelebrates.com
 DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20270419
@@ -7903,6 +8413,21 @@ UID:patriots-day-20350416@todaycelebrates.com
 DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20350416
 DTEND;VALUE=DATE:20350417
+SUMMARY:Patriots' Day
+DESCRIPTION:Patriots' Day\, observed on April 19\, encourages people across
+  the United States to pause and recognize the people and causes behind the
+  day.\n\nhttps://todaycelebrates.com/holiday/patriots-day/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/patriots-day/
+CATEGORIES:Community
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:patriots-day-20360421@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20360421
+DTEND;VALUE=DATE:20360422
 SUMMARY:Patriots' Day
 DESCRIPTION:Patriots' Day\, observed on April 19\, encourages people across
   the United States to pause and recognize the people and causes behind the
@@ -8071,6 +8596,21 @@ UID:pentecost-20350513@todaycelebrates.com
 DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20350513
 DTEND;VALUE=DATE:20350514
+SUMMARY:Pentecost
+DESCRIPTION:Pentecost\, observed on May 16\, encourages people across the U
+ nited States to pause and recognize the people and causes behind the day.\
+ n\nhttps://todaycelebrates.com/holiday/pentecost/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/pentecost/
+CATEGORIES:Community
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:pentecost-20360601@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20360601
+DTEND;VALUE=DATE:20360602
 SUMMARY:Pentecost
 DESCRIPTION:Pentecost\, observed on May 16\, encourages people across the U
  nited States to pause and recognize the people and causes behind the day.\
@@ -8285,6 +8825,25 @@ CLASS:PUBLIC
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
+UID:presidents-day-20360218@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20360218
+DTEND;VALUE=DATE:20360219
+SUMMARY:Presidents' Day
+DESCRIPTION:The federal holiday on the third Monday in February is\, in law
+ \, Washington's Birthday. Congress has never renamed it: "Presidents' Day"
+  was proposed in 1951\, got nowhere officially\, and became the common nam
+ e three decades later through holiday sales advertising. The holiday also 
+ cannot land on Washington's birthday — the third Monday in February fall
+ s between the 15th and the 21st\, and he was born on the 22nd.\n\nhttps://
+ todaycelebrates.com/holiday/presidents-day/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/presidents-day/
+CATEGORIES:Community
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
 UID:purim-20270323@todaycelebrates.com
 DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20270323
@@ -8409,6 +8968,21 @@ UID:purim-20350325@todaycelebrates.com
 DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20350325
 DTEND;VALUE=DATE:20350326
+SUMMARY:Purim
+DESCRIPTION:Purim\, observed on March 23\, encourages people across the Uni
+ ted States to pause and recognize the people and causes behind the day.\n\
+ nhttps://todaycelebrates.com/holiday/purim/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/purim/
+CATEGORIES:Community
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:purim-20360313@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20360313
+DTEND;VALUE=DATE:20360314
 SUMMARY:Purim
 DESCRIPTION:Purim\, observed on March 23\, encourages people across the Uni
  ted States to pause and recognize the people and causes behind the day.\n\
@@ -8723,6 +9297,21 @@ CLASS:PUBLIC
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
+UID:secondhand-sunday-20361130@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20361130
+DTEND;VALUE=DATE:20361201
+SUMMARY:Secondhand Sunday
+DESCRIPTION:Secondhand Sunday\, observed on November 29\, encourages people
+  across the United States to pause and recognize the people and causes beh
+ ind the day.\n\nhttps://todaycelebrates.com/holiday/secondhand-sunday/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/secondhand-sunday/
+CATEGORIES:Community
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
 UID:send-a-card-to-a-friend-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20270207
@@ -8946,6 +9535,25 @@ CLASS:PUBLIC
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
+UID:small-business-saturday-20361129@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20361129
+DTEND;VALUE=DATE:20361130
+SUMMARY:Small Business Saturday
+DESCRIPTION:Small Business Saturday falls on the Saturday after Thanksgivin
+ g\, wedged between Black Friday and Cyber Monday\, and it was created by a
+  credit card company. American Express launched it in 2010\, during the re
+ cession\, to push some of the holiday weekend's spending toward small and 
+ local businesses. Unlike the two days flanking it\, it has been formally d
+ esignated by the United States Senate\, repeatedly and by name.\n\nhttps:/
+ /todaycelebrates.com/holiday/small-business-saturday/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/small-business-saturday/
+CATEGORIES:Community
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
 UID:smithsonian-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20270810
@@ -9137,6 +9745,21 @@ UID:stepmothers-day-20350520@todaycelebrates.com
 DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20350520
 DTEND;VALUE=DATE:20350521
+SUMMARY:Stepmother's Day
+DESCRIPTION:Stepmother's Day\, observed on May 16\, encourages people acros
+ s the United States to pause and recognize the people and causes behind th
+ e day.\n\nhttps://todaycelebrates.com/holiday/stepmothers-day/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/stepmothers-day/
+CATEGORIES:Community
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:stepmothers-day-20360518@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20360518
+DTEND;VALUE=DATE:20360519
 SUMMARY:Stepmother's Day
 DESCRIPTION:Stepmother's Day\, observed on May 16\, encourages people acros
  s the United States to pause and recognize the people and causes behind th
@@ -9363,6 +9986,26 @@ CLASS:PUBLIC
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
+UID:the-start-of-daylight-saving-time-20360309@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20360309
+DTEND;VALUE=DATE:20360310
+SUMMARY:The Start of Daylight Saving Time
+DESCRIPTION:Daylight Saving Time begins on the second Sunday in March\, whe
+ n clocks across most of the United States jump from 2:00 a.m. standard tim
+ e to 3:00 a.m. daylight time and the evenings gain an hour of light. The s
+ chedule is set by federal law\, the Uniform Time Act of 1966 as amended\, 
+ and it has started in March only since 2007. Hawaii and most of Arizona do
+  not take part.\n\nhttps://todaycelebrates.com/holiday/the-start-of-daylig
+ ht-saving-time/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/the-start-of-daylight-sav
+ ing-time/
+CATEGORIES:Community
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
 UID:the-start-of-ramadan-20270208@todaycelebrates.com
 DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20270208
@@ -9535,6 +10178,27 @@ UID:the-start-of-ramadan-20351101@todaycelebrates.com
 DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20351101
 DTEND;VALUE=DATE:20351102
+SUMMARY:The Start of Ramadan
+DESCRIPTION:Ramadan is the ninth month of the Islamic lunar calendar and th
+ e month in which observant Muslims fast from dawn to sunset\, one of the f
+ ive Pillars of Islam. Its first day is not a fixed date but a determinatio
+ n\, made fresh each year from a crescent moon that different authorities r
+ ead in different ways — which is why mosques in the same American city s
+ ometimes begin on different days. Because the lunar year runs about eleven
+  days shorter than the solar one\, it moves backward through the seasons\,
+  returning to where it started roughly every thirty-three years.\n\nhttps:
+ //todaycelebrates.com/holiday/the-start-of-ramadan/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/the-start-of-ramadan/
+CATEGORIES:Community
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:the-start-of-ramadan-20361020@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20361020
+DTEND;VALUE=DATE:20361021
 SUMMARY:The Start of Ramadan
 DESCRIPTION:Ramadan is the ninth month of the Islamic lunar calendar and th
  e month in which observant Muslims fast from dawn to sunset\, one of the f
@@ -9726,6 +10390,21 @@ UID:tu-bishvat-20350125@todaycelebrates.com
 DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20350125
 DTEND;VALUE=DATE:20350126
+SUMMARY:Tu BiShvat
+DESCRIPTION:Tu BiShvat\, observed on January 23\, encourages people across 
+ the United States to pause and recognize the people and causes behind the 
+ day.\n\nhttps://todaycelebrates.com/holiday/tu-bishvat/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/tu-bishvat/
+CATEGORIES:Community
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tu-bishvat-20360213@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20360213
+DTEND;VALUE=DATE:20360214
 SUMMARY:Tu BiShvat
 DESCRIPTION:Tu BiShvat\, observed on January 23\, encourages people across 
  the United States to pause and recognize the people and causes behind the 
@@ -10346,6 +11025,26 @@ CLASS:PUBLIC
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
+UID:yom-kippur-20361001@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20361001
+DTEND;VALUE=DATE:20361002
+SUMMARY:Yom Kippur
+DESCRIPTION:Yom Kippur\, the Day of Atonement\, falls on the tenth day of T
+ ishri\, nine days after Rosh Hashanah\, and begins at sunset the evening b
+ efore the date a civil calendar shows. It is the most widely kept fast in 
+ Judaism and the one day of the year on which the high priest of the Jerusa
+ lem Temple was permitted to enter the Holy of Holies. What the Torah actua
+ lly commands is not a fast: it says to practice self-denial\, and the spec
+ ifics are the rabbis' work.\n\nhttps://todaycelebrates.com/holiday/yom-kip
+ pur/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/yom-kippur/
+CATEGORIES:Community
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
 UID:black-history-month-20270201@todaycelebrates.com
 DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20270201
@@ -10486,6 +11185,23 @@ UID:black-history-month-20350201@todaycelebrates.com
 DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20350201
 DTEND;VALUE=DATE:20350301
+SUMMARY:Black History Month
+DESCRIPTION:February is Black History Month. It grew out of Negro History W
+ eek\, which Carter G. Woodson and the Association for the Study of Negro L
+ ife and History announced in 1925 and first held in February 1926\, and be
+ came a full month in 1976\, the nation's bicentennial.\n\nhttps://todaycel
+ ebrates.com/holiday/black-history-month/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/black-history-month/
+CATEGORIES:Community
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:black-history-month-20360201@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20360201
+DTEND;VALUE=DATE:20360301
 SUMMARY:Black History Month
 DESCRIPTION:February is Black History Month. It grew out of Negro History W
  eek\, which Carter G. Woodson and the Association for the Study of Negro L
@@ -10643,18 +11359,16 @@ CLASS:PUBLIC
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
-UID:national-impaired-driving-prevention-month-20261201@todaycelebrates.com
+UID:lent-20360227@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20270101
-SUMMARY:National Impaired Driving Prevention Month
-DESCRIPTION:December is National Impaired Driving Prevention Month\, a nati
- onal observance against driving under the influence of alcohol and drugs. 
- The most recent presidential message recognizing it was issued on December
-  5\, 2025.\n\nhttps://todaycelebrates.com/holiday/national-impaired-drivin
- g-prevention-month/
-URL;VALUE=URI:https://todaycelebrates.com/holiday/national-impaired-driving
- -prevention-month/
+DTSTART;VALUE=DATE:20360227
+DTEND;VALUE=DATE:20360411
+SUMMARY:Lent
+DESCRIPTION:Lent is a season of prayer\, fasting and almsgiving that prepar
+ es Christians for Easter. In the Catholic calendar it begins on Ash Wednes
+ day and ends at sundown on Holy Thursday.\n\nhttps://todaycelebrates.com/h
+ oliday/lent/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/lent/
 CATEGORIES:Community
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
@@ -10809,6 +11523,24 @@ UID:national-impaired-driving-prevention-month-20351201@todaycelebrates.com
 DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20351201
 DTEND;VALUE=DATE:20360101
+SUMMARY:National Impaired Driving Prevention Month
+DESCRIPTION:December is National Impaired Driving Prevention Month\, a nati
+ onal observance against driving under the influence of alcohol and drugs. 
+ The most recent presidential message recognizing it was issued on December
+  5\, 2025.\n\nhttps://todaycelebrates.com/holiday/national-impaired-drivin
+ g-prevention-month/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/national-impaired-driving
+ -prevention-month/
+CATEGORIES:Community
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:national-impaired-driving-prevention-month-20361201@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20361201
+DTEND;VALUE=DATE:20370101
 SUMMARY:National Impaired Driving Prevention Month
 DESCRIPTION:December is National Impaired Driving Prevention Month\, a nati
  onal observance against driving under the influence of alcohol and drugs. 

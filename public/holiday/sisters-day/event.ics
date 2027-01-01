@@ -147,4 +147,19 @@ TRANSP:TRANSPARENT
 CLASS:PUBLIC
 SEQUENCE:0
 END:VEVENT
+BEGIN:VEVENT
+UID:sisters-day-20360803@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20360803
+DTEND;VALUE=DATE:20360804
+SUMMARY:Sisters' Day
+DESCRIPTION:Sisters' Day\, observed on August 1\, is a lighthearted holiday
+  celebrated across the United States.\n\nhttps://todaycelebrates.com/holid
+ ay/sisters-day/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/sisters-day/
+CATEGORIES:Celebration
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
 END:VCALENDAR

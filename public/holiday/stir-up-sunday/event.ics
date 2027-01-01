@@ -148,4 +148,19 @@ TRANSP:TRANSPARENT
 CLASS:PUBLIC
 SEQUENCE:0
 END:VEVENT
+BEGIN:VEVENT
+UID:stir-up-sunday-20361123@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20361123
+DTEND;VALUE=DATE:20361124
+SUMMARY:Stir-up Sunday
+DESCRIPTION:Stir-up Sunday\, observed on November 22\, is a lighthearted ho
+ liday celebrated across the United States.\n\nhttps://todaycelebrates.com/
+ holiday/stir-up-sunday/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/stir-up-sunday/
+CATEGORIES:Celebration
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
 END:VCALENDAR

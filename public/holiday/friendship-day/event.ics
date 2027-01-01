@@ -148,4 +148,19 @@ TRANSP:TRANSPARENT
 CLASS:PUBLIC
 SEQUENCE:0
 END:VEVENT
+BEGIN:VEVENT
+UID:friendship-day-20360803@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20360803
+DTEND;VALUE=DATE:20360804
+SUMMARY:Friendship Day
+DESCRIPTION:Friendship Day\, observed on August 1\, is a lighthearted holid
+ ay celebrated across the United States.\n\nhttps://todaycelebrates.com/hol
+ iday/friendship-day/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/friendship-day/
+CATEGORIES:Celebration
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
 END:VCALENDAR

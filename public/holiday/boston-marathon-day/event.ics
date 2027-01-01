@@ -149,4 +149,19 @@ TRANSP:TRANSPARENT
 CLASS:PUBLIC
 SEQUENCE:0
 END:VEVENT
+BEGIN:VEVENT
+UID:boston-marathon-day-20360421@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20360421
+DTEND;VALUE=DATE:20360422
+SUMMARY:Boston Marathon Day
+DESCRIPTION:Boston Marathon Day\, observed on April 19\, is celebrated by s
+ ports fans across the United States.\n\nhttps://todaycelebrates.com/holida
+ y/boston-marathon-day/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/boston-marathon-day/
+CATEGORIES:Sports
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
 END:VCALENDAR

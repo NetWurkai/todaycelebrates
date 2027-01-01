@@ -145,4 +145,19 @@ TRANSP:TRANSPARENT
 CLASS:PUBLIC
 SEQUENCE:0
 END:VEVENT
+BEGIN:VEVENT
+UID:purim-20360313@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20360313
+DTEND;VALUE=DATE:20360314
+SUMMARY:Purim
+DESCRIPTION:Purim\, observed on March 23\, encourages people across the Uni
+ ted States to pause and recognize the people and causes behind the day.\n\
+ nhttps://todaycelebrates.com/holiday/purim/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/purim/
+CATEGORIES:Community
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
 END:VCALENDAR

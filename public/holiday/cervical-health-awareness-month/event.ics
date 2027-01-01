@@ -167,4 +167,21 @@ TRANSP:TRANSPARENT
 CLASS:PUBLIC
 SEQUENCE:0
 END:VEVENT
+BEGIN:VEVENT
+UID:cervical-health-awareness-month-20360101@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20360101
+DTEND;VALUE=DATE:20360201
+SUMMARY:Cervical Health Awareness Month
+DESCRIPTION:January is Cervical Health Awareness Month\, designated by the 
+ United States Congress. The National Cervical Cancer Coalition and its loc
+ al chapters use the month to highlight issues related to cervical cancer.\
+ n\nhttps://todaycelebrates.com/holiday/cervical-health-awareness-month/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/cervical-health-awareness
+ -month/
+CATEGORIES:Health
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
 END:VCALENDAR

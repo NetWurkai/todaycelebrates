@@ -145,4 +145,19 @@ TRANSP:TRANSPARENT
 CLASS:PUBLIC
 SEQUENCE:0
 END:VEVENT
+BEGIN:VEVENT
+UID:pentecost-20360601@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20360601
+DTEND;VALUE=DATE:20360602
+SUMMARY:Pentecost
+DESCRIPTION:Pentecost\, observed on May 16\, encourages people across the U
+ nited States to pause and recognize the people and causes behind the day.\
+ n\nhttps://todaycelebrates.com/holiday/pentecost/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/pentecost/
+CATEGORIES:Community
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
 END:VCALENDAR

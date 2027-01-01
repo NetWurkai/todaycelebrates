@@ -158,4 +158,20 @@ TRANSP:TRANSPARENT
 CLASS:PUBLIC
 SEQUENCE:0
 END:VEVENT
+BEGIN:VEVENT
+UID:absolutely-incredible-kid-day-20360320@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20360320
+DTEND;VALUE=DATE:20360321
+SUMMARY:Absolutely Incredible Kid Day
+DESCRIPTION:Absolutely Incredible Kid Day\, observed on March 18\, is a lig
+ hthearted\, family-friendly day celebrated across the United States.\n\nht
+ tps://todaycelebrates.com/holiday/absolutely-incredible-kid-day/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/absolutely-incredible-kid
+ -day/
+CATEGORIES:Kids & Family
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
 END:VCALENDAR

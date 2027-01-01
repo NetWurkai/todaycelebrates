@@ -158,4 +158,20 @@ TRANSP:TRANSPARENT
 CLASS:PUBLIC
 SEQUENCE:0
 END:VEVENT
+BEGIN:VEVENT
+UID:international-cherry-pit-spitting-day-20360705@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20360705
+DTEND;VALUE=DATE:20360706
+SUMMARY:International Cherry Pit Spitting Day
+DESCRIPTION:International Cherry Pit Spitting Day\, observed on July 3\, is
+  a lighthearted holiday celebrated across the United States.\n\nhttps://to
+ daycelebrates.com/holiday/international-cherry-pit-spitting-day/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/international-cherry-pit-
+ spitting-day/
+CATEGORIES:Celebration
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
 END:VCALENDAR

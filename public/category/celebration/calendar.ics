@@ -259,6 +259,26 @@ CLASS:PUBLIC
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
+UID:advent-sunday-20361130@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20361130
+DTEND;VALUE=DATE:20361201
+SUMMARY:Advent Sunday
+DESCRIPTION:Advent Sunday is the first day of the Christian liturgical year
+  in the Western churches\, and in 2026 it falls on November 29. The date m
+ oves because the rule behind it is anchored to a fixed point rather than a
+  fixed day: the season begins with Evening Prayer I of the Sunday that fal
+ ls on or closest to November 30. What it opens is four weeks of deliberate
+  waiting\, pointed at two arrivals at once — the birth remembered at Chr
+ istmas\, and a second coming still ahead.\n\nhttps://todaycelebrates.com/h
+ oliday/advent-sunday/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/advent-sunday/
+CATEGORIES:Celebration
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
 UID:adventure-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20271017
@@ -1063,6 +1083,26 @@ CLASS:PUBLIC
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
+UID:black-friday-20361128@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20361128
+DTEND;VALUE=DATE:20361129
+SUMMARY:Black Friday
+DESCRIPTION:Black Friday is the Friday after Thanksgiving and the conventio
+ nal opening of the American Christmas shopping season. The tidy explanatio
+ n of its name — that it marks the day retailers' books finally turn from
+  red ink to black — is not where the term came from\, and Britannica cal
+ ls that version untrue. The phrase began as a complaint about crowds\, in 
+ Philadelphia\, and was rebranded into a compliment by retailers roughly a 
+ quarter of a century later.\n\nhttps://todaycelebrates.com/holiday/black-f
+ riday/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/black-friday/
+CATEGORIES:Celebration
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
 UID:black-girl-day-off@todaycelebrates.com
 DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20271011
@@ -1219,6 +1259,21 @@ UID:blue-monday-20350115@todaycelebrates.com
 DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20350115
 DTEND;VALUE=DATE:20350116
+SUMMARY:Blue Monday
+DESCRIPTION:Blue Monday\, observed on January 18\, is a lighthearted holida
+ y celebrated across the United States.\n\nhttps://todaycelebrates.com/holi
+ day/blue-monday/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/blue-monday/
+CATEGORIES:Celebration
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:blue-monday-20360121@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20360121
+DTEND;VALUE=DATE:20360122
 SUMMARY:Blue Monday
 DESCRIPTION:Blue Monday\, observed on January 18\, is a lighthearted holida
  y celebrated across the United States.\n\nhttps://todaycelebrates.com/holi
@@ -1426,6 +1481,21 @@ UID:break-the-monotony-day-20350818@todaycelebrates.com
 DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20350818
 DTEND;VALUE=DATE:20350819
+SUMMARY:Break The Monotony Day
+DESCRIPTION:Break The Monotony Day\, observed on August 21\, is a lighthear
+ ted holiday celebrated across the United States.\n\nhttps://todaycelebrate
+ s.com/holiday/break-the-monotony-day/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/break-the-monotony-day/
+CATEGORIES:Celebration
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:break-the-monotony-day-20360816@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20360816
+DTEND;VALUE=DATE:20360817
 SUMMARY:Break The Monotony Day
 DESCRIPTION:Break The Monotony Day\, observed on August 21\, is a lighthear
  ted holiday celebrated across the United States.\n\nhttps://todaycelebrate
@@ -1707,6 +1777,23 @@ UID:canadian-thanksgiving-day-20351008@todaycelebrates.com
 DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20351008
 DTEND;VALUE=DATE:20351009
+SUMMARY:Canadian Thanksgiving Day
+DESCRIPTION:Canadian Thanksgiving falls on the second Monday of October\, e
+ arlier than its U.S. counterpart\, and is traditionally a time for family 
+ gatherings and a harvest meal.\n\nhttps://todaycelebrates.com/holiday/cana
+ dian-thanksgiving-day/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/canadian-thanksgiving-day
+ /
+CATEGORIES:Celebration
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:canadian-thanksgiving-day-20361013@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20361013
+DTEND;VALUE=DATE:20361014
 SUMMARY:Canadian Thanksgiving Day
 DESCRIPTION:Canadian Thanksgiving falls on the second Monday of October\, e
  arlier than its U.S. counterpart\, and is traditionally a time for family 
@@ -2072,6 +2159,26 @@ CLASS:PUBLIC
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
+UID:chinese-new-year-20360128@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20360128
+DTEND;VALUE=DATE:20360129
+SUMMARY:Chinese New Year
+DESCRIPTION:Chinese New Year\, also called the Spring Festival\, opens the 
+ year in the traditional Chinese lunisolar calendar and runs fifteen days\,
+  from the reunion dinner on New Year's Eve to the Lantern Festival. Its da
+ te moves: the Congressional Research Service puts the start at the second 
+ new moon after the winter solstice\, which falls between January 21 and Fe
+ bruary 19. It is not a federal holiday in the United States\, though five 
+ states have given it official recognition of some kind.\n\nhttps://todayce
+ lebrates.com/holiday/chinese-new-year/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/chinese-new-year/
+CATEGORIES:Celebration
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
 UID:christmas-card-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20271209
@@ -2412,6 +2519,25 @@ UID:columbus-day-20351008@todaycelebrates.com
 DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20351008
 DTEND;VALUE=DATE:20351009
+SUMMARY:Columbus Day
+DESCRIPTION:Columbus Day falls on the second Monday in October and is one o
+ f the eleven legal public holidays named in federal law. Its statutory his
+ tory is much shorter than its popular one: Americans marked October 12 for
+  well over a century before Congress added the day to the federal list in 
+ 1968 — in the same act that moved it off October 12 and onto a Monday. M
+ any states and cities now observe Indigenous Peoples' Day instead.\n\nhttp
+ s://todaycelebrates.com/holiday/columbus-day/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/columbus-day/
+CATEGORIES:Celebration
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:columbus-day-20361013@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20361013
+DTEND;VALUE=DATE:20361014
 SUMMARY:Columbus Day
 DESCRIPTION:Columbus Day falls on the second Monday in October and is one o
  f the eleven legal public holidays named in federal law. Its statutory his
@@ -2870,6 +2996,27 @@ CLASS:PUBLIC
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
+UID:daylight-saving-time-ends-20361102@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20361102
+DTEND;VALUE=DATE:20361103
+SUMMARY:Daylight Saving Time Ends
+DESCRIPTION:Daylight Saving Time ends on the first Sunday in November\, whe
+ n clocks across most of the United States are set back one hour at 2:00 a.
+ m. daylight time\, which becomes 1:00 a.m. standard time. The schedule is 
+ federal law rather than custom: the dates have been fixed in the U.S. Code
+  since 1966 and have taken their present form since 2007. Hawaii and most 
+ of Arizona never moved their clocks forward in March\, so they have nothin
+ g to set back.\n\nhttps://todaycelebrates.com/holiday/daylight-saving-time
+ -ends/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/daylight-saving-time-ends
+ /
+CATEGORIES:Celebration
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
 UID:dictionary-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20271016
@@ -3115,6 +3262,26 @@ UID:diwali-20351030@todaycelebrates.com
 DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20351030
 DTEND;VALUE=DATE:20351031
+SUMMARY:Diwali
+DESCRIPTION:Diwali is the festival of lights: five days in autumn marked by
+  Hindus\, Jains\, Sikhs and some Buddhists\, and named for the Sanskrit di
+ pavali\, a row of lamps. Its date is set by a lunisolar calendar rather th
+ an the Gregorian one\, so it moves between mid-October and mid-November. I
+ n the United States it has recently become a legislated holiday as well as
+  a domestic one — New York City closes its public schools for it\, and P
+ ennsylvania has designated a state Diwali Day\, though without requiring a
+ nyone to close.\n\nhttps://todaycelebrates.com/holiday/diwali/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/diwali/
+CATEGORIES:Celebration
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:diwali-20361018@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20361018
+DTEND;VALUE=DATE:20361019
 SUMMARY:Diwali
 DESCRIPTION:Diwali is the festival of lights: five days in autumn marked by
   Hindus\, Jains\, Sikhs and some Buddhists\, and named for the Sanskrit di
@@ -3385,6 +3552,21 @@ UID:dyngus-day-20350326@todaycelebrates.com
 DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20350326
 DTEND;VALUE=DATE:20350327
+SUMMARY:Dyngus Day
+DESCRIPTION:Dyngus Day\, observed on March 29\, is a lighthearted holiday c
+ elebrated across the United States.\n\nhttps://todaycelebrates.com/holiday
+ /dyngus-day/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/dyngus-day/
+CATEGORIES:Celebration
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:dyngus-day-20360414@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20360414
+DTEND;VALUE=DATE:20360415
 SUMMARY:Dyngus Day
 DESCRIPTION:Dyngus Day\, observed on March 29\, is a lighthearted holiday c
  elebrated across the United States.\n\nhttps://todaycelebrates.com/holiday
@@ -3696,6 +3878,26 @@ UID:fathers-day-20350617@todaycelebrates.com
 DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20350617
 DTEND;VALUE=DATE:20350618
+SUMMARY:Father's Day
+DESCRIPTION:Father's Day falls on the third Sunday in June\, and it took mo
+ re than sixty years to get there. Sonora Smart Dodd proposed it in Spokane
+  in 1909\, after sitting through a Mother's Day sermon and thinking of her
+  own father\, a Civil War veteran who had raised his children alone\; the 
+ first service was held the following June. Congress did not give the day a
+  standing annual designation until 1972\, which makes it one of the slowes
+ t-moving holidays on the American calendar.\n\nhttps://todaycelebrates.com
+ /holiday/fathers-day/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/fathers-day/
+CATEGORIES:Celebration
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:fathers-day-20360615@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20360615
+DTEND;VALUE=DATE:20360616
 SUMMARY:Father's Day
 DESCRIPTION:Father's Day falls on the third Sunday in June\, and it took mo
  re than sixty years to get there. Sonora Smart Dodd proposed it in Spokane
@@ -4131,6 +4333,24 @@ CLASS:PUBLIC
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
+UID:friday-the-13th-20360613@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20360613
+DTEND;VALUE=DATE:20360614
+SUMMARY:Friday the 13th
+DESCRIPTION:Friday the 13th is the date most Americans know to be unlucky\,
+  and nearly everything commonly said about where it came from is wrong. It
+  is not medieval\, it has no demonstrable link to the Knights Templar\, an
+ d Library of Congress folklorists trace the belief no further back than 18
+ 30s France. Every year holds at least one and never more than three\; 2026
+  has three.\n\nhttps://todaycelebrates.com/holiday/friday-the-13th/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/friday-the-13th/
+CATEGORIES:Celebration
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
 UID:friendship-day-20270801@todaycelebrates.com
 DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20270801
@@ -4255,6 +4475,21 @@ UID:friendship-day-20350805@todaycelebrates.com
 DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20350805
 DTEND;VALUE=DATE:20350806
+SUMMARY:Friendship Day
+DESCRIPTION:Friendship Day\, observed on August 1\, is a lighthearted holid
+ ay celebrated across the United States.\n\nhttps://todaycelebrates.com/hol
+ iday/friendship-day/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/friendship-day/
+CATEGORIES:Celebration
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:friendship-day-20360803@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20360803
+DTEND;VALUE=DATE:20360804
 SUMMARY:Friendship Day
 DESCRIPTION:Friendship Day\, observed on August 1\, is a lighthearted holid
  ay celebrated across the United States.\n\nhttps://todaycelebrates.com/hol
@@ -4805,6 +5040,24 @@ CLASS:PUBLIC
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
+UID:green-monday-20361208@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20361208
+DTEND;VALUE=DATE:20361209
+SUMMARY:Green Monday
+DESCRIPTION:Green Monday is a retail marketing label rather than an observa
+ nce. eBay coined it in 2007 for what was then its best sales day of Decemb
+ er\, and it lands on the second Monday of the month — December 14 in 202
+ 6. Nothing closes\, nothing is commemorated\, and the more useful fact abo
+ ut the date is how little time is left to ship.\n\nhttps://todaycelebrates
+ .com/holiday/green-monday/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/green-monday/
+CATEGORIES:Celebration
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
 UID:groundhog-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20270202
@@ -4882,8 +5135,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:hogmanay@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
 SUMMARY:Hogmanay
 RRULE:FREQ=YEARLY
 DESCRIPTION:Hogmanay is the Scottish name for December 31 and for the celeb
@@ -5386,6 +5639,25 @@ CLASS:PUBLIC
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
+UID:indigenous-peoples-day-20361013@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20361013
+DTEND;VALUE=DATE:20361014
+SUMMARY:Indigenous Peoples' Day
+DESCRIPTION:Indigenous Peoples' Day is observed on the second Monday in Oct
+ ober\, the same day as the federal Columbus Day holiday\, and in a great m
+ any places it is marked instead of it. It began as a municipal decision: i
+ n 1992\, weeks before the 500th anniversary of Columbus's arrival\, Berkel
+ ey\, California renamed the day — the first city in the United States to
+  do so. It is not itself a federal holiday.\n\nhttps://todaycelebrates.com
+ /holiday/indigenous-peoples-day/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/indigenous-peoples-day/
+CATEGORIES:Celebration
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
 UID:information-overload-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20271020
@@ -5767,6 +6039,22 @@ UID:international-cherry-pit-spitting-day-20350707@todaycelebrates.com
 DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20350707
 DTEND;VALUE=DATE:20350708
+SUMMARY:International Cherry Pit Spitting Day
+DESCRIPTION:International Cherry Pit Spitting Day\, observed on July 3\, is
+  a lighthearted holiday celebrated across the United States.\n\nhttps://to
+ daycelebrates.com/holiday/international-cherry-pit-spitting-day/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/international-cherry-pit-
+ spitting-day/
+CATEGORIES:Celebration
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:international-cherry-pit-spitting-day-20360705@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20360705
+DTEND;VALUE=DATE:20360706
 SUMMARY:International Cherry Pit Spitting Day
 DESCRIPTION:International Cherry Pit Spitting Day\, observed on July 3\, is
   a lighthearted holiday celebrated across the United States.\n\nhttps://to
@@ -6645,6 +6933,25 @@ CLASS:PUBLIC
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
+UID:labor-day-20360901@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20360901
+DTEND;VALUE=DATE:20360902
+SUMMARY:Labor Day
+DESCRIPTION:Labor Day falls on the first Monday in September and honors the
+  American labor movement and the people whose work built the country. It b
+ egan as a union parade in New York City on a Tuesday in September 1882\, s
+ pread one state legislature at a time through the 1880s\, and became a fed
+ eral holiday in June 1894 — in the middle of a national railroad strike 
+ that federal troops had been sent to break. The timing is part of the stor
+ y\, not a coincidence.\n\nhttps://todaycelebrates.com/holiday/labor-day/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/labor-day/
+CATEGORIES:Celebration
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
 UID:lame-duck-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20270206
@@ -6911,8 +7218,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:make-up-your-mind-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
 SUMMARY:Make Up Your Mind Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:Make Up Your Mind Day\, observed on December 31\, is a lighthea
@@ -7146,6 +7453,25 @@ UID:mardi-gras-20350206@todaycelebrates.com
 DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20350206
 DTEND;VALUE=DATE:20350207
+SUMMARY:Mardi Gras
+DESCRIPTION:Mardi Gras is Shrove Tuesday\, the day immediately before Ash W
+ ednesday\, and the last day of the Carnival season. In Louisiana it is not
+  a figure of speech but a statutory one: state law lists "the day of Mardi
+  Gras" among the state's days of public rest and legal holidays. Almost ev
+ erything Americans picture when they hear the word — krewes\, floats\, p
+ urple and green and gold — was worked out in New Orleans between the 185
+ 0s and the 1880s.\n\nhttps://todaycelebrates.com/holiday/mardi-gras/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/mardi-gras/
+CATEGORIES:Celebration
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:mardi-gras-20360226@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20360226
+DTEND;VALUE=DATE:20360227
 SUMMARY:Mardi Gras
 DESCRIPTION:Mardi Gras is Shrove Tuesday\, the day immediately before Ash W
  ednesday\, and the last day of the Carnival season. In Louisiana it is not
@@ -7432,6 +7758,25 @@ UID:mothers-day-20350513@todaycelebrates.com
 DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20350513
 DTEND;VALUE=DATE:20350514
+SUMMARY:Mother's Day
+DESCRIPTION:Mother's Day falls on the second Sunday in May\, a date Congres
+ s fixed in 1914\, and it was the work of one woman who spent much of the r
+ est of her life objecting to what it became. Anna Jarvis built it as a mem
+ orial to her own mother and insisted on the singular possessive: one mothe
+ r\, your mother\, not a general tribute to motherhood. The apostrophe held
+ . Almost nothing else she wanted did.\n\nhttps://todaycelebrates.com/holid
+ ay/mothers-day/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/mothers-day/
+CATEGORIES:Celebration
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:mothers-day-20360511@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20360511
+DTEND;VALUE=DATE:20360512
 SUMMARY:Mother's Day
 DESCRIPTION:Mother's Day falls on the second Sunday in May\, a date Congres
  s fixed in 1914\, and it was the work of one woman who spent much of the r
@@ -8216,6 +8561,22 @@ UID:national-build-a-scarecrow-day-20350701@todaycelebrates.com
 DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20350701
 DTEND;VALUE=DATE:20350702
+SUMMARY:National Build a Scarecrow Day
+DESCRIPTION:National Build a Scarecrow Day\, observed on July 4\, is a ligh
+ thearted holiday celebrated across the United States.\n\nhttps://todaycele
+ brates.com/holiday/national-build-a-scarecrow-day/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/national-build-a-scarecro
+ w-day/
+CATEGORIES:Celebration
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:national-build-a-scarecrow-day-20360706@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20360706
+DTEND;VALUE=DATE:20360707
 SUMMARY:National Build a Scarecrow Day
 DESCRIPTION:National Build a Scarecrow Day\, observed on July 4\, is a ligh
  thearted holiday celebrated across the United States.\n\nhttps://todaycele
@@ -12184,8 +12545,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:new-years-eve@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
 SUMMARY:New Year's Eve
 RRULE:FREQ=YEARLY
 DESCRIPTION:New Year's Eve is December 31\, and in the United States it hol
@@ -12511,6 +12872,25 @@ CLASS:PUBLIC
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
+UID:oktoberfest-starts-in-germany-20360920@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20360920
+DTEND;VALUE=DATE:20360921
+SUMMARY:Oktoberfest (starts in Germany)
+DESCRIPTION:Oktoberfest begins in September\, which is the first thing wort
+ h knowing about it. The festival opens on the Theresienwiese in Munich on 
+ the first Saturday after September 15 and runs to the first Sunday in Octo
+ ber — a window the city moved earlier in 1872 to catch better weather. T
+ he name stayed where the calendar used to be.\n\nhttps://todaycelebrates.c
+ om/holiday/oktoberfest-starts-in-germany/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/oktoberfest-starts-in-ger
+ many/
+CATEGORIES:Celebration
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
 UID:old-farmers-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20271012
@@ -12710,6 +13090,21 @@ CLASS:PUBLIC
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
+UID:oranges-and-lemons-day-20360320@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20360320
+DTEND;VALUE=DATE:20360321
+SUMMARY:Oranges and Lemons Day
+DESCRIPTION:Oranges and Lemons Day\, observed on March 18\, is a lightheart
+ ed holiday celebrated across the United States.\n\nhttps://todaycelebrates
+ .com/holiday/oranges-and-lemons-day/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/oranges-and-lemons-day/
+CATEGORIES:Celebration
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
 UID:orthodox-christmas-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20270107
@@ -12850,6 +13245,21 @@ UID:ostara-20350320@todaycelebrates.com
 DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20350320
 DTEND;VALUE=DATE:20350321
+SUMMARY:Ostara
+DESCRIPTION:Ostara\, observed on March 20\, is a lighthearted holiday celeb
+ rated across the United States.\n\nhttps://todaycelebrates.com/holiday/ost
+ ara/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/ostara/
+CATEGORIES:Celebration
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:ostara-20360319@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20360319
+DTEND;VALUE=DATE:20360320
 SUMMARY:Ostara
 DESCRIPTION:Ostara\, observed on March 20\, is a lighthearted holiday celeb
  rated across the United States.\n\nhttps://todaycelebrates.com/holiday/ost
@@ -13738,6 +14148,25 @@ CLASS:PUBLIC
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
+UID:rosh-hashanah-20360922@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20360922
+DTEND;VALUE=DATE:20360923
+SUMMARY:Rosh Hashanah
+DESCRIPTION:Rosh Hashanah is the Jewish New Year\, observed on the first an
+ d second days of Tishri and beginning at sunset the evening before the dat
+ e a civil calendar shows. It opens the ten days of repentance that close w
+ ith Yom Kippur\, and it falls in the seventh month of the Hebrew calendar 
+ rather than the first. The Torah commands the day but never calls it a new
+  year\; the name\, and the idea\, belong to the rabbis who compiled the Mi
+ shnah.\n\nhttps://todaycelebrates.com/holiday/rosh-hashanah/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/rosh-hashanah/
+CATEGORIES:Celebration
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
 UID:sacagawea-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20271220
@@ -14077,6 +14506,21 @@ UID:sisters-day-20350805@todaycelebrates.com
 DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20350805
 DTEND;VALUE=DATE:20350806
+SUMMARY:Sisters' Day
+DESCRIPTION:Sisters' Day\, observed on August 1\, is a lighthearted holiday
+  celebrated across the United States.\n\nhttps://todaycelebrates.com/holid
+ ay/sisters-day/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/sisters-day/
+CATEGORIES:Celebration
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:sisters-day-20360803@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20360803
+DTEND;VALUE=DATE:20360804
 SUMMARY:Sisters' Day
 DESCRIPTION:Sisters' Day\, observed on August 1\, is a lighthearted holiday
   celebrated across the United States.\n\nhttps://todaycelebrates.com/holid
@@ -14564,6 +15008,21 @@ CLASS:PUBLIC
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
+UID:stir-up-sunday-20361123@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20361123
+DTEND;VALUE=DATE:20361124
+SUMMARY:Stir-up Sunday
+DESCRIPTION:Stir-up Sunday\, observed on November 22\, is a lighthearted ho
+ liday celebrated across the United States.\n\nhttps://todaycelebrates.com/
+ holiday/stir-up-sunday/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/stir-up-sunday/
+CATEGORIES:Celebration
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
 UID:sunglasses-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20270627
@@ -14704,6 +15163,21 @@ UID:super-saturday-20351222@todaycelebrates.com
 DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20351222
 DTEND;VALUE=DATE:20351223
+SUMMARY:Super Saturday
+DESCRIPTION:Super Saturday\, observed on December 19\, is a lighthearted ho
+ liday celebrated across the United States.\n\nhttps://todaycelebrates.com/
+ holiday/super-saturday/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/super-saturday/
+CATEGORIES:Celebration
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:super-saturday-20361220@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20361220
+DTEND;VALUE=DATE:20361221
 SUMMARY:Super Saturday
 DESCRIPTION:Super Saturday\, observed on December 19\, is a lighthearted ho
  liday celebrated across the United States.\n\nhttps://todaycelebrates.com/
@@ -14863,6 +15337,22 @@ UID:sweetest-day-20351020@todaycelebrates.com
 DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20351020
 DTEND;VALUE=DATE:20351021
+SUMMARY:Sweetest Day
+DESCRIPTION:Sweetest Day\, observed the third Saturday of October mainly in
+  the Midwest and Northeast U.S.\, is a day to show appreciation for friend
+ s\, family\, and loved ones with small acts of kindness or sweets.\n\nhttp
+ s://todaycelebrates.com/holiday/sweetest-day/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/sweetest-day/
+CATEGORIES:Celebration
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:sweetest-day-20361018@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20361018
+DTEND;VALUE=DATE:20361019
 SUMMARY:Sweetest Day
 DESCRIPTION:Sweetest Day\, observed the third Saturday of October mainly in
   the Midwest and Northeast U.S.\, is a day to show appreciation for friend
@@ -15211,6 +15701,25 @@ CLASS:PUBLIC
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
+UID:thanksgiving-day-20361127@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20361127
+DTEND;VALUE=DATE:20361128
+SUMMARY:Thanksgiving Day
+DESCRIPTION:Thanksgiving falls on the fourth Thursday of November — Novem
+ ber 26 in 2026 — and is a federal holiday. The story most people know\, 
+ a 1621 feast at Plymouth\, rests on a single eyewitness letter that never 
+ uses the word. The national holiday itself came later and more bureaucrati
+ cally: presidential proclamations\, a magazine editor's years-long campaig
+ n\, a Civil War\, and a 1941 argument over the Christmas shopping calendar
+ .\n\nhttps://todaycelebrates.com/holiday/thanksgiving-day/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/thanksgiving-day/
+CATEGORIES:Celebration
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
 UID:the-first-day-of-spring-20270320@todaycelebrates.com
 DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20270320
@@ -15335,6 +15844,21 @@ UID:the-first-day-of-spring-20350320@todaycelebrates.com
 DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20350320
 DTEND;VALUE=DATE:20350321
+SUMMARY:The First Day of Spring
+DESCRIPTION:The First Day of Spring\, observed on March 20\, is a lighthear
+ ted holiday celebrated across the United States.\n\nhttps://todaycelebrate
+ s.com/holiday/the-first-day-of-spring/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/the-first-day-of-spring/
+CATEGORIES:Celebration
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:the-first-day-of-spring-20360319@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20360319
+DTEND;VALUE=DATE:20360320
 SUMMARY:The First Day of Spring
 DESCRIPTION:The First Day of Spring\, observed on March 20\, is a lighthear
  ted holiday celebrated across the United States.\n\nhttps://todaycelebrate
@@ -15535,6 +16059,27 @@ CLASS:PUBLIC
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
+UID:the-start-of-hanukkah-20361213@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20361213
+DTEND;VALUE=DATE:20361214
+SUMMARY:The Start of Hanukkah
+DESCRIPTION:Hanukkah is an eight-night festival that begins on 25 Kislev an
+ d marks the rededication of the Second Temple in Jerusalem after the Macca
+ bean revolt. A day in the Hebrew calendar begins at sundown\, so the first
+  candle is lit on the evening the festival opens — the date listed here 
+ — while 25 Kislev itself is the Gregorian day that follows. It was for m
+ ost of its history a minor holiday\; its prominence in American life is a 
+ nineteenth- and twentieth-century development\, and its nearness to Decemb
+ er 25 has a good deal to do with that.\n\nhttps://todaycelebrates.com/holi
+ day/the-start-of-hanukkah/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/the-start-of-hanukkah/
+CATEGORIES:Celebration
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
 UID:thumb-appreciation-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20270218
@@ -15718,6 +16263,24 @@ UID:tie-one-on-day-20351121@todaycelebrates.com
 DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20351121
 DTEND;VALUE=DATE:20351122
+SUMMARY:Tie One On Day
+DESCRIPTION:Tie One On Day falls on the day before Thanksgiving\, which put
+ s it on November 25 in 2026\, and despite the name it has nothing to do wi
+ th drinking. The "one" is an apron. EllynAnne Geisel\, a Colorado writer a
+ nd apron collector\, began the day after she wrapped a baked good in an ap
+ ron\, tucked in a note\, and gave it to a neighbor who was having a hard t
+ ime.\n\nhttps://todaycelebrates.com/holiday/tie-one-on-day/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/tie-one-on-day/
+CATEGORIES:Celebration
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tie-one-on-day-20361126@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20361126
+DTEND;VALUE=DATE:20361127
 SUMMARY:Tie One On Day
 DESCRIPTION:Tie One On Day falls on the day before Thanksgiving\, which put
  s it on November 25 in 2026\, and despite the name it has nothing to do wi
@@ -16017,6 +16580,25 @@ UID:u-s-general-election-day-20351106@todaycelebrates.com
 DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20351106
 DTEND;VALUE=DATE:20351107
+SUMMARY:U.S. General Election Day
+DESCRIPTION:U.S. General Election Day falls on the Tuesday after the first 
+ Monday in November\, which pins it somewhere between November 2 and Novemb
+ er 8. It is the day Americans elect members of Congress and\, every fourth
+  year\, the presidential electors who formally choose the president. Three
+  separate federal statutes\, passed seventy years apart\, are what put all
+  of that on the same Tuesday.\n\nhttps://todaycelebrates.com/holiday/u-s-g
+ eneral-election-day/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/u-s-general-election-day/
+CATEGORIES:Celebration
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:u-s-general-election-day-20361104@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20361104
+DTEND;VALUE=DATE:20361105
 SUMMARY:U.S. General Election Day
 DESCRIPTION:U.S. General Election Day falls on the Tuesday after the first 
  Monday in November\, which pins it somewhere between November 2 and Novemb
@@ -16999,8 +17581,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:world-peace-meditation-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
 SUMMARY:World Peace Meditation Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:World Peace Meditation Day falls on December 31 and\, unusually
@@ -17549,6 +18131,21 @@ CLASS:PUBLIC
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
+UID:yule-20361221@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20361221
+DTEND;VALUE=DATE:20361222
+SUMMARY:Yule
+DESCRIPTION:Yule\, observed on December 21\, is a lighthearted holiday cele
+ brated across the United States.\n\nhttps://todaycelebrates.com/holiday/yu
+ le/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/yule/
+CATEGORIES:Celebration
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
 UID:kwanzaa-20261226@todaycelebrates.com
 DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20261226
@@ -17724,6 +18321,25 @@ UID:kwanzaa-20351226@todaycelebrates.com
 DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20351226
 DTEND;VALUE=DATE:20360102
+SUMMARY:Kwanzaa
+DESCRIPTION:Kwanzaa runs for seven days\, from December 26 through January 
+ 1\, and is an African American and Pan-African holiday organized around se
+ ven principles rather than a single event. Maulana Karenga created it in 1
+ 966\, which makes it unusual among holidays: its founder is living\, has p
+ ublished a book on it\, and maintains an authoritative account of what it 
+ is. One thing it is not\, on his own insistence\, is a substitute for Chri
+ stmas.\n\nhttps://todaycelebrates.com/holiday/kwanzaa/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/kwanzaa/
+CATEGORIES:Celebration
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:kwanzaa-20361226@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20361226
+DTEND;VALUE=DATE:20370102
 SUMMARY:Kwanzaa
 DESCRIPTION:Kwanzaa runs for seven days\, from December 26 through January 
  1\, and is an African American and Pan-African holiday organized around se

@@ -154,4 +154,20 @@ TRANSP:TRANSPARENT
 CLASS:PUBLIC
 SEQUENCE:0
 END:VEVENT
+BEGIN:VEVENT
+UID:earth-hour-20360329@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20360329
+DTEND;VALUE=DATE:20360330
+SUMMARY:Earth Hour
+DESCRIPTION:Earth Hour is a nature-focused observance on March 27\, celebra
+ ted across the United States to draw attention to the plant\, animal\, or 
+ landscape at its center.\n\nhttps://todaycelebrates.com/holiday/earth-hour
+ /
+URL;VALUE=URI:https://todaycelebrates.com/holiday/earth-hour/
+CATEGORIES:Nature
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
 END:VCALENDAR

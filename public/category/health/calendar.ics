@@ -201,6 +201,23 @@ CLASS:PUBLIC
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
+UID:american-diabetes-association-alert-day-20360325@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20360325
+DTEND;VALUE=DATE:20360326
+SUMMARY:American Diabetes Association Alert Day
+DESCRIPTION:American Diabetes Association Alert Day\, observed on March 23\
+ , encourages people across the United States to focus on health and wellbe
+ ing.\n\nhttps://todaycelebrates.com/holiday/american-diabetes-association-
+ alert-day/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/american-diabetes-associa
+ tion-alert-day/
+CATEGORIES:Health
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
 UID:annual-medical-checkup-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20270811
@@ -544,6 +561,25 @@ UID:great-american-smokeout-20351115@todaycelebrates.com
 DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20351115
 DTEND;VALUE=DATE:20351116
+SUMMARY:Great American Smokeout
+DESCRIPTION:The Great American Smokeout is the American Cancer Society's an
+ nual invitation to people who smoke to stop for one day\, on the premise t
+ hat a single fixed date is a plan someone can actually start on. It falls 
+ on the third Thursday of November\, which in 2026 is November 19. The Soci
+ ety has run it nationally since 1977\, a year after a California event per
+ suaded close to a million people to quit for the day.\n\nhttps://todaycele
+ brates.com/holiday/great-american-smokeout/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/great-american-smokeout/
+CATEGORIES:Health
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:great-american-smokeout-20361120@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20361120
+DTEND;VALUE=DATE:20361121
 SUMMARY:Great American Smokeout
 DESCRIPTION:The Great American Smokeout is the American Cancer Society's an
  nual invitation to people who smoke to stop for one day\, on the premise t
@@ -1617,6 +1653,22 @@ CLASS:PUBLIC
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
+UID:national-walk-to-work-day-20360404@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20360404
+DTEND;VALUE=DATE:20360405
+SUMMARY:National Walk to Work Day
+DESCRIPTION:National Walk to Work Day\, observed on April 2\, encourages pe
+ ople across the United States to focus on health and wellbeing.\n\nhttps:/
+ /todaycelebrates.com/holiday/national-walk-to-work-day/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/national-walk-to-work-day
+ /
+CATEGORIES:Health
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
 UID:national-wear-red-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20270205
@@ -1814,6 +1866,22 @@ UID:national-womans-heart-day-20350202@todaycelebrates.com
 DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20350202
 DTEND;VALUE=DATE:20350203
+SUMMARY:National Woman's Heart Day
+DESCRIPTION:National Woman's Heart Day\, observed on February 19\, encourag
+ es people across the United States to focus on health and wellbeing.\n\nht
+ tps://todaycelebrates.com/holiday/national-womans-heart-day/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/national-womans-heart-day
+ /
+CATEGORIES:Health
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:national-womans-heart-day-20360201@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20360201
+DTEND;VALUE=DATE:20360202
 SUMMARY:National Woman's Heart Day
 DESCRIPTION:National Woman's Heart Day\, observed on February 19\, encourag
  es people across the United States to focus on health and wellbeing.\n\nht
@@ -2598,6 +2666,21 @@ CLASS:PUBLIC
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
+UID:world-sleep-day-20360314@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20360314
+DTEND;VALUE=DATE:20360315
+SUMMARY:World Sleep Day
+DESCRIPTION:World Sleep Day\, observed on March 19\, encourages people acro
+ ss the United States to focus on health and wellbeing.\n\nhttps://todaycel
+ ebrates.com/holiday/world-sleep-day/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/world-sleep-day/
+CATEGORIES:Health
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
 UID:world-teen-mental-wellness-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20270302
@@ -2747,6 +2830,22 @@ UID:american-heart-month-20350201@todaycelebrates.com
 DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20350201
 DTEND;VALUE=DATE:20350301
+SUMMARY:American Heart Month
+DESCRIPTION:February is American Heart Month. A joint resolution of Congres
+ s approved December 30\, 1963\, asks the president to proclaim it every ye
+ ar\, and Lyndon B. Johnson proclaimed the first\, for February 1964\, the 
+ same day.\n\nhttps://todaycelebrates.com/holiday/american-heart-month/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/american-heart-month/
+CATEGORIES:Health
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:american-heart-month-20360201@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20360201
+DTEND;VALUE=DATE:20360301
 SUMMARY:American Heart Month
 DESCRIPTION:February is American Heart Month. A joint resolution of Congres
  s approved December 30\, 1963\, asks the president to proclaim it every ye
@@ -2912,6 +3011,23 @@ CLASS:PUBLIC
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
+UID:cervical-health-awareness-month-20360101@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20360101
+DTEND;VALUE=DATE:20360201
+SUMMARY:Cervical Health Awareness Month
+DESCRIPTION:January is Cervical Health Awareness Month\, designated by the 
+ United States Congress. The National Cervical Cancer Coalition and its loc
+ al chapters use the month to highlight issues related to cervical cancer.\
+ n\nhttps://todaycelebrates.com/holiday/cervical-health-awareness-month/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/cervical-health-awareness
+ -month/
+CATEGORIES:Health
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
 UID:dry-january-20270101@todaycelebrates.com
 DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20270101
@@ -3044,6 +3160,22 @@ UID:dry-january-20350101@todaycelebrates.com
 DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20350101
 DTEND;VALUE=DATE:20350201
+SUMMARY:Dry January
+DESCRIPTION:Dry January is a challenge to go without alcohol for the whole 
+ of January. It is run by the British charity Alcohol Change UK\, and the f
+ irst challenge\, in 2013\, had 4\,000 participants.\n\nhttps://todaycelebr
+ ates.com/holiday/dry-january/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/dry-january/
+CATEGORIES:Health
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:dry-january-20360101@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20360101
+DTEND;VALUE=DATE:20360201
 SUMMARY:Dry January
 DESCRIPTION:Dry January is a challenge to go without alcohol for the whole 
  of January. It is run by the British charity Alcohol Change UK\, and the f
@@ -3196,6 +3328,23 @@ UID:national-blood-donor-month-20350101@todaycelebrates.com
 DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20350101
 DTEND;VALUE=DATE:20350201
+SUMMARY:National Blood Donor Month
+DESCRIPTION:January is National Blood Donor Month. President Richard Nixon 
+ proclaimed the first one\, for January 1970\, on December 31\, 1969\, to p
+ ay tribute to voluntary blood donors and encourage new donors to join.\n\n
+ https://todaycelebrates.com/holiday/national-blood-donor-month/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/national-blood-donor-mont
+ h/
+CATEGORIES:Health
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:national-blood-donor-month-20360101@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20360101
+DTEND;VALUE=DATE:20360201
 SUMMARY:National Blood Donor Month
 DESCRIPTION:January is National Blood Donor Month. President Richard Nixon 
  proclaimed the first one\, for January 1970\, on December 31\, 1969\, to p

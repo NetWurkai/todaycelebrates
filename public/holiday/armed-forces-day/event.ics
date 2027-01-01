@@ -149,4 +149,19 @@ TRANSP:TRANSPARENT
 CLASS:PUBLIC
 SEQUENCE:0
 END:VEVENT
+BEGIN:VEVENT
+UID:armed-forces-day-20360517@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20360517
+DTEND;VALUE=DATE:20360518
+SUMMARY:Armed Forces Day
+DESCRIPTION:Armed Forces Day\, observed on May 15\, encourages people acros
+ s the United States to pause and recognize the people and causes behind th
+ e day.\n\nhttps://todaycelebrates.com/holiday/armed-forces-day/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/armed-forces-day/
+CATEGORIES:Community
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
 END:VCALENDAR

@@ -232,6 +232,26 @@ CLASS:PUBLIC
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
+UID:beaujolais-nouveau-day-20361120@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20361120
+DTEND;VALUE=DATE:20361121
+SUMMARY:Beaujolais Nouveau Day
+DESCRIPTION:Beaujolais Nouveau Day is the single date on which the year's B
+ eaujolais Nouveau may go on sale — a young red wine bottled weeks after 
+ the harvest\, released on the third Thursday of November\, which in 2026 i
+ s November 19. The date is a rule rather than a marketing choice: Inter Be
+ aujolais\, the region's trade body\, traces it to a French decree of 1985.
+  In 2022\, 16.5 million bottles of Beaujolais and Beaujolais Villages Nouv
+ eaux were sold\, 6.5 million of them exported to more than 100 countries.\
+ n\nhttps://todaycelebrates.com/holiday/beaujolais-nouveau-day/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/beaujolais-nouveau-day/
+CATEGORIES:Beer
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
 UID:beer-can-appreciation-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20270124
@@ -639,9 +659,11 @@ DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:National Bloody Mary Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:National Bloody Mary Day is a drinks-focused observance on Janu
- ary 1\, celebrated by beer and craft-brewery fans across the United States
- .\n\nhttps://todaycelebrates.com/holiday/national-bloody-mary-day/
+DESCRIPTION:National Bloody Mary Day falls on January 1\, for the obvious r
+ eason\, placed there by nobody anyone can name. The drink's own origin is 
+ not much better attested: the most widely repeated account comes from the 
+ hotel that serves it.\n\nhttps://todaycelebrates.com/holiday/national-bloo
+ dy-mary-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-bloody-mary-day/
 CATEGORIES:Beer
 TRANSP:TRANSPARENT
@@ -683,8 +705,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-champagne-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
 SUMMARY:National Champagne Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:National Champagne Day falls on December 31\, and nothing relia
@@ -1527,6 +1549,21 @@ UID:small-brewery-sunday-20351125@todaycelebrates.com
 DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20351125
 DTEND;VALUE=DATE:20351126
+SUMMARY:Small Brewery Sunday
+DESCRIPTION:Small Brewery Sunday is a drinks-focused observance on November
+  29\, celebrated by beer and craft-brewery fans across the United States.\
+ n\nhttps://todaycelebrates.com/holiday/small-brewery-sunday/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/small-brewery-sunday/
+CATEGORIES:Beer
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:small-brewery-sunday-20361130@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20361130
+DTEND;VALUE=DATE:20361201
 SUMMARY:Small Brewery Sunday
 DESCRIPTION:Small Brewery Sunday is a drinks-focused observance on November
   29\, celebrated by beer and craft-brewery fans across the United States.\

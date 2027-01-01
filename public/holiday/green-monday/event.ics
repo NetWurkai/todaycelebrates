@@ -174,4 +174,22 @@ TRANSP:TRANSPARENT
 CLASS:PUBLIC
 SEQUENCE:0
 END:VEVENT
+BEGIN:VEVENT
+UID:green-monday-20361208@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20361208
+DTEND;VALUE=DATE:20361209
+SUMMARY:Green Monday
+DESCRIPTION:Green Monday is a retail marketing label rather than an observa
+ nce. eBay coined it in 2007 for what was then its best sales day of Decemb
+ er\, and it lands on the second Monday of the month — December 14 in 202
+ 6. Nothing closes\, nothing is commemorated\, and the more useful fact abo
+ ut the date is how little time is left to ship.\n\nhttps://todaycelebrates
+ .com/holiday/green-monday/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/green-monday/
+CATEGORIES:Celebration
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
 END:VCALENDAR

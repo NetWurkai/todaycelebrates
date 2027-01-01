@@ -184,4 +184,23 @@ TRANSP:TRANSPARENT
 CLASS:PUBLIC
 SEQUENCE:0
 END:VEVENT
+BEGIN:VEVENT
+UID:easter-sunday-20360413@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20360413
+DTEND;VALUE=DATE:20360414
+SUMMARY:Easter Sunday
+DESCRIPTION:Easter Sunday is the central feast of the Christian year\, mark
+ ing the resurrection of Jesus\, and it is the one major American holiday w
+ hose date is computed rather than looked up: it can land anywhere from Mar
+ ch 22 to April 25. Much of the folklore attached to it\, including the sto
+ ry about a pagan goddess named Eostre and her sacred hare\, does not survi
+ ve a look at the sources.\n\nhttps://todaycelebrates.com/holiday/easter-su
+ nday/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/easter-sunday/
+CATEGORIES:Community
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
 END:VCALENDAR

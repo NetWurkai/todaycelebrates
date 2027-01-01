@@ -148,4 +148,19 @@ TRANSP:TRANSPARENT
 CLASS:PUBLIC
 SEQUENCE:0
 END:VEVENT
+BEGIN:VEVENT
+UID:stepmothers-day-20360518@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20360518
+DTEND;VALUE=DATE:20360519
+SUMMARY:Stepmother's Day
+DESCRIPTION:Stepmother's Day\, observed on May 16\, encourages people acros
+ s the United States to pause and recognize the people and causes behind th
+ e day.\n\nhttps://todaycelebrates.com/holiday/stepmothers-day/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/stepmothers-day/
+CATEGORIES:Community
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
 END:VCALENDAR

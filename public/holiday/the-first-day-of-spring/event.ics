@@ -149,4 +149,19 @@ TRANSP:TRANSPARENT
 CLASS:PUBLIC
 SEQUENCE:0
 END:VEVENT
+BEGIN:VEVENT
+UID:the-first-day-of-spring-20360319@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20360319
+DTEND;VALUE=DATE:20360320
+SUMMARY:The First Day of Spring
+DESCRIPTION:The First Day of Spring\, observed on March 20\, is a lighthear
+ ted holiday celebrated across the United States.\n\nhttps://todaycelebrate
+ s.com/holiday/the-first-day-of-spring/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/the-first-day-of-spring/
+CATEGORIES:Celebration
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
 END:VCALENDAR

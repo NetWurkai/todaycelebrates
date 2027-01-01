@@ -15,24 +15,6 @@ SOURCE;VALUE=URI:https://todaycelebrates.com/holiday/national-impaired-driv
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:national-impaired-driving-prevention-month-20261201@todaycelebrates.com
-DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20270101
-SUMMARY:National Impaired Driving Prevention Month
-DESCRIPTION:December is National Impaired Driving Prevention Month\, a nati
- onal observance against driving under the influence of alcohol and drugs. 
- The most recent presidential message recognizing it was issued on December
-  5\, 2025.\n\nhttps://todaycelebrates.com/holiday/national-impaired-drivin
- g-prevention-month/
-URL;VALUE=URI:https://todaycelebrates.com/holiday/national-impaired-driving
- -prevention-month/
-CATEGORIES:Community
-TRANSP:TRANSPARENT
-CLASS:PUBLIC
-SEQUENCE:0
-END:VEVENT
-BEGIN:VEVENT
 UID:national-impaired-driving-prevention-month-20271201@todaycelebrates.com
 DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20271201
@@ -181,6 +163,24 @@ UID:national-impaired-driving-prevention-month-20351201@todaycelebrates.com
 DTSTAMP:20261014T000000Z
 DTSTART;VALUE=DATE:20351201
 DTEND;VALUE=DATE:20360101
+SUMMARY:National Impaired Driving Prevention Month
+DESCRIPTION:December is National Impaired Driving Prevention Month\, a nati
+ onal observance against driving under the influence of alcohol and drugs. 
+ The most recent presidential message recognizing it was issued on December
+  5\, 2025.\n\nhttps://todaycelebrates.com/holiday/national-impaired-drivin
+ g-prevention-month/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/national-impaired-driving
+ -prevention-month/
+CATEGORIES:Community
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:national-impaired-driving-prevention-month-20361201@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20361201
+DTEND;VALUE=DATE:20370101
 SUMMARY:National Impaired Driving Prevention Month
 DESCRIPTION:December is National Impaired Driving Prevention Month\, a nati
  onal observance against driving under the influence of alcohol and drugs. 

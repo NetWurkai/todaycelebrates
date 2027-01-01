@@ -185,4 +185,23 @@ TRANSP:TRANSPARENT
 CLASS:PUBLIC
 SEQUENCE:0
 END:VEVENT
+BEGIN:VEVENT
+UID:national-teacher-appreciation-week-20360505@todaycelebrates.com
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20360505
+DTEND;VALUE=DATE:20360506
+SUMMARY:National Teacher Appreciation Week
+DESCRIPTION:National Teacher Appreciation Week runs Monday through Friday o
+ f the first full week of May\, with National Teacher Appreciation Day on t
+ he Tuesday. The National Education Association established the week in 198
+ 5\, in the same decision that moved the single day out of March. The date 
+ on this page is the Monday the week opens.\n\nhttps://todaycelebrates.com/
+ holiday/national-teacher-appreciation-week/
+URL;VALUE=URI:https://todaycelebrates.com/holiday/national-teacher-apprecia
+ tion-week/
+CATEGORIES:Kids & Family
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+SEQUENCE:0
+END:VEVENT
 END:VCALENDAR
