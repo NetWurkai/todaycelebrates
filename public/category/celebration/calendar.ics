@@ -2571,8 +2571,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:commitment-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20270101
-DTEND;VALUE=DATE:20270102
+DTSTART;VALUE=DATE:20280101
+DTEND;VALUE=DATE:20280102
 SUMMARY:Commitment Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:Commitment Day\, observed on January 1\, is a lighthearted holi
@@ -4523,9 +4523,13 @@ DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:Fruitcake Toss Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:Fruitcake Toss Day\, observed on January 2\, is a lighthearted 
- holiday celebrated across the United States.\n\nhttps://todaycelebrates.co
- m/holiday/fruitcake-toss-day/
+DESCRIPTION:Fruitcake Toss Day marks a post-holiday custom with a simple pr
+ emise: a fruitcake nobody wanted makes a better projectile than a dessert.
+  No founder\, sponsor or first year can be sourced for the observance itse
+ lf. The festival behind it is real and well documented — the Great Fruit
+ cake Toss in Manitou Springs\, Colorado\, which began in 1996\, was cancel
+ ed\, and came back.\n\nhttps://todaycelebrates.com/holiday/fruitcake-toss-
+ day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/fruitcake-toss-day/
 CATEGORIES:Celebration
 TRANSP:TRANSPARENT
@@ -9791,8 +9795,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-hangover-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20270101
-DTEND;VALUE=DATE:20270102
+DTSTART;VALUE=DATE:20280101
+DTEND;VALUE=DATE:20280102
 SUMMARY:National Hangover Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:National Hangover Day\, observed on January 1\, is a lightheart
@@ -12525,8 +12529,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:new-years-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20270101
-DTEND;VALUE=DATE:20270102
+DTSTART;VALUE=DATE:20280101
+DTEND;VALUE=DATE:20280102
 SUMMARY:New Year's Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:New Year's Day falls on January 1\, which is an administrative 
@@ -18140,25 +18144,6 @@ DESCRIPTION:Yule\, observed on December 21\, is a lighthearted holiday cele
  brated across the United States.\n\nhttps://todaycelebrates.com/holiday/yu
  le/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/yule/
-CATEGORIES:Celebration
-TRANSP:TRANSPARENT
-CLASS:PUBLIC
-SEQUENCE:0
-END:VEVENT
-BEGIN:VEVENT
-UID:kwanzaa-20261226@todaycelebrates.com
-DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261226
-DTEND;VALUE=DATE:20270102
-SUMMARY:Kwanzaa
-DESCRIPTION:Kwanzaa runs for seven days\, from December 26 through January 
- 1\, and is an African American and Pan-African holiday organized around se
- ven principles rather than a single event. Maulana Karenga created it in 1
- 966\, which makes it unusual among holidays: its founder is living\, has p
- ublished a book on it\, and maintains an authoritative account of what it 
- is. One thing it is not\, on his own insistence\, is a substitute for Chri
- stmas.\n\nhttps://todaycelebrates.com/holiday/kwanzaa/
-URL;VALUE=URI:https://todaycelebrates.com/holiday/kwanzaa/
 CATEGORIES:Celebration
 TRANSP:TRANSPARENT
 CLASS:PUBLIC

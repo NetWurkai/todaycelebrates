@@ -6396,8 +6396,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:commitment-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20270101
-DTEND;VALUE=DATE:20270102
+DTSTART;VALUE=DATE:20280101
+DTEND;VALUE=DATE:20280102
 SUMMARY:Commitment Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:Commitment Day\, observed on January 1\, is a lighthearted holi
@@ -11068,9 +11068,13 @@ DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:Fruitcake Toss Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:Fruitcake Toss Day\, observed on January 2\, is a lighthearted 
- holiday celebrated across the United States.\n\nhttps://todaycelebrates.co
- m/holiday/fruitcake-toss-day/
+DESCRIPTION:Fruitcake Toss Day marks a post-holiday custom with a simple pr
+ emise: a fruitcake nobody wanted makes a better projectile than a dessert.
+  No founder\, sponsor or first year can be sourced for the observance itse
+ lf. The festival behind it is real and well documented — the Great Fruit
+ cake Toss in Manitou Springs\, Colorado\, which began in 1996\, was cancel
+ ed\, and came back.\n\nhttps://todaycelebrates.com/holiday/fruitcake-toss-
+ day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/fruitcake-toss-day/
 CATEGORIES:Celebration
 TRANSP:TRANSPARENT
@@ -11805,8 +11809,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:global-family-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20270101
-DTEND;VALUE=DATE:20270102
+DTSTART;VALUE=DATE:20280101
+DTEND;VALUE=DATE:20280102
 SUMMARY:Global Family Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:Global Family Day\, observed on January 1\, encourages people a
@@ -23571,8 +23575,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-black-eyed-pea-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20270101
-DTEND;VALUE=DATE:20270102
+DTSTART;VALUE=DATE:20280101
+DTEND;VALUE=DATE:20280102
 SUMMARY:National Black-eyed Pea Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:National Black-eyed Pea Day falls on January 1\, the day much o
@@ -23627,8 +23631,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-bloody-mary-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20270101
-DTEND;VALUE=DATE:20270102
+DTSTART;VALUE=DATE:20280101
+DTEND;VALUE=DATE:20280102
 SUMMARY:National Bloody Mary Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:National Bloody Mary Day falls on January 1\, for the obvious r
@@ -24257,10 +24261,12 @@ DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:National Buffet Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:National Buffet Day is a food-focused observance celebrated acr
- oss the United States on January 2\, giving fans of the dish or ingredient
-  an excuse to seek it out and share it with others.\n\nhttps://todaycelebr
- ates.com/holiday/national-buffet-day/
+DESCRIPTION:National Buffet Day falls on January 2\, at the end of a week o
+ f eating\, which is either poor timing or the point. No founder\, sponsor\
+ , proclamation or first year for the observance can be sourced. The self-s
+ ervice meal it names has a far better documented history than the day does
+ \, and the American part of it runs through one Las Vegas hotel.\n\nhttps:
+ //todaycelebrates.com/holiday/national-buffet-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-buffet-day/
 CATEGORIES:Food
 TRANSP:TRANSPARENT
@@ -27593,10 +27599,13 @@ DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:National Cream Puff Day
 RRULE:FREQ=YEARLY
-DESCRIPTION:National Cream Puff Day is a food-focused observance celebrated
-  across the United States on January 2\, giving fans of the dish or ingred
- ient an excuse to seek it out and share it with others.\n\nhttps://todayce
- lebrates.com/holiday/national-cream-puff-day/
+DESCRIPTION:National Cream Puff Day falls on January 2 with no sourceable f
+ ounder\, sponsor or first year. The pastry's popular origin story — a ch
+ ef in Catherine de' Medici's service inventing choux dough in 1540 — res
+ ts on retellings rather than records\, and this page says so instead of re
+ peating it. What is documented is American\, specific and a century old: t
+ he Wisconsin State Fair has sold cream puffs every year since 1924.\n\nhtt
+ ps://todaycelebrates.com/holiday/national-cream-puff-day/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/national-cream-puff-day/
 CATEGORIES:Food
 TRANSP:TRANSPARENT
@@ -31566,8 +31575,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:national-hangover-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20270101
-DTEND;VALUE=DATE:20270102
+DTSTART;VALUE=DATE:20280101
+DTEND;VALUE=DATE:20280102
 SUMMARY:National Hangover Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:National Hangover Day\, observed on January 1\, is a lightheart
@@ -43573,8 +43582,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:new-years-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20270101
-DTEND;VALUE=DATE:20270102
+DTSTART;VALUE=DATE:20280101
+DTEND;VALUE=DATE:20280102
 SUMMARY:New Year's Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:New Year's Day falls on January 1\, which is an administrative 
@@ -45994,8 +46003,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:polar-bear-swim-day@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20270101
-DTEND;VALUE=DATE:20270102
+DTSTART;VALUE=DATE:20280101
+DTEND;VALUE=DATE:20280102
 SUMMARY:Polar Bear Swim Day
 RRULE:FREQ=YEARLY
 DESCRIPTION:Polar Bear Swim Day falls on January 1\, the day thousands of p
@@ -54496,8 +54505,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:world-day-of-peace@todaycelebrates.com
 DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20270101
-DTEND;VALUE=DATE:20270102
+DTSTART;VALUE=DATE:20280101
+DTEND;VALUE=DATE:20280102
 SUMMARY:World Day of Peace
 RRULE:FREQ=YEARLY
 DESCRIPTION:World Day of Peace\, observed on January 1\, encourages people 
@@ -58160,25 +58169,6 @@ DESCRIPTION:Dry January is a challenge to go without alcohol for the whole
  ates.com/holiday/dry-january/
 URL;VALUE=URI:https://todaycelebrates.com/holiday/dry-january/
 CATEGORIES:Health
-TRANSP:TRANSPARENT
-CLASS:PUBLIC
-SEQUENCE:0
-END:VEVENT
-BEGIN:VEVENT
-UID:kwanzaa-20261226@todaycelebrates.com
-DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261226
-DTEND;VALUE=DATE:20270102
-SUMMARY:Kwanzaa
-DESCRIPTION:Kwanzaa runs for seven days\, from December 26 through January 
- 1\, and is an African American and Pan-African holiday organized around se
- ven principles rather than a single event. Maulana Karenga created it in 1
- 966\, which makes it unusual among holidays: its founder is living\, has p
- ublished a book on it\, and maintains an authoritative account of what it 
- is. One thing it is not\, on his own insistence\, is a substitute for Chri
- stmas.\n\nhttps://todaycelebrates.com/holiday/kwanzaa/
-URL;VALUE=URI:https://todaycelebrates.com/holiday/kwanzaa/
-CATEGORIES:Celebration
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 SEQUENCE:0
